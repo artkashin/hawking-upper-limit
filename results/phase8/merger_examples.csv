@@ -1,0 +1,5 @@
+m1,m2,incoming_opposite_momentum,cm_energy,prompt_radiation,recoil,merged,activated,mean_post_mass,mean_jumps,area_floor_if_applicable
+0.3,0.4,0,0.7,0.05,0,0.65,False,0.65,0,0.5
+0.85,0.85,0,1.7,0.15,0,1.55,True,0.6657155397,1.8946,1.202081528
+0.4,0.5,0.45,1.274760931,0.12,0.08,1.151986462,True,0.6635902871,1.2754,0.6403124237
+0.75,0.75,0.2,1.55241747,0.3,0.2,1.236345226,True,0.6688840281,1.4182,1.060660172

@@ -103,3 +103,15 @@ For the original Hawking mode calculation, photon greybody tail, trans-Planckian
 | Z12 | [Performance of three iGrav superconducting gravity meters before and after transport to remote monitoring sites](https://doi.org/10.1093/GJI/GGAA359) (2020); LIGO Scientific Collaboration, [Sensitivity of the Advanced LIGO detectors at the beginning of gravitational wave astronomy](https://doi.org/10.1103/PhysRevD.93.112004) (2016). | Measured finite-band sensor noise and interferometric strain sensitivity. |
 | Z13 | J. Harms, [Terrestrial gravity fluctuations](https://doi.org/10.1007/s41114-019-0022-2) (2019 update). | Atmospheric and seismic Newtonian foregrounds and detector response. |
 | Z14 | J. C. Driggers, J. Harms and R. X. Adhikari, [Subtraction of Newtonian noise using optimized sensor arrays](https://doi.org/10.1103/PhysRevD.86.102001) (2012). | Independent seismic sensing and simulated subtraction; not demonstrated rejection of all terrestrial gravitational backgrounds. |
+
+## Phase 8: coagulation, marked measures, and moment inversion
+
+| ID | Verified publication | Contribution |
+|---|---|---|
+| AA1 | M. von Smoluchowski, [Versuch einer mathematischen Theorie der Koagulationskinetik kolloider Lösungen](https://doi.org/10.1515/zpch-1918-9209). | Original coagulation kinetics; the residual-count kernel used here generalizes the mass-preserving merger rule. |
+| AA2 | D. J. Aldous, [Deterministic and Stochastic Models for Coalescence (Aggregation and Coagulation): a Review of the Mean-Field Theory for Probabilists](https://doi.org/10.2307/3318611) (1999). | Continuum and finite stochastic coalescence models and examples of relative hazards. |
+| AA3 | G. D. Quinlan and S. L. Shapiro, [Dynamical Evolution of Dense Clusters of Compact Stars](https://articles.adsabs.harvard.edu/pdf/1989ApJ...343..725Q) (1989); P. C. Peters and J. Mathews, [Gravitational Radiation from Point Masses in a Keplerian Orbit](https://doi.org/10.1103/PhysRev.131.435) (1963). | Classical radiative capture/inspiral context under specified dynamics, not a microgram capture-rate prescription. |
+| AA4 | G. Last and M. Penrose, [Lectures on the Poisson Process](https://www.math.kit.edu/stoch/~last/seite/lehrbuch_poissonp/media/lastpenrose2017.pdf), Chapter 5. | Marking theorem and characteristic/Laplace functionals. Use with classical Holtsmark results [Z1–Z4]. |
+| AA5 | F. Hausdorff, [Summationsmethoden und Momentfolgen I](https://geodesic.mathdoc.fr/item/MZ_1921__9_167613/) (1921). | Compact-support moment problem. Knowledge of a full moment sequence differs from fitting finite observables. |
+
+For the underlying soft spectrum, energy conservation, intermediate precursor controversy, classical horizon area and experimental detectability, see the earlier primary sources R1–R11, Q1–Q6, P1–P8, Y6–Y9 and Z6–Z14.

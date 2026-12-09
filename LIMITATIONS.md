@@ -15,3 +15,5 @@
 - Phase 5 uses exact dimensional, flat-space and finite-dimensional exercises plus formal Schwarzschild estimates. The projector and assumed support windows are explicit extra inputs. They do not define a covariant quantum field theory or determine the strong-curvature endpoint.
 
 - Phase 6's stochastic comparison assumes a wavelength gap and uniform sampling solely to test support. Real matrix elements, spin dynamics, microscopic capture, and a consistent horizon-bearing remnant theory are absent. Closed bands in the toy model are conditional on the included channels.
+
+- Phase 8 assumes an exact all-channel gate only for conditional dynamics. Kernel weights near the gate, relative population hazards, spatial independence and transparent response are explicit model assumptions. The finite spectral grid and merger examples give no physical lifetime or actual capture rate. Moment matching constrains a measure's observables without identifying its highest mass or the Hawking mechanism.

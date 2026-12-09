@@ -1,0 +1,6 @@
+case,mass_mc,number_probability,number_density
+moment_match_A,0.04,0.2291666667,0.6855413105
+moment_match_A,0.36,0.6964285714,2.083333333
+moment_match_A,1,0.0744047619,0.2225783476
+moment_match_B,0.16,0.6369047619,1.905270655
+moment_match_B,0.64,0.3630952381,1.086182336

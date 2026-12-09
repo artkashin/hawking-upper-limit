@@ -66,3 +66,12 @@ Outputs are in results/phase6. The postulated wavelength gap is studied as a sep
     python -m unittest discover -s tests -v
 
 Outputs are in results/phase7. This branch assumes hypothetical gravitational point masses and is independent of the origin and evaporation questions.
+
+## Phase 8: Subcritical Black Hole Dark Matter Hypothesis
+
+[Revised activation and first crossing](research/19-subcritical-activation-and-crossing.md) · [Coagulation and reactivation](research/20-coagulation-and-reactivation.md) · [Marked gravity and inference](research/21-marked-gravity-and-inference.md) · [Reproduction and results](research/22-phase8-results.md)
+
+    python -m experiments.subcritical
+    python -m unittest discover -s tests -v
+
+This branch preserves the previous phases and tests an upper stable mass boundary as an input, separately from attempts to establish the physical mechanism. Outputs are in results/phase8.
