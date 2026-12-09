@@ -1,0 +1,323 @@
+{
+  "foundations": {
+    "theorems": [
+      "restEnergy_pos",
+      "schwarzschildRadius_pos",
+      "photonEnergy_pos"
+    ],
+    "phases": [
+      1,
+      4,
+      6
+    ],
+    "assumptions": [
+      "SI_DEFINITIONS"
+    ],
+    "interpretation": "Positivity under positive physical parameters.",
+    "limitations": "Algebra of the adopted classical definitions, with no spacetime geometry or process derived."
+  },
+  "recoil": {
+    "theorems": [
+      "photon_recoil",
+      "recoil_bounds",
+      "recoil_zero_daughter",
+      "balanced_energy",
+      "conservation_allows_soft_photon",
+      "balanced_beats_single_cap"
+    ],
+    "phases": [
+      1,
+      4,
+      6
+    ],
+    "assumptions": [
+      "RELATIVISTIC_CONSERVATION",
+      "SI_DEFINITIONS"
+    ],
+    "interpretation": "Four-momentum accounting in the parent rest frame fixes the recoil budget and allows arbitrarily soft kinematic witnesses. A balanced radiation system can exceed the single-photon cap.",
+    "limitations": "No nonzero emission probability, spin selection rules, generic spacetime, or physical massless daughter is inferred."
+  },
+  "geometry": {
+    "theorems": [
+      "geometric_minimum",
+      "geometric_gap_units",
+      "single_support_iff",
+      "balanced_support_iff",
+      "square_threshold",
+      "geometric_single_critical",
+      "geometric_balanced_critical",
+      "geometric_single_supported",
+      "geometric_balanced_supported",
+      "single_boundary_requires_zero",
+      "balanced_boundary_requires_zero"
+    ],
+    "phases": [
+      5,
+      6,
+      8
+    ],
+    "assumptions": [
+      "SI_DEFINITIONS",
+      "GEOMETRIC_GAP",
+      "RELATIVISTIC_CONSERVATION"
+    ],
+    "interpretation": "A postulated inverse-mass gap gives sharp kinematic crossings and a distinct boundary with zero daughter mass.",
+    "limitations": "Conditional support; cannot justify a gap, establish a new universal law, or require an actual transition. For the physical reading the gap coefficient is positive."
+  },
+  "overshoot": {
+    "theorems": [
+      "gap_daughter_bound",
+      "overshoot_below_gate",
+      "arbitrary_positive_subcritical_daughter",
+      "no_positive_daughter_floor"
+    ],
+    "phases": [
+      6,
+      8
+    ],
+    "assumptions": [
+      "GEOMETRIC_GAP",
+      "RELATIVISTIC_CONSERVATION"
+    ],
+    "interpretation": "Near-threshold kinematic jumps overshoot. Any positive subcritical daughter mass has a compatible supercritical parent close enough to the edge.",
+    "limitations": "Constructive kinematic witnesses, with no claim that the full physics realizes them."
+  },
+  "gate": {
+    "theorems": [
+      "stable_iff_subcritical",
+      "maximal_stable_mass",
+      "hard_gate_model",
+      "electromagnetic_silence_not_stable",
+      "positive_rate_not_stable",
+      "arbitrarily_small_positive_suppression",
+      "finite_time_channel_closure",
+      "exponential_survival_is_positive"
+    ],
+    "phases": [
+      2,
+      5,
+      8
+    ],
+    "assumptions": [
+      "ALL_CHANNEL_GATE"
+    ],
+    "interpretation": "The specified gate defines a maximum stable mass; small positive rate is distinct from exact silence. A two-channel countermodel distinguishes electromagnetic silence.",
+    "limitations": "The hard gate is a model input. The positive suppression counterexample is independent of the gate.",
+    "assumptionOverrides": {
+      "hard_gate_model": [],
+      "electromagnetic_silence_not_stable": [],
+      "positive_rate_not_stable": [],
+      "arbitrarily_small_positive_suppression": [],
+      "finite_time_channel_closure": [],
+      "exponential_survival_is_positive": []
+    }
+  },
+  "resources": {
+    "theorems": [
+      "resource_floor_excludes",
+      "high_typical_resource_allows_low_history",
+      "positive_average_does_not_exclude_small_transition"
+    ],
+    "phases": [
+      5,
+      6,
+      8
+    ],
+    "assumptions": [
+      "RESOURCE_FLOOR"
+    ],
+    "interpretation": "A uniform necessary floor above the budget excludes every reducing history. A typical or average value cannot serve as that lower bound.",
+    "limitations": "The theorem formalizes the sufficiency of the floor, without deriving a physical floor or computing quantum transition amplitudes.",
+    "assumptionOverrides": {
+      "high_typical_resource_allows_low_history": [],
+      "positive_average_does_not_exclude_small_transition": []
+    }
+  },
+  "projected": {
+    "theorems": [
+      "commuting_projection_iterate",
+      "outside_projection_unreachable"
+    ],
+    "phases": [
+      5
+    ],
+    "assumptions": [
+      "PROJECTED_DYNAMICS"
+    ],
+    "interpretation": "A commuting one-step map preserves the projection-fixed sector under any number of steps.",
+    "limitations": "Function-level proof applies to finite linear maps; it does not derive projection commutation from a Hamiltonian or construct infinite-dimensional dynamics."
+  },
+  "probability": {
+    "theorems": [
+      "terminal_density_nonnegative",
+      "probability_integral",
+      "terminal_density_normalized",
+      "terminal_mean",
+      "terminal_zero_cdf",
+      "collective_quantile",
+      "recoil_quantile",
+      "mass_weighted_density",
+      "crossing_factorization",
+      "integrated_parent_independence",
+      "geometric_survival_bound",
+      "eventual_crossing",
+      "first_entry_cdf_limit",
+      "uniform_crossing_chance_bounded",
+      "uniform_first_hit_law",
+      "fixed_fraction_has_distinct_endings",
+      "terminal_measure_zero_atom",
+      "terminal_measure_total"
+    ],
+    "phases": [
+      8
+    ],
+    "assumptions": [
+      "UNIFORM_KERNEL"
+    ],
+    "interpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+    "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed."
+  },
+  "population": {
+    "theorems": [
+      "cm_remnant_invariant",
+      "merger_strict_count_loss",
+      "no_merging_fixed_population",
+      "balanced_mergers_can_straddle"
+    ],
+    "phases": [
+      6,
+      8
+    ],
+    "assumptions": [
+      "RELATIVISTIC_CONSERVATION",
+      "POPULATION_UPDATE"
+    ],
+    "interpretation": "Classify both sides of the activation mass with kinematic examples. Closed two-to-at-most-one steps strictly reduce population count.",
+    "limitations": "No capture, merger rates, continuum stationarity or field dynamics are derived.",
+    "assumptionOverrides": {
+      "cm_remnant_invariant": [
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "merger_strict_count_loss": [
+        "POPULATION_UPDATE"
+      ],
+      "no_merging_fixed_population": [
+        "POPULATION_UPDATE"
+      ],
+      "balanced_mergers_can_straddle": [
+        "RELATIVISTIC_CONSERVATION"
+      ]
+    }
+  },
+  "moments": {
+    "theorems": [
+      "root_moment_nonneg",
+      "root_moment_cauchy",
+      "effective_mass_bounds",
+      "stronger_support_bound",
+      "measure_power_effective_le",
+      "measure_stronger_support_bound",
+      "integral_product_cauchy",
+      "measure_effective_middle",
+      "measure_effective_lower"
+    ],
+    "phases": [
+      7,
+      8
+    ],
+    "assumptions": [
+      "MARK_SUPPORT"
+    ],
+    "interpretation": "Finite weighted and integral effective masses. The upper portion of the integral chain and the stronger support bound do not require finite count measure.",
+    "limitations": "The integral versions require the indicated moments to be integrable. Equality classification is discussed mathematically in the report.",
+    "assumptionOverrides": {
+      "root_moment_nonneg": [],
+      "root_moment_cauchy": [],
+      "integral_product_cauchy": [],
+      "measure_effective_middle": [],
+      "measure_effective_lower": []
+    }
+  },
+  "gravity": {
+    "theorems": [
+      "holtsmark_rescale",
+      "linear_tidal_density",
+      "quadratic_gravity_covariance",
+      "poisson_zero_mass"
+    ],
+    "phases": [
+      7,
+      8
+    ],
+    "assumptions": [
+      "GRAVITY_SCALE_FORMULA"
+    ],
+    "interpretation": "Algebraic gravity scale relations and the probability of zero under the Mathlib Poisson count law.",
+    "limitations": "No field distribution, marked process construction, or nearest-neighbour void relationship is derived from these scalings.",
+    "assumptionOverrides": {
+      "poisson_zero_mass": []
+    }
+  },
+  "inference": {
+    "theorems": [
+      "exact_matching_moments",
+      "exact_different_maxima",
+      "moments_do_not_determine_maximum",
+      "same_snapshot_distinct_gates"
+    ],
+    "phases": [
+      8
+    ],
+    "assumptions": [
+      "MARK_SUPPORT"
+    ],
+    "interpretation": "Exact arithmetic verifies insensitivity of the selected moments to the occupied maximum. Static support can also fit distinct unoccupied activation intervals.",
+    "limitations": "No conclusion about the full joint gravitational field law or information in a direct dynamical experiment.",
+    "assumptionOverrides": {
+      "exact_matching_moments": [],
+      "exact_different_maxima": [],
+      "moments_do_not_determine_maximum": [],
+      "same_snapshot_distinct_gates": []
+    }
+  },
+  "consistency": {
+    "theorems": [
+      "inverse_gap_consistent_gate",
+      "consistent_activation_with_positive_terminal",
+      "gate_allows_nongravitating_model",
+      "absorbed_energy_can_reactivate",
+      "inverse_gap_history_gate"
+    ],
+    "phases": [
+      6,
+      8
+    ],
+    "assumptions": [
+      "ALL_CHANNEL_GATE",
+      "DYNAMICAL_REALIZATION",
+      "COUPLINGS",
+      "GEOMETRIC_GAP"
+    ],
+    "interpretation": "Satisfiable abstract models for conditional stable masses, a positive terminal witness, and reactivation. Rates alone do not imply gravitational coupling.",
+    "limitations": "A positive abstract rate and a supported history are assigned in a model. Neither general relativity nor quantum field theory is derived from this construction.",
+    "assumptionOverrides": {
+      "inverse_gap_consistent_gate": [
+        "GEOMETRIC_GAP"
+      ],
+      "consistent_activation_with_positive_terminal": [
+        "GEOMETRIC_GAP",
+        "DYNAMICAL_REALIZATION"
+      ],
+      "inverse_gap_history_gate": [
+        "GEOMETRIC_GAP",
+        "DYNAMICAL_REALIZATION"
+      ],
+      "gate_allows_nongravitating_model": [],
+      "absorbed_energy_can_reactivate": [
+        "ALL_CHANNEL_GATE",
+        "COUPLINGS",
+        "RELATIVISTIC_CONSERVATION"
+      ]
+    }
+  }
+}

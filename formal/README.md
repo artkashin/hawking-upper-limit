@@ -1,0 +1,49 @@
+# Formal verification
+
+This Lean project checks the mathematics of the earlier research phases. The
+model parameters and physical postulates appear in theorem statements or
+explicit example definitions. The project declares no global physical axioms.
+
+## Reproduce
+
+Install [Elan](https://lean-lang.org/install/) and Python 3.11 or newer. From
+the root of the repository run:
+
+```bash
+cd formal
+lake --version
+lake exe cache get Mathlib.Analysis.SpecialFunctions.Pow.Real Mathlib.Data.Real.Pi.Bounds Mathlib.Tactic Mathlib.Analysis.SpecialFunctions.Integrals Mathlib.Probability.Distributions.Poisson
+lake build
+python3 scripts/verify.py
+cd ..
+python3 -m pip install -r requirements.txt
+python3 -m unittest discover -s tests -v
+```
+
+Lean is pinned by [lean-toolchain](lean-toolchain). Mathlib is pinned to commit
+`c44e0c8ee63ca166450922a373c7409c5d26b00b` in
+[lakefile.toml](lakefile.toml) and [lake-manifest.json](lake-manifest.json).
+Downloading Mathlib and the cache requires network access. The cache step
+saves build time. The verifier then builds the project, inspects the Lean
+environment, executes `#print axioms` for every audited theorem declaration,
+and compares the generated records with the checked-in copies. To regenerate
+the records after intentional changes, run `python3 scripts/verify.py --update`.
+
+## Read the proofs
+
+| Layer | Contents |
+|---|---|
+| Foundations | Real quantities, positivity, integration and moments, probability measures and finite weighted populations |
+| Model inputs | Relativistic on-shell constraint, inverse-mass gap, history resource floor, explicit all-channel gate, conditional crossing kernel, finite merger update, and independent couplings |
+| Consequences | Recoil, threshold support, overshoot, reachability, probability and mass moments, merger accounting, counterexamples and exact model consistency |
+
+- [Formal verification report](../research/23-formal-verification.md)
+- [Theorem inventory](theorem-inventory.json) and [dependency graph](dependency-graph.md)
+- [Assumption inventory](assumption-inventory.json) and [axiom audit](proof-axioms.txt)
+- [Proof status and open obligations](proof-status.md)
+
+The theorem inventory includes the actual kernel-checked Lean statements.
+The group metadata contextualizes the results, and the binders control their
+mathematical scope. The axiom audit includes generated declarations within the
+project namespace. Standard logic dependencies include only `propext`,
+`Classical.choice`, and `Quot.sound`.

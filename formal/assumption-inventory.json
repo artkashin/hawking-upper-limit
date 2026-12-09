@@ -1,0 +1,18 @@
+{
+  "globalPhysicalAxioms": [],
+  "allowedFoundationalAxioms": ["Classical.choice", "Quot.sound", "propext"],
+  "assumptions": {
+    "SI_DEFINITIONS": {"kind":"classical/model definitions","statement":"Rest energy M c², Schwarzschild areal radius 2GM/c², and photon E=h c/λ, with positive physical parameters."},
+    "RELATIVISTIC_CONSERVATION": {"kind":"classical kinematics","statement":"Parent rest-frame conservation with future physical radiation and daughter on shell; photon satisfies pc=e; balanced radiation has zero net spatial momentum."},
+    "GEOMETRIC_GAP": {"kind":"unverified physical postulate","statement":"Each tested positive emission needs λ≤η r_s, or, as a distinct model, a gap on total balanced radiation. This is not a result of standard Hawking theory."},
+    "RESOURCE_FLOOR": {"kind":"unverified physical postulate","statement":"Every actual mass-reducing history is subject to the budget and shares an independently justified lower bound on required resources. The floor is not the final photon energy unless justified separately."},
+    "ALL_CHANNEL_GATE": {"kind":"unverified physical postulate","statement":"All included spontaneous channels have exact zero rate at positive masses ≤Mc and at least one opens at each mass >Mc. Physical completeness of the channel list is a separate requirement."},
+    "DYNAMICAL_REALIZATION": {"kind":"unverified physical postulate","statement":"At least one kinematically supported positive daughter is reachable with nonzero amplitude, as appropriate to the model. A gate alone does not populate states."},
+    "COUPLINGS": {"kind":"unverified model input","statement":"Gravitational response, nongravitational transparency, and ability to absorb or merge are independent of the rate gate."},
+    "PROJECTED_DYNAMICS": {"kind":"conditional mathematical model","statement":"The full one-step map commutes with the projection; the initial state is in its fixed-point sector."},
+    "UNIFORM_KERNEL": {"kind":"conditional stochastic model","statement":"Uniform recoil energy or uniform balanced total energy, with conditional CDF powers b=2 and b=1, respectively. Density and first-entry bookkeeping are separately specified."},
+    "POPULATION_UPDATE": {"kind":"conditional mathematical model","statement":"Each closed binary event removes two entries and inserts at most one. Capture dynamics, rate, and possible births are not determined."},
+    "MARK_SUPPORT": {"kind":"conditional mathematical model","statement":"Nonnegative weights or measure and positive finite relevant moments. Marks are supported at masses at most Mc; square roots of masses are used as coordinates."},
+    "GRAVITY_SCALE_FORMULA": {"kind":"conditional mathematical model","statement":"Use the Phase 7–8 scaling formulas as definitions. Deriving them from a marked Poisson gravitational field is a separate task."}
+  }
+}

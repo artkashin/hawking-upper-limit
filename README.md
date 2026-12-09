@@ -75,3 +75,12 @@ Outputs are in results/phase7. This branch assumes hypothetical gravitational po
     python -m unittest discover -s tests -v
 
 This branch preserves the previous phases and tests an upper stable mass boundary as an input, separately from attempts to establish the physical mechanism. Outputs are in results/phase8.
+
+## Phase 9 formal verification
+
+[Research assessment](research/23-formal-verification.md) · [Lean setup and reproduction](formal/README.md) · [Theorem inventory](formal/theorem-inventory.json) · [Proof status](formal/proof-status.md)
+
+The Lean project checks recoil, conditional activation support, subcritical
+overshoot, exact stability in abstract models, and mass-moment inference.
+The proof audit separates standard logical axioms from independently stated
+model inputs.

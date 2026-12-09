@@ -1,0 +1,2090 @@
+{
+  "authoredTheoremCount": 81,
+  "auditedTheoremDeclarations": 112,
+  "globalPhysicalAxioms": [],
+  "theorems": {
+    "SubcriticalDM.absorbed_energy_can_reactivate": {
+      "statement": "∀ {Ch : Type u_1} {rate : ℝ → Ch → ℝ} {Mc M e : ℝ},\n  SubcriticalDM.ExactGate rate Mc →\n    SubcriticalDM.Stable rate M →\n      0 ≤ e → Mc ^ 2 < M * (M + 2 * e) → ∃ ch, 0 < rate (√(M * (M + 2 * e))) ch",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "consistency",
+      "phaseSources": [
+        6,
+        8
+      ],
+      "physicalInterpretation": "Satisfiable abstract models for conditional stable masses, a positive terminal witness, and reactivation. Rates alone do not imply gravitational coupling.",
+      "modelAssumptionIds": [
+        "ALL_CHANNEL_GATE",
+        "COUPLINGS",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "A positive abstract rate and a supported history are assigned in a model. Neither general relativity nor quantum field theory is derived from this construction.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.ExactGate",
+        "SubcriticalDM.Stable"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.arbitrarily_small_positive_suppression": {
+      "statement": "∀ {ε : ℝ}, 0 < ε → ∃ M, 0 < M ∧ 0 < 1 / (1 + M) ∧ 1 / (1 + M) < ε",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "gate",
+      "phaseSources": [
+        2,
+        5,
+        8
+      ],
+      "physicalInterpretation": "The specified gate defines a maximum stable mass; small positive rate is distinct from exact silence. A two-channel countermodel distinguishes electromagnetic silence.",
+      "modelAssumptionIds": [],
+      "limitations": "The hard gate is a model input. The positive suppression counterexample is independent of the gate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.arbitrary_positive_subcritical_daughter": {
+      "statement": "∀ {y : ℝ}, 0 < y → y < 1 → ∃ x e, 1 < x ∧ x < √2 ∧ 0 < e ∧ 1 / 2 / x ≤ e ∧ y ^ 2 = x ^ 2 - 2 * x * e",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "overshoot",
+      "phaseSources": [
+        6,
+        8
+      ],
+      "physicalInterpretation": "Near-threshold kinematic jumps overshoot. Any positive subcritical daughter mass has a compatible supercritical parent close enough to the edge.",
+      "modelAssumptionIds": [
+        "GEOMETRIC_GAP",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Constructive kinematic witnesses, with no claim that the full physics realizes them.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.square_threshold"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.square_threshold"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.balanced_beats_single_cap": {
+      "statement": "∀ (M : ℝ), 0 < M → ∃ d e, 0 < d ∧ e > M / 2 ∧ d + e = M",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "recoil",
+      "phaseSources": [
+        1,
+        4,
+        6
+      ],
+      "physicalInterpretation": "Four-momentum accounting in the parent rest frame fixes the recoil budget and allows arbitrarily soft kinematic witnesses. A balanced radiation system can exceed the single-photon cap.",
+      "modelAssumptionIds": [
+        "RELATIVISTIC_CONSERVATION",
+        "SI_DEFINITIONS"
+      ],
+      "limitations": "No nonzero emission probability, spin selection rules, generic spacetime, or physical massless daughter is inferred.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.balanced_boundary_requires_zero": {
+      "statement": "∀ {a M e d : ℝ}, 0 < M → M ^ 2 = a → a / M ≤ e → 0 ≤ d → d + e = M → d = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometry",
+      "phaseSources": [
+        5,
+        6,
+        8
+      ],
+      "physicalInterpretation": "A postulated inverse-mass gap gives sharp kinematic crossings and a distinct boundary with zero daughter mass.",
+      "modelAssumptionIds": [
+        "SI_DEFINITIONS",
+        "GEOMETRIC_GAP",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Conditional support; cannot justify a gap, establish a new universal law, or require an actual transition. For the physical reading the gap coefficient is positive.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.balanced_energy": {
+      "statement": "∀ {M d c e : ℝ}, SubcriticalDM.restEnergy M c = SubcriticalDM.restEnergy d c + e → e = (M - d) * c ^ 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "recoil",
+      "phaseSources": [
+        1,
+        4,
+        6
+      ],
+      "physicalInterpretation": "Four-momentum accounting in the parent rest frame fixes the recoil budget and allows arbitrarily soft kinematic witnesses. A balanced radiation system can exceed the single-photon cap.",
+      "modelAssumptionIds": [
+        "RELATIVISTIC_CONSERVATION",
+        "SI_DEFINITIONS"
+      ],
+      "limitations": "No nonzero emission probability, spin selection rules, generic spacetime, or physical massless daughter is inferred.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.restEnergy"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.balanced_mergers_can_straddle": {
+      "statement": "∀ (Mc : ℝ),\n  0 < Mc →\n    ∃ b₁ b₂ above below,\n      0 < b₁ ∧\n        b₁ < Mc ∧\n          0 < b₂ ∧\n            b₂ < Mc ∧\n              0 < below ∧\n                below < Mc ∧\n                  Mc < above ∧\n                    below = SubcriticalDM.CMRemnant (b₁ + b₂) (Mc / 2) 0 ∧\n                      above = SubcriticalDM.CMRemnant (b₁ + b₂) (Mc / 4) 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "population",
+      "phaseSources": [
+        6,
+        8
+      ],
+      "physicalInterpretation": "Classify both sides of the activation mass with kinematic examples. Closed two-to-at-most-one steps strictly reduce population count.",
+      "modelAssumptionIds": [
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "No capture, merger rates, continuum stationarity or field dynamics are derived.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.CMRemnant"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.balanced_support_iff": {
+      "statement": "∀ {a M : ℝ}, 0 < M → (SubcriticalDM.balancedSupport a M ↔ a < M ^ 2)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometry",
+      "phaseSources": [
+        5,
+        6,
+        8
+      ],
+      "physicalInterpretation": "A postulated inverse-mass gap gives sharp kinematic crossings and a distinct boundary with zero daughter mass.",
+      "modelAssumptionIds": [
+        "SI_DEFINITIONS",
+        "GEOMETRIC_GAP",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Conditional support; cannot justify a gap, establish a new universal law, or require an actual transition. For the physical reading the gap coefficient is positive.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.balancedSupport"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.cm_remnant_invariant": {
+      "statement": "∀ {E Q p : ℝ}, 0 ≤ (E - Q) ^ 2 - p ^ 2 → SubcriticalDM.CMRemnant E Q p ^ 2 = (E - Q) ^ 2 - p ^ 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "population",
+      "phaseSources": [
+        6,
+        8
+      ],
+      "physicalInterpretation": "Classify both sides of the activation mass with kinematic examples. Closed two-to-at-most-one steps strictly reduce population count.",
+      "modelAssumptionIds": [
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "No capture, merger rates, continuum stationarity or field dynamics are derived.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.CMRemnant"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.collective_quantile": {
+      "statement": "∀ {Mc p : ℝ}, 0 < Mc → SubcriticalDM.terminalCDF 1 Mc (Mc * p) = p",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.terminalCDF"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.commuting_projection_iterate": {
+      "statement": "∀ {V : Type u_1} {p f : V → V},\n  Function.Commute p f → ∀ {v : V}, p v = v → ∀ (n : ℕ), p (f^[n] v) = f^[n] v",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "projected",
+      "phaseSources": [
+        5
+      ],
+      "physicalInterpretation": "A commuting one-step map preserves the projection-fixed sector under any number of steps.",
+      "modelAssumptionIds": [
+        "PROJECTED_DYNAMICS"
+      ],
+      "limitations": "Function-level proof applies to finite linear maps; it does not derive projection commutation from a Hamiltonian or construct infinite-dimensional dynamics.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.conservation_allows_soft_photon": {
+      "statement": "∀ {M c ε : ℝ},\n  0 < M →\n    0 < c →\n      0 < ε →\n        ∃ d e p, 0 < d ∧ d < M ∧ 0 < e ∧ e < ε ∧ SubcriticalDM.OnShellDaughter M d c e p ∧ p * c = e",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "recoil",
+      "phaseSources": [
+        1,
+        4,
+        6
+      ],
+      "physicalInterpretation": "Four-momentum accounting in the parent rest frame fixes the recoil budget and allows arbitrarily soft kinematic witnesses. A balanced radiation system can exceed the single-photon cap.",
+      "modelAssumptionIds": [
+        "RELATIVISTIC_CONSERVATION",
+        "SI_DEFINITIONS"
+      ],
+      "limitations": "No nonzero emission probability, spin selection rules, generic spacetime, or physical massless daughter is inferred.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.restEnergy_pos"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.OnShellDaughter",
+        "SubcriticalDM.restEnergy",
+        "SubcriticalDM.restEnergy_pos"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.consistent_activation_with_positive_terminal": {
+      "statement": "∀ (d : ℝ),\n  0 < d →\n    d < 1 →\n      ∃ M e,\n        1 < M ∧ 0 < SubcriticalDM.historyRate M (d, e) ∧ SubcriticalDM.Stable SubcriticalDM.historyRate d",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "consistency",
+      "phaseSources": [
+        6,
+        8
+      ],
+      "physicalInterpretation": "Satisfiable abstract models for conditional stable masses, a positive terminal witness, and reactivation. Rates alone do not imply gravitational coupling.",
+      "modelAssumptionIds": [
+        "GEOMETRIC_GAP",
+        "DYNAMICAL_REALIZATION"
+      ],
+      "limitations": "A positive abstract rate and a supported history are assigned in a model. Neither general relativity nor quantum field theory is derived from this construction.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.arbitrary_positive_subcritical_daughter",
+        "SubcriticalDM.inverse_gap_history_gate",
+        "SubcriticalDM.stable_iff_subcritical"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.Stable",
+        "SubcriticalDM.arbitrary_positive_subcritical_daughter",
+        "SubcriticalDM.historyRate",
+        "SubcriticalDM.historyRate._proof_1",
+        "SubcriticalDM.historyRate.eq_1",
+        "SubcriticalDM.inverse_gap_history_gate",
+        "SubcriticalDM.stable_iff_subcritical"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.crossing_factorization": {
+      "statement": "∀ (b : ℕ) {Mc x y : ℝ}, 0 < Mc → 0 < x → (y / x) ^ b = (Mc / x) ^ b * SubcriticalDM.terminalCDF b Mc y",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.terminalCDF"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.effective_mass_bounds": {
+      "statement": "∀ {ι : Type u_1} (s : Finset ι) (w r : ι → ℝ) (Mc : ℝ),\n  (∀ i ∈ s, 0 ≤ w i) →\n    (∀ i ∈ s, 0 ≤ r i) →\n      (∀ i ∈ s, r i ^ 2 ≤ Mc) →\n        0 < SubcriticalDM.rootMoment s w r 0 →\n          0 < SubcriticalDM.rootMoment s w r 2 →\n            SubcriticalDM.rootMoment s w r 2 / SubcriticalDM.rootMoment s w r 0 ≤\n                (SubcriticalDM.rootMoment s w r 3 / SubcriticalDM.rootMoment s w r 2) ^ 2 ∧\n              (SubcriticalDM.rootMoment s w r 3 / SubcriticalDM.rootMoment s w r 2) ^ 2 ≤\n                  SubcriticalDM.rootMoment s w r 4 / SubcriticalDM.rootMoment s w r 2 ∧\n                SubcriticalDM.rootMoment s w r 4 / SubcriticalDM.rootMoment s w r 2 ≤ Mc",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "moments",
+      "phaseSources": [
+        7,
+        8
+      ],
+      "physicalInterpretation": "Finite weighted and integral effective masses. The upper portion of the integral chain and the stronger support bound do not require finite count measure.",
+      "modelAssumptionIds": [
+        "MARK_SUPPORT"
+      ],
+      "limitations": "The integral versions require the indicated moments to be integrable. Equality classification is discussed mathematically in the report.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.root_moment_cauchy",
+        "SubcriticalDM.root_moment_nonneg"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.rootMoment",
+        "SubcriticalDM.root_moment_cauchy",
+        "SubcriticalDM.root_moment_nonneg"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.electromagnetic_silence_not_stable": {
+      "statement": "∀ {M : ℝ},\n  M ≤ 1 → SubcriticalDM.twoChannelRate M false = 0 ∧ ¬SubcriticalDM.Stable SubcriticalDM.twoChannelRate M",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "gate",
+      "phaseSources": [
+        2,
+        5,
+        8
+      ],
+      "physicalInterpretation": "The specified gate defines a maximum stable mass; small positive rate is distinct from exact silence. A two-channel countermodel distinguishes electromagnetic silence.",
+      "modelAssumptionIds": [],
+      "limitations": "The hard gate is a model input. The positive suppression counterexample is independent of the gate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.Stable",
+        "SubcriticalDM.hardRate",
+        "SubcriticalDM.twoChannelRate"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.eventual_crossing": {
+      "statement": "∀ {s : ℕ → ℝ} {q : ℝ},\n  0 ≤ q →\n    q < 1 →\n      s 0 ≤ 1 →\n        (∀ (n : ℕ), 0 ≤ s n) → (∀ (n : ℕ), s (n + 1) ≤ q * s n) → Filter.Tendsto s Filter.atTop (nhds 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.geometric_survival_bound"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.geometric_survival_bound"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.exact_different_maxima": {
+      "statement": "SubcriticalDM.occupiedMaximum SubcriticalDM.populationA = 1 ∧\n  SubcriticalDM.occupiedMaximum SubcriticalDM.populationB = 16 / 25",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "inference",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Exact arithmetic verifies insensitivity of the selected moments to the occupied maximum. Static support can also fit distinct unoccupied activation intervals.",
+      "modelAssumptionIds": [],
+      "limitations": "No conclusion about the full joint gravitational field law or information in a direct dynamical experiment.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.occupiedMaximum",
+        "SubcriticalDM.populationA",
+        "SubcriticalDM.populationB"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.exact_matching_moments": {
+      "statement": "SubcriticalDM.observedMoments SubcriticalDM.populationA =\n  SubcriticalDM.observedMoments SubcriticalDM.populationB",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "inference",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Exact arithmetic verifies insensitivity of the selected moments to the occupied maximum. Static support can also fit distinct unoccupied activation intervals.",
+      "modelAssumptionIds": [],
+      "limitations": "No conclusion about the full joint gravitational field law or information in a direct dynamical experiment.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.observedMoments",
+        "SubcriticalDM.populationA",
+        "SubcriticalDM.populationB"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.exponential_survival_is_positive": {
+      "statement": "(∀ (t : ℝ), 0 < Real.exp (-t)) ∧ Filter.Tendsto (fun t => Real.exp (-t)) Filter.atTop (nhds 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "gate",
+      "phaseSources": [
+        2,
+        5,
+        8
+      ],
+      "physicalInterpretation": "The specified gate defines a maximum stable mass; small positive rate is distinct from exact silence. A two-channel countermodel distinguishes electromagnetic silence.",
+      "modelAssumptionIds": [],
+      "limitations": "The hard gate is a model input. The positive suppression counterexample is independent of the gate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.finite_time_channel_closure": {
+      "statement": "∀ (close : ℝ),\n  (∀ time < close, 0 < SubcriticalDM.switchedRate close time) ∧\n    ∀ time ≥ close, SubcriticalDM.switchedRate close time = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "gate",
+      "phaseSources": [
+        2,
+        5,
+        8
+      ],
+      "physicalInterpretation": "The specified gate defines a maximum stable mass; small positive rate is distinct from exact silence. A two-channel countermodel distinguishes electromagnetic silence.",
+      "modelAssumptionIds": [],
+      "limitations": "The hard gate is a model input. The positive suppression counterexample is independent of the gate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.switchedRate"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.first_entry_cdf_limit": {
+      "statement": "∀ {surv cdf : ℕ → ℝ} {F : ℝ},\n  surv 0 = 1 →\n    cdf 0 = 0 →\n      (∀ (n : ℕ), cdf (n + 1) = cdf n + (surv n - surv (n + 1)) * F) →\n        Filter.Tendsto surv Filter.atTop (nhds 0) → Filter.Tendsto cdf Filter.atTop (nhds F)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.fixed_fraction_has_distinct_endings": {
+      "statement": "1 < 101 / 100 ∧\n  1 < 13 / 10 ∧\n    0 < 73 / 100 * (101 / 100) ∧\n      73 / 100 * (101 / 100) < 1 ∧\n        0 < 73 / 100 * (13 / 10) ∧\n          73 / 100 * (13 / 10) < 1 ∧ 73 / 100 * (101 / 100) ≠ 73 / 100 * (13 / 10)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.gap_daughter_bound": {
+      "statement": "∀ {x y e : ℝ}, 0 < x → 1 / 2 / x ≤ e → y ^ 2 = x ^ 2 - 2 * x * e → y ^ 2 ≤ x ^ 2 - 1",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "overshoot",
+      "phaseSources": [
+        6,
+        8
+      ],
+      "physicalInterpretation": "Near-threshold kinematic jumps overshoot. Any positive subcritical daughter mass has a compatible supercritical parent close enough to the edge.",
+      "modelAssumptionIds": [
+        "GEOMETRIC_GAP",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Constructive kinematic witnesses, with no claim that the full physics realizes them.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.gate_allows_nongravitating_model": {
+      "statement": "∃ C,\n  SubcriticalDM.ExactGate (fun M x => SubcriticalDM.hardRate 1 M) 1 ∧\n    SubcriticalDM.Stable (fun M x => SubcriticalDM.hardRate 1 M) (1 / 2) ∧ ¬C.gravitational (1 / 2)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "consistency",
+      "phaseSources": [
+        6,
+        8
+      ],
+      "physicalInterpretation": "Satisfiable abstract models for conditional stable masses, a positive terminal witness, and reactivation. Rates alone do not imply gravitational coupling.",
+      "modelAssumptionIds": [],
+      "limitations": "A positive abstract rate and a supported history are assigned in a model. Neither general relativity nor quantum field theory is derived from this construction.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.hard_gate_model",
+        "SubcriticalDM.stable_iff_subcritical"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.Couplings",
+        "SubcriticalDM.Couplings.gravitational",
+        "SubcriticalDM.Couplings.mk",
+        "SubcriticalDM.ExactGate",
+        "SubcriticalDM.Stable",
+        "SubcriticalDM.hardRate",
+        "SubcriticalDM.hard_gate_model",
+        "SubcriticalDM.stable_iff_subcritical"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.geometric_balanced_critical": {
+      "statement": "∀ {hbar c G η : ℝ},\n  0 < η → √(SubcriticalDM.gapNumerator hbar c G η) = √(Real.pi / η) * SubcriticalDM.planckMass hbar c G",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometry",
+      "phaseSources": [
+        5,
+        6,
+        8
+      ],
+      "physicalInterpretation": "A postulated inverse-mass gap gives sharp kinematic crossings and a distinct boundary with zero daughter mass.",
+      "modelAssumptionIds": [
+        "SI_DEFINITIONS",
+        "GEOMETRIC_GAP",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Conditional support; cannot justify a gap, establish a new universal law, or require an actual transition. For the physical reading the gap coefficient is positive.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.gapNumerator",
+        "SubcriticalDM.planckMass"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.geometric_balanced_supported": {
+      "statement": "∀ {hbar c G η M : ℝ},\n  0 < hbar →\n    0 < c →\n      0 < G →\n        0 < η →\n          0 < M →\n            (SubcriticalDM.balancedSupport (SubcriticalDM.gapNumerator hbar c G η) M ↔\n              √(Real.pi / η) * SubcriticalDM.planckMass hbar c G < M)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometry",
+      "phaseSources": [
+        5,
+        6,
+        8
+      ],
+      "physicalInterpretation": "A postulated inverse-mass gap gives sharp kinematic crossings and a distinct boundary with zero daughter mass.",
+      "modelAssumptionIds": [
+        "SI_DEFINITIONS",
+        "GEOMETRIC_GAP",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Conditional support; cannot justify a gap, establish a new universal law, or require an actual transition. For the physical reading the gap coefficient is positive.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.balanced_support_iff",
+        "SubcriticalDM.geometric_balanced_critical",
+        "SubcriticalDM.square_threshold"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.balancedSupport",
+        "SubcriticalDM.balanced_support_iff",
+        "SubcriticalDM.gapNumerator",
+        "SubcriticalDM.geometric_balanced_critical",
+        "SubcriticalDM.planckMass",
+        "SubcriticalDM.square_threshold"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.geometric_gap_units": {
+      "statement": "∀ {hbar c G η M : ℝ},\n  c ≠ 0 →\n    G ≠ 0 →\n      η ≠ 0 →\n        M ≠ 0 →\n          SubcriticalDM.minPhotonEnergy hbar c G η M / c ^ 2 = SubcriticalDM.gapNumerator hbar c G η / M",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometry",
+      "phaseSources": [
+        5,
+        6,
+        8
+      ],
+      "physicalInterpretation": "A postulated inverse-mass gap gives sharp kinematic crossings and a distinct boundary with zero daughter mass.",
+      "modelAssumptionIds": [
+        "SI_DEFINITIONS",
+        "GEOMETRIC_GAP",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Conditional support; cannot justify a gap, establish a new universal law, or require an actual transition. For the physical reading the gap coefficient is positive.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.gapNumerator",
+        "SubcriticalDM.minPhotonEnergy"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.geometric_minimum": {
+      "statement": "∀ {G M c hbar η wave : ℝ},\n  0 < G →\n    0 < M →\n      0 < c →\n        0 < hbar →\n          0 < η →\n            0 < wave →\n              (wave ≤ η * SubcriticalDM.schwarzschildRadius G M c ↔\n                SubcriticalDM.minPhotonEnergy hbar c G η M ≤\n                  SubcriticalDM.photonEnergy (2 * Real.pi * hbar) c wave)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometry",
+      "phaseSources": [
+        5,
+        6,
+        8
+      ],
+      "physicalInterpretation": "A postulated inverse-mass gap gives sharp kinematic crossings and a distinct boundary with zero daughter mass.",
+      "modelAssumptionIds": [
+        "SI_DEFINITIONS",
+        "GEOMETRIC_GAP",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Conditional support; cannot justify a gap, establish a new universal law, or require an actual transition. For the physical reading the gap coefficient is positive.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.schwarzschildRadius_pos"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.minPhotonEnergy",
+        "SubcriticalDM.photonEnergy",
+        "SubcriticalDM.schwarzschildRadius",
+        "SubcriticalDM.schwarzschildRadius._proof_1",
+        "SubcriticalDM.schwarzschildRadius_pos"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.geometric_single_critical": {
+      "statement": "∀ {hbar c G η : ℝ},\n  0 < η →\n    √(2 * SubcriticalDM.gapNumerator hbar c G η) = √(2 * Real.pi / η) * SubcriticalDM.planckMass hbar c G",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometry",
+      "phaseSources": [
+        5,
+        6,
+        8
+      ],
+      "physicalInterpretation": "A postulated inverse-mass gap gives sharp kinematic crossings and a distinct boundary with zero daughter mass.",
+      "modelAssumptionIds": [
+        "SI_DEFINITIONS",
+        "GEOMETRIC_GAP",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Conditional support; cannot justify a gap, establish a new universal law, or require an actual transition. For the physical reading the gap coefficient is positive.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.gapNumerator",
+        "SubcriticalDM.planckMass"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.geometric_single_supported": {
+      "statement": "∀ {hbar c G η M : ℝ},\n  0 < hbar →\n    0 < c →\n      0 < G →\n        0 < η →\n          0 < M →\n            (SubcriticalDM.singleSupport (SubcriticalDM.gapNumerator hbar c G η) M ↔\n              √(2 * Real.pi / η) * SubcriticalDM.planckMass hbar c G < M)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometry",
+      "phaseSources": [
+        5,
+        6,
+        8
+      ],
+      "physicalInterpretation": "A postulated inverse-mass gap gives sharp kinematic crossings and a distinct boundary with zero daughter mass.",
+      "modelAssumptionIds": [
+        "SI_DEFINITIONS",
+        "GEOMETRIC_GAP",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Conditional support; cannot justify a gap, establish a new universal law, or require an actual transition. For the physical reading the gap coefficient is positive.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.geometric_single_critical",
+        "SubcriticalDM.single_support_iff",
+        "SubcriticalDM.square_threshold"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.gapNumerator",
+        "SubcriticalDM.geometric_single_critical",
+        "SubcriticalDM.planckMass",
+        "SubcriticalDM.singleSupport",
+        "SubcriticalDM.single_support_iff",
+        "SubcriticalDM.square_threshold"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.geometric_survival_bound": {
+      "statement": "∀ {s : ℕ → ℝ} {q : ℝ}, 0 ≤ q → s 0 ≤ 1 → (∀ (n : ℕ), s (n + 1) ≤ q * s n) → ∀ (n : ℕ), s n ≤ q ^ n",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.hard_gate_model": {
+      "statement": "∀ {Mc : ℝ}, 0 < Mc → SubcriticalDM.ExactGate (fun M x => SubcriticalDM.hardRate Mc M) Mc",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "gate",
+      "phaseSources": [
+        2,
+        5,
+        8
+      ],
+      "physicalInterpretation": "The specified gate defines a maximum stable mass; small positive rate is distinct from exact silence. A two-channel countermodel distinguishes electromagnetic silence.",
+      "modelAssumptionIds": [],
+      "limitations": "The hard gate is a model input. The positive suppression counterexample is independent of the gate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.ExactGate",
+        "SubcriticalDM.hardRate"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.high_typical_resource_allows_low_history": {
+      "statement": "∃ high low,\n  high.initial = low.initial ∧\n    SubcriticalDM.ReducesMass id high ∧\n      SubcriticalDM.ReducesMass id low ∧ high.required > high.initial ∧ SubcriticalDM.Admissible id low",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "resources",
+      "phaseSources": [
+        5,
+        6,
+        8
+      ],
+      "physicalInterpretation": "A uniform necessary floor above the budget excludes every reducing history. A typical or average value cannot serve as that lower bound.",
+      "modelAssumptionIds": [],
+      "limitations": "The theorem formalizes the sufficiency of the floor, without deriving a physical floor or computing quantum transition amplitudes.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.Admissible",
+        "SubcriticalDM.History",
+        "SubcriticalDM.History.final",
+        "SubcriticalDM.History.initial",
+        "SubcriticalDM.History.mk",
+        "SubcriticalDM.History.required",
+        "SubcriticalDM.ReducesMass"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.holtsmark_rescale": {
+      "statement": "∀ {A G I a : ℝ},\n  0 ≤ I →\n    0 ≤ a → SubcriticalDM.holtsmarkScale A G (a * I) = a ^ (2 / 3) * SubcriticalDM.holtsmarkScale A G I",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "gravity",
+      "phaseSources": [
+        7,
+        8
+      ],
+      "physicalInterpretation": "Algebraic gravity scale relations and the probability of zero under the Mathlib Poisson count law.",
+      "modelAssumptionIds": [
+        "GRAVITY_SCALE_FORMULA"
+      ],
+      "limitations": "No field distribution, marked process construction, or nearest-neighbour void relationship is derived from these scalings.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.holtsmarkScale",
+        "SubcriticalDM.holtsmarkScale._proof_1",
+        "SubcriticalDM.holtsmarkScale._proof_2"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.integral_product_cauchy": {
+      "statement": "∀ {X : Type u_1} [inst : MeasurableSpace X] (μ : MeasureTheory.Measure X) (f g : X → ℝ),\n  MeasureTheory.Integrable (fun x => f x ^ 2) μ →\n    MeasureTheory.Integrable (fun x => g x ^ 2) μ →\n      MeasureTheory.Integrable (fun x => f x * g x) μ →\n        0 < ∫ (x : X), f x ^ 2 ∂μ →\n          (∫ (x : X), f x * g x ∂μ) ^ 2 ≤ (∫ (x : X), f x ^ 2 ∂μ) * ∫ (x : X), g x ^ 2 ∂μ",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "moments",
+      "phaseSources": [
+        7,
+        8
+      ],
+      "physicalInterpretation": "Finite weighted and integral effective masses. The upper portion of the integral chain and the stronger support bound do not require finite count measure.",
+      "modelAssumptionIds": [],
+      "limitations": "The integral versions require the indicated moments to be integrable. Equality classification is discussed mathematically in the report.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.integrated_parent_independence": {
+      "statement": "∀ {ι : Type u_1} (s : Finset ι) (w parent : ι → ℝ) (b : ℕ) {Mc y : ℝ},\n  0 < Mc →\n    (∀ i ∈ s, 0 < parent i) →\n      ∑ i ∈ s, w i * (y / parent i) ^ b =\n        (∑ i ∈ s, w i * (Mc / parent i) ^ b) * SubcriticalDM.terminalCDF b Mc y",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.crossing_factorization"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.crossing_factorization",
+        "SubcriticalDM.terminalCDF"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.inverse_gap_consistent_gate": {
+      "statement": "SubcriticalDM.ExactGate SubcriticalDM.supportRate 1",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "consistency",
+      "phaseSources": [
+        6,
+        8
+      ],
+      "physicalInterpretation": "Satisfiable abstract models for conditional stable masses, a positive terminal witness, and reactivation. Rates alone do not imply gravitational coupling.",
+      "modelAssumptionIds": [
+        "GEOMETRIC_GAP"
+      ],
+      "limitations": "A positive abstract rate and a supported history are assigned in a model. Neither general relativity nor quantum field theory is derived from this construction.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.single_support_iff"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ExactGate",
+        "SubcriticalDM.singleSupport",
+        "SubcriticalDM.single_support_iff",
+        "SubcriticalDM.supportRate",
+        "SubcriticalDM.supportRate._proof_1",
+        "SubcriticalDM.supportRate.eq_1"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.inverse_gap_history_gate": {
+      "statement": "SubcriticalDM.ExactGate SubcriticalDM.historyRate 1",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "consistency",
+      "phaseSources": [
+        6,
+        8
+      ],
+      "physicalInterpretation": "Satisfiable abstract models for conditional stable masses, a positive terminal witness, and reactivation. Rates alone do not imply gravitational coupling.",
+      "modelAssumptionIds": [
+        "GEOMETRIC_GAP",
+        "DYNAMICAL_REALIZATION"
+      ],
+      "limitations": "A positive abstract rate and a supported history are assigned in a model. Neither general relativity nor quantum field theory is derived from this construction.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.single_support_iff"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ExactGate",
+        "SubcriticalDM.historyRate",
+        "SubcriticalDM.historyRate._proof_1",
+        "SubcriticalDM.historyRate.eq_1",
+        "SubcriticalDM.singleSupport",
+        "SubcriticalDM.singleSupport._proof_1",
+        "SubcriticalDM.single_support_iff"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.linear_tidal_density": {
+      "statement": "∀ (B G ρ a : ℝ), SubcriticalDM.tidalScale B G (a * ρ) = a * SubcriticalDM.tidalScale B G ρ",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "gravity",
+      "phaseSources": [
+        7,
+        8
+      ],
+      "physicalInterpretation": "Algebraic gravity scale relations and the probability of zero under the Mathlib Poisson count law.",
+      "modelAssumptionIds": [
+        "GRAVITY_SCALE_FORMULA"
+      ],
+      "limitations": "No field distribution, marked process construction, or nearest-neighbour void relationship is derived from these scalings.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.tidalScale"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.mass_weighted_density": {
+      "statement": "∀ {b : ℕ},\n  0 < b →\n    ∀ {Mc y : ℝ},\n      0 < Mc →\n        y * SubcriticalDM.terminalDensity b Mc y / (↑b / (↑b + 1) * Mc) =\n          SubcriticalDM.terminalDensity (b + 1) Mc y",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.terminalDensity"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.maximal_stable_mass": {
+      "statement": "∀ {Ch : Type u_1} {rate : ℝ → Ch → ℝ} {Mc : ℝ},\n  SubcriticalDM.ExactGate rate Mc →\n    SubcriticalDM.Stable rate Mc ∧ ∀ (M : ℝ), SubcriticalDM.Stable rate M → M ≤ Mc",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "gate",
+      "phaseSources": [
+        2,
+        5,
+        8
+      ],
+      "physicalInterpretation": "The specified gate defines a maximum stable mass; small positive rate is distinct from exact silence. A two-channel countermodel distinguishes electromagnetic silence.",
+      "modelAssumptionIds": [
+        "ALL_CHANNEL_GATE"
+      ],
+      "limitations": "The hard gate is a model input. The positive suppression counterexample is independent of the gate.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.stable_iff_subcritical"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ExactGate",
+        "SubcriticalDM.Stable",
+        "SubcriticalDM.stable_iff_subcritical"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.measure_effective_lower": {
+      "statement": "∀ {X : Type u_1} [inst : MeasurableSpace X] (μ : MeasureTheory.Measure X) (r : X → ℝ),\n  (∀ᵐ (x : X) ∂μ, 0 ≤ r x) →\n    MeasureTheory.Integrable (fun x => 1) μ →\n      MeasureTheory.Integrable r μ →\n        MeasureTheory.Integrable (fun x => r x ^ 2) μ →\n          MeasureTheory.Integrable (fun x => r x ^ 3) μ →\n            0 < SubcriticalDM.measureMoment μ r 0 →\n              0 < SubcriticalDM.measureMoment μ r 2 →\n                SubcriticalDM.measureMoment μ r 2 / SubcriticalDM.measureMoment μ r 0 ≤\n                  (SubcriticalDM.measureMoment μ r 3 / SubcriticalDM.measureMoment μ r 2) ^ 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "moments",
+      "phaseSources": [
+        7,
+        8
+      ],
+      "physicalInterpretation": "Finite weighted and integral effective masses. The upper portion of the integral chain and the stronger support bound do not require finite count measure.",
+      "modelAssumptionIds": [],
+      "limitations": "The integral versions require the indicated moments to be integrable. Equality classification is discussed mathematically in the report.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.integral_product_cauchy"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.integral_product_cauchy",
+        "SubcriticalDM.measureMoment"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.measure_effective_middle": {
+      "statement": "∀ {X : Type u_1} [inst : MeasurableSpace X] (μ : MeasureTheory.Measure X) (r : X → ℝ),\n  MeasureTheory.Integrable (fun x => r x ^ 2) μ →\n    MeasureTheory.Integrable (fun x => r x ^ 3) μ →\n      MeasureTheory.Integrable (fun x => r x ^ 4) μ →\n        0 < SubcriticalDM.measureMoment μ r 2 →\n          (SubcriticalDM.measureMoment μ r 3 / SubcriticalDM.measureMoment μ r 2) ^ 2 ≤\n            SubcriticalDM.measureMoment μ r 4 / SubcriticalDM.measureMoment μ r 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "moments",
+      "phaseSources": [
+        7,
+        8
+      ],
+      "physicalInterpretation": "Finite weighted and integral effective masses. The upper portion of the integral chain and the stronger support bound do not require finite count measure.",
+      "modelAssumptionIds": [],
+      "limitations": "The integral versions require the indicated moments to be integrable. Equality classification is discussed mathematically in the report.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.integral_product_cauchy"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.integral_product_cauchy",
+        "SubcriticalDM.measureMoment"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.measure_power_effective_le": {
+      "statement": "∀ {X : Type u_1} [inst : MeasurableSpace X] (μ : MeasureTheory.Measure X) (mass : X → ℝ) (Mc : ℝ),\n  (∀ᵐ (x : X) ∂μ, 0 ≤ mass x ∧ mass x ≤ Mc) →\n    MeasureTheory.Integrable mass μ →\n      MeasureTheory.Integrable (fun x => mass x ^ 2) μ →\n        0 < ∫ (x : X), mass x ∂μ → SubcriticalDM.measureMoment μ mass 2 / ∫ (x : X), mass x ∂μ ≤ Mc",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "moments",
+      "phaseSources": [
+        7,
+        8
+      ],
+      "physicalInterpretation": "Finite weighted and integral effective masses. The upper portion of the integral chain and the stronger support bound do not require finite count measure.",
+      "modelAssumptionIds": [
+        "MARK_SUPPORT"
+      ],
+      "limitations": "The integral versions require the indicated moments to be integrable. Equality classification is discussed mathematically in the report.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.measureMoment"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.measure_stronger_support_bound": {
+      "statement": "∀ {X : Type u_1} [inst : MeasurableSpace X] (μ : MeasureTheory.Measure X) (r : X → ℝ) (Mc : ℝ),\n  0 ≤ Mc →\n    (∀ᵐ (x : X) ∂μ, 0 ≤ r x ∧ r x ^ 2 ≤ Mc) →\n      MeasureTheory.Integrable (fun x => r x ^ 3) μ →\n        MeasureTheory.Integrable (fun x => r x ^ 4) μ →\n          0 < SubcriticalDM.measureMoment μ r 3 →\n            (SubcriticalDM.measureMoment μ r 4 / SubcriticalDM.measureMoment μ r 3) ^ 2 ≤ Mc",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "moments",
+      "phaseSources": [
+        7,
+        8
+      ],
+      "physicalInterpretation": "Finite weighted and integral effective masses. The upper portion of the integral chain and the stronger support bound do not require finite count measure.",
+      "modelAssumptionIds": [
+        "MARK_SUPPORT"
+      ],
+      "limitations": "The integral versions require the indicated moments to be integrable. Equality classification is discussed mathematically in the report.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.measureMoment"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.merger_strict_count_loss": {
+      "statement": "∀ {α : Type u_1} {input output : List α},\n  SubcriticalDM.mergerStep input output → output.length < input.length",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "population",
+      "phaseSources": [
+        6,
+        8
+      ],
+      "physicalInterpretation": "Classify both sides of the activation mass with kinematic examples. Closed two-to-at-most-one steps strictly reduce population count.",
+      "modelAssumptionIds": [
+        "POPULATION_UPDATE"
+      ],
+      "limitations": "No capture, merger rates, continuum stationarity or field dynamics are derived.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.mergerStep",
+        "SubcriticalDM.merger_strict_count_loss._proof_1"
+      ],
+      "foundationalAxioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.moments_do_not_determine_maximum": {
+      "statement": "¬∃ recover,\n    ∀ (xs : List (ℚ × ℚ)), recover (SubcriticalDM.observedMoments xs) = SubcriticalDM.occupiedMaximum xs",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "inference",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Exact arithmetic verifies insensitivity of the selected moments to the occupied maximum. Static support can also fit distinct unoccupied activation intervals.",
+      "modelAssumptionIds": [],
+      "limitations": "No conclusion about the full joint gravitational field law or information in a direct dynamical experiment.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.exact_different_maxima",
+        "SubcriticalDM.exact_matching_moments"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.exact_different_maxima",
+        "SubcriticalDM.exact_matching_moments",
+        "SubcriticalDM.observedMoments",
+        "SubcriticalDM.occupiedMaximum",
+        "SubcriticalDM.populationA",
+        "SubcriticalDM.populationB"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.no_merging_fixed_population": {
+      "statement": "∀ {α : Type u_1} {x : List α}, ¬SubcriticalDM.mergerStep x x",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "population",
+      "phaseSources": [
+        6,
+        8
+      ],
+      "physicalInterpretation": "Classify both sides of the activation mass with kinematic examples. Closed two-to-at-most-one steps strictly reduce population count.",
+      "modelAssumptionIds": [
+        "POPULATION_UPDATE"
+      ],
+      "limitations": "No capture, merger rates, continuum stationarity or field dynamics are derived.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.merger_strict_count_loss"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.mergerStep",
+        "SubcriticalDM.merger_strict_count_loss"
+      ],
+      "foundationalAxioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.no_positive_daughter_floor": {
+      "statement": "∀ {ε : ℝ}, 0 < ε → ∃ x y e, 1 < x ∧ 0 < y ∧ y < ε ∧ y < 1 ∧ 1 / 2 / x ≤ e ∧ y ^ 2 = x ^ 2 - 2 * x * e",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "overshoot",
+      "phaseSources": [
+        6,
+        8
+      ],
+      "physicalInterpretation": "Near-threshold kinematic jumps overshoot. Any positive subcritical daughter mass has a compatible supercritical parent close enough to the edge.",
+      "modelAssumptionIds": [
+        "GEOMETRIC_GAP",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Constructive kinematic witnesses, with no claim that the full physics realizes them.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.arbitrary_positive_subcritical_daughter"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.arbitrary_positive_subcritical_daughter"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.outside_projection_unreachable": {
+      "statement": "∀ {V : Type u_1} {p f : V → V},\n  Function.Commute p f → ∀ {v w : V}, p v = v → p w ≠ w → ∀ (n : ℕ), f^[n] v ≠ w",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "projected",
+      "phaseSources": [
+        5
+      ],
+      "physicalInterpretation": "A commuting one-step map preserves the projection-fixed sector under any number of steps.",
+      "modelAssumptionIds": [
+        "PROJECTED_DYNAMICS"
+      ],
+      "limitations": "Function-level proof applies to finite linear maps; it does not derive projection commutation from a Hamiltonian or construct infinite-dimensional dynamics.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.commuting_projection_iterate"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.commuting_projection_iterate"
+      ],
+      "foundationalAxioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.overshoot_below_gate": {
+      "statement": "∀ {x y e : ℝ}, 1 < x → x < √2 → 0 < y → 1 / 2 / x ≤ e → y ^ 2 = x ^ 2 - 2 * x * e → y < 1",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "overshoot",
+      "phaseSources": [
+        6,
+        8
+      ],
+      "physicalInterpretation": "Near-threshold kinematic jumps overshoot. Any positive subcritical daughter mass has a compatible supercritical parent close enough to the edge.",
+      "modelAssumptionIds": [
+        "GEOMETRIC_GAP",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Constructive kinematic witnesses, with no claim that the full physics realizes them.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.gap_daughter_bound"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.gap_daughter_bound"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.photonEnergy_pos": {
+      "statement": "∀ {h c wave : ℝ}, 0 < h → 0 < c → 0 < wave → 0 < SubcriticalDM.photonEnergy h c wave",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "foundations",
+      "phaseSources": [
+        1,
+        4,
+        6
+      ],
+      "physicalInterpretation": "Positivity under positive physical parameters.",
+      "modelAssumptionIds": [
+        "SI_DEFINITIONS"
+      ],
+      "limitations": "Algebra of the adopted classical definitions, with no spacetime geometry or process derived.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.photonEnergy"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.photon_recoil": {
+      "statement": "∀ {M d c e p : ℝ},\n  0 < M →\n    0 < c → SubcriticalDM.OnShellDaughter M d c e p → p * c = e → e = (M ^ 2 - d ^ 2) * c ^ 2 / (2 * M)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "recoil",
+      "phaseSources": [
+        1,
+        4,
+        6
+      ],
+      "physicalInterpretation": "Four-momentum accounting in the parent rest frame fixes the recoil budget and allows arbitrarily soft kinematic witnesses. A balanced radiation system can exceed the single-photon cap.",
+      "modelAssumptionIds": [
+        "RELATIVISTIC_CONSERVATION",
+        "SI_DEFINITIONS"
+      ],
+      "limitations": "No nonzero emission probability, spin selection rules, generic spacetime, or physical massless daughter is inferred.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.OnShellDaughter"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.poisson_zero_mass": {
+      "statement": "∀ (r : NNReal), ProbabilityTheory.poissonPMFReal r 0 = Real.exp (-↑r)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "gravity",
+      "phaseSources": [
+        7,
+        8
+      ],
+      "physicalInterpretation": "Algebraic gravity scale relations and the probability of zero under the Mathlib Poisson count law.",
+      "modelAssumptionIds": [],
+      "limitations": "No field distribution, marked process construction, or nearest-neighbour void relationship is derived from these scalings.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.positive_average_does_not_exclude_small_transition": {
+      "statement": "∃ hi lo w budget, 0 < w ∧ w < 1 ∧ w * hi + (1 - w) * lo > budget ∧ 0 < lo ∧ lo ≤ budget",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "resources",
+      "phaseSources": [
+        5,
+        6,
+        8
+      ],
+      "physicalInterpretation": "A uniform necessary floor above the budget excludes every reducing history. A typical or average value cannot serve as that lower bound.",
+      "modelAssumptionIds": [],
+      "limitations": "The theorem formalizes the sufficiency of the floor, without deriving a physical floor or computing quantum transition amplitudes.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.positive_rate_not_stable": {
+      "statement": "∀ {Ch : Type u_1} {rate : ℝ → Ch → ℝ} {M : ℝ} {ch : Ch}, 0 < rate M ch → ¬SubcriticalDM.Stable rate M",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "gate",
+      "phaseSources": [
+        2,
+        5,
+        8
+      ],
+      "physicalInterpretation": "The specified gate defines a maximum stable mass; small positive rate is distinct from exact silence. A two-channel countermodel distinguishes electromagnetic silence.",
+      "modelAssumptionIds": [],
+      "limitations": "The hard gate is a model input. The positive suppression counterexample is independent of the gate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.Stable"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.probability_integral": {
+      "statement": "∀ {b : ℕ},\n  0 < b →\n    ∀ {Mc y : ℝ},\n      0 < Mc →\n        ∫ (x : ℝ) in 0 ..y, SubcriticalDM.terminalDensity b Mc x = SubcriticalDM.terminalCDF b Mc y",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.terminalCDF",
+        "SubcriticalDM.terminalDensity"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.quadratic_gravity_covariance": {
+      "statement": "∀ (K G I a : ℝ), SubcriticalDM.covarianceScale K (a * G) I = a ^ 2 * SubcriticalDM.covarianceScale K G I",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "gravity",
+      "phaseSources": [
+        7,
+        8
+      ],
+      "physicalInterpretation": "Algebraic gravity scale relations and the probability of zero under the Mathlib Poisson count law.",
+      "modelAssumptionIds": [
+        "GRAVITY_SCALE_FORMULA"
+      ],
+      "limitations": "No field distribution, marked process construction, or nearest-neighbour void relationship is derived from these scalings.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.covarianceScale"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.recoil_bounds": {
+      "statement": "∀ {M d c e p : ℝ},\n  0 < M →\n    0 < c →\n      0 < d →\n        d < M →\n          SubcriticalDM.OnShellDaughter M d c e p →\n            p * c = e → 0 < e ∧ e < SubcriticalDM.restEnergy M c / 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "recoil",
+      "phaseSources": [
+        1,
+        4,
+        6
+      ],
+      "physicalInterpretation": "Four-momentum accounting in the parent rest frame fixes the recoil budget and allows arbitrarily soft kinematic witnesses. A balanced radiation system can exceed the single-photon cap.",
+      "modelAssumptionIds": [
+        "RELATIVISTIC_CONSERVATION",
+        "SI_DEFINITIONS"
+      ],
+      "limitations": "No nonzero emission probability, spin selection rules, generic spacetime, or physical massless daughter is inferred.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.photon_recoil"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.OnShellDaughter",
+        "SubcriticalDM.photon_recoil",
+        "SubcriticalDM.restEnergy"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.recoil_quantile": {
+      "statement": "∀ {Mc p : ℝ}, 0 < Mc → 0 ≤ p → SubcriticalDM.terminalCDF 2 Mc (Mc * √p) = p",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.terminalCDF"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.recoil_zero_daughter": {
+      "statement": "∀ {M c e p : ℝ},\n  0 < M →\n    0 < c → SubcriticalDM.OnShellDaughter M 0 c e p → p * c = e → e = SubcriticalDM.restEnergy M c / 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "recoil",
+      "phaseSources": [
+        1,
+        4,
+        6
+      ],
+      "physicalInterpretation": "Four-momentum accounting in the parent rest frame fixes the recoil budget and allows arbitrarily soft kinematic witnesses. A balanced radiation system can exceed the single-photon cap.",
+      "modelAssumptionIds": [
+        "RELATIVISTIC_CONSERVATION",
+        "SI_DEFINITIONS"
+      ],
+      "limitations": "No nonzero emission probability, spin selection rules, generic spacetime, or physical massless daughter is inferred.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.photon_recoil"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.OnShellDaughter",
+        "SubcriticalDM.photon_recoil",
+        "SubcriticalDM.restEnergy"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.resource_floor_excludes": {
+      "statement": "∀ {State : Type u_1} {mass available : State → ℝ} {s : State} {floor : ℝ},\n  (∀ (h : SubcriticalDM.History State),\n      h.initial = s → SubcriticalDM.ReducesMass mass h → floor ≤ h.required) →\n    available s < floor →\n      ¬∃ h, h.initial = s ∧ SubcriticalDM.ReducesMass mass h ∧ SubcriticalDM.Admissible available h",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "resources",
+      "phaseSources": [
+        5,
+        6,
+        8
+      ],
+      "physicalInterpretation": "A uniform necessary floor above the budget excludes every reducing history. A typical or average value cannot serve as that lower bound.",
+      "modelAssumptionIds": [
+        "RESOURCE_FLOOR"
+      ],
+      "limitations": "The theorem formalizes the sufficiency of the floor, without deriving a physical floor or computing quantum transition amplitudes.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.Admissible",
+        "SubcriticalDM.History",
+        "SubcriticalDM.History.initial",
+        "SubcriticalDM.History.required",
+        "SubcriticalDM.ReducesMass"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.restEnergy_pos": {
+      "statement": "∀ {M c : ℝ}, 0 < M → 0 < c → 0 < SubcriticalDM.restEnergy M c",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "foundations",
+      "phaseSources": [
+        1,
+        4,
+        6
+      ],
+      "physicalInterpretation": "Positivity under positive physical parameters.",
+      "modelAssumptionIds": [
+        "SI_DEFINITIONS"
+      ],
+      "limitations": "Algebra of the adopted classical definitions, with no spacetime geometry or process derived.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.restEnergy"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.root_moment_cauchy": {
+      "statement": "∀ {ι : Type u_1} (s : Finset ι) (w r : ι → ℝ),\n  (∀ i ∈ s, 0 ≤ w i) →\n    (∀ i ∈ s, 0 ≤ r i) →\n      ∀ (a b k : ℕ),\n        2 * k = a + b →\n          SubcriticalDM.rootMoment s w r k ^ 2 ≤\n            SubcriticalDM.rootMoment s w r a * SubcriticalDM.rootMoment s w r b",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "moments",
+      "phaseSources": [
+        7,
+        8
+      ],
+      "physicalInterpretation": "Finite weighted and integral effective masses. The upper portion of the integral chain and the stronger support bound do not require finite count measure.",
+      "modelAssumptionIds": [],
+      "limitations": "The integral versions require the indicated moments to be integrable. Equality classification is discussed mathematically in the report.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.rootMoment"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.root_moment_nonneg": {
+      "statement": "∀ {ι : Type u_1} (s : Finset ι) (w r : ι → ℝ),\n  (∀ i ∈ s, 0 ≤ w i) → (∀ i ∈ s, 0 ≤ r i) → ∀ (n : ℕ), 0 ≤ SubcriticalDM.rootMoment s w r n",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "moments",
+      "phaseSources": [
+        7,
+        8
+      ],
+      "physicalInterpretation": "Finite weighted and integral effective masses. The upper portion of the integral chain and the stronger support bound do not require finite count measure.",
+      "modelAssumptionIds": [],
+      "limitations": "The integral versions require the indicated moments to be integrable. Equality classification is discussed mathematically in the report.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.rootMoment"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.same_snapshot_distinct_gates": {
+      "statement": "∃ law a b,\n  law ≠ [] ∧\n    a ≠ b ∧\n      SubcriticalDM.ExactGate (fun x x_1 => SubcriticalDM.hardRate a x) a ∧\n        SubcriticalDM.ExactGate (fun x x_1 => SubcriticalDM.hardRate b x) b ∧\n          ∀ x ∈ law,\n            SubcriticalDM.Stable (fun m x => SubcriticalDM.hardRate a m) x ∧\n              SubcriticalDM.Stable (fun m x => SubcriticalDM.hardRate b m) x",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "inference",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Exact arithmetic verifies insensitivity of the selected moments to the occupied maximum. Static support can also fit distinct unoccupied activation intervals.",
+      "modelAssumptionIds": [],
+      "limitations": "No conclusion about the full joint gravitational field law or information in a direct dynamical experiment.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.hard_gate_model",
+        "SubcriticalDM.stable_iff_subcritical"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ExactGate",
+        "SubcriticalDM.Stable",
+        "SubcriticalDM.hardRate",
+        "SubcriticalDM.hard_gate_model",
+        "SubcriticalDM.stable_iff_subcritical"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.schwarzschildRadius_pos": {
+      "statement": "∀ {G M c : ℝ}, 0 < G → 0 < M → 0 < c → 0 < SubcriticalDM.schwarzschildRadius G M c",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "foundations",
+      "phaseSources": [
+        1,
+        4,
+        6
+      ],
+      "physicalInterpretation": "Positivity under positive physical parameters.",
+      "modelAssumptionIds": [
+        "SI_DEFINITIONS"
+      ],
+      "limitations": "Algebra of the adopted classical definitions, with no spacetime geometry or process derived.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.schwarzschildRadius",
+        "SubcriticalDM.schwarzschildRadius._proof_1"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.single_boundary_requires_zero": {
+      "statement": "∀ {a M e d : ℝ}, 0 < M → M ^ 2 = 2 * a → a / M ≤ e → d ^ 2 = M ^ 2 - 2 * M * e → d = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometry",
+      "phaseSources": [
+        5,
+        6,
+        8
+      ],
+      "physicalInterpretation": "A postulated inverse-mass gap gives sharp kinematic crossings and a distinct boundary with zero daughter mass.",
+      "modelAssumptionIds": [
+        "SI_DEFINITIONS",
+        "GEOMETRIC_GAP",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Conditional support; cannot justify a gap, establish a new universal law, or require an actual transition. For the physical reading the gap coefficient is positive.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.single_support_iff": {
+      "statement": "∀ {a M : ℝ}, 0 < M → (SubcriticalDM.singleSupport a M ↔ 2 * a < M ^ 2)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometry",
+      "phaseSources": [
+        5,
+        6,
+        8
+      ],
+      "physicalInterpretation": "A postulated inverse-mass gap gives sharp kinematic crossings and a distinct boundary with zero daughter mass.",
+      "modelAssumptionIds": [
+        "SI_DEFINITIONS",
+        "GEOMETRIC_GAP",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Conditional support; cannot justify a gap, establish a new universal law, or require an actual transition. For the physical reading the gap coefficient is positive.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.singleSupport",
+        "SubcriticalDM.singleSupport._proof_1"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.square_threshold": {
+      "statement": "∀ {b M : ℝ}, 0 ≤ b → 0 < M → (b < M ^ 2 ↔ √b < M)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometry",
+      "phaseSources": [
+        5,
+        6,
+        8
+      ],
+      "physicalInterpretation": "A postulated inverse-mass gap gives sharp kinematic crossings and a distinct boundary with zero daughter mass.",
+      "modelAssumptionIds": [
+        "SI_DEFINITIONS",
+        "GEOMETRIC_GAP",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Conditional support; cannot justify a gap, establish a new universal law, or require an actual transition. For the physical reading the gap coefficient is positive.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.stable_iff_subcritical": {
+      "statement": "∀ {Ch : Type u_1} {rate : ℝ → Ch → ℝ} {M Mc : ℝ},\n  SubcriticalDM.ExactGate rate Mc → (SubcriticalDM.Stable rate M ↔ 0 < M ∧ M ≤ Mc)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "gate",
+      "phaseSources": [
+        2,
+        5,
+        8
+      ],
+      "physicalInterpretation": "The specified gate defines a maximum stable mass; small positive rate is distinct from exact silence. A two-channel countermodel distinguishes electromagnetic silence.",
+      "modelAssumptionIds": [
+        "ALL_CHANNEL_GATE"
+      ],
+      "limitations": "The hard gate is a model input. The positive suppression counterexample is independent of the gate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.ExactGate",
+        "SubcriticalDM.Stable"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.stronger_support_bound": {
+      "statement": "∀ {ι : Type u_1} (s : Finset ι) (w r : ι → ℝ) (Mc : ℝ),\n  (∀ i ∈ s, 0 ≤ w i) →\n    (∀ i ∈ s, 0 ≤ r i) →\n      0 ≤ Mc →\n        (∀ i ∈ s, r i ^ 2 ≤ Mc) →\n          0 < SubcriticalDM.rootMoment s w r 3 →\n            (SubcriticalDM.rootMoment s w r 4 / SubcriticalDM.rootMoment s w r 3) ^ 2 ≤ Mc",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "moments",
+      "phaseSources": [
+        7,
+        8
+      ],
+      "physicalInterpretation": "Finite weighted and integral effective masses. The upper portion of the integral chain and the stronger support bound do not require finite count measure.",
+      "modelAssumptionIds": [
+        "MARK_SUPPORT"
+      ],
+      "limitations": "The integral versions require the indicated moments to be integrable. Equality classification is discussed mathematically in the report.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.root_moment_nonneg"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.rootMoment",
+        "SubcriticalDM.root_moment_nonneg"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.terminal_density_nonnegative": {
+      "statement": "∀ (b : ℕ) {Mc x : ℝ}, 0 < Mc → 0 ≤ x → 0 ≤ SubcriticalDM.terminalDensity b Mc x",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.terminalDensity"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.terminal_density_normalized": {
+      "statement": "∀ {b : ℕ}, 0 < b → ∀ {Mc : ℝ}, 0 < Mc → ∫ (x : ℝ) in 0 ..Mc, SubcriticalDM.terminalDensity b Mc x = 1",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.probability_integral"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.probability_integral",
+        "SubcriticalDM.terminalCDF",
+        "SubcriticalDM.terminalDensity"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.terminal_mean": {
+      "statement": "∀ {b : ℕ},\n  0 < b →\n    ∀ {Mc : ℝ},\n      0 < Mc → ∫ (x : ℝ) in 0 ..Mc, x * SubcriticalDM.terminalDensity b Mc x = ↑b / (↑b + 1) * Mc",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.terminalDensity"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.terminal_measure_total": {
+      "statement": "∀ {b : ℕ}, 0 < b → ∀ {Mc : ℝ}, 0 < Mc → (SubcriticalDM.terminalMeasure b Mc) Set.univ = 1",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.terminal_density_nonnegative",
+        "SubcriticalDM.terminal_density_normalized"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.terminalDensity",
+        "SubcriticalDM.terminalMeasure",
+        "SubcriticalDM.terminal_density_nonnegative",
+        "SubcriticalDM.terminal_density_normalized"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.terminal_measure_zero_atom": {
+      "statement": "∀ (b : ℕ) (Mc : ℝ), (SubcriticalDM.terminalMeasure b Mc) {0} = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.terminalDensity",
+        "SubcriticalDM.terminalMeasure",
+        "SubcriticalDM.terminal_measure_zero_atom._proof_1",
+        "SubcriticalDM.terminal_measure_zero_atom._proof_2",
+        "SubcriticalDM.terminal_measure_zero_atom._proof_3",
+        "SubcriticalDM.terminal_measure_zero_atom._proof_4"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.terminal_zero_cdf": {
+      "statement": "∀ {b : ℕ}, 0 < b → ∀ {Mc : ℝ}, SubcriticalDM.terminalCDF b Mc 0 = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.terminalCDF"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.uniform_crossing_chance_bounded": {
+      "statement": "∀ {b : ℕ} {Mc parent bound : ℝ},\n  0 < Mc → 0 < parent → parent ≤ bound → (Mc / bound) ^ b ≤ (Mc / parent) ^ b",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.uniform_first_hit_law": {
+      "statement": "∀ {surv cdf : ℕ → ℝ} {b : ℕ} {Mc bound y : ℝ},\n  0 < Mc →\n    Mc < bound →\n      surv 0 = 1 →\n        cdf 0 = 0 →\n          (∀ (n : ℕ), 0 ≤ surv n) →\n            (∀ (n : ℕ), surv (n + 1) ≤ (1 - (Mc / bound) ^ b) * surv n) →\n              (∀ (n : ℕ),\n                  cdf (n + 1) = cdf n + (surv n - surv (n + 1)) * SubcriticalDM.terminalCDF b Mc y) →\n                Filter.Tendsto cdf Filter.atTop (nhds (SubcriticalDM.terminalCDF b Mc y))",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "probability",
+      "phaseSources": [
+        8
+      ],
+      "physicalInterpretation": "Normalized absolutely continuous laws, moments, quantiles and mass weighting. Under the uniform-kernel bookkeeping the CDF is independent of initial parent, and a fixed-fraction counterexample shows this is not universal.",
+      "modelAssumptionIds": [
+        "UNIFORM_KERNEL"
+      ],
+      "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.eventual_crossing",
+        "SubcriticalDM.first_entry_cdf_limit"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.eventual_crossing",
+        "SubcriticalDM.first_entry_cdf_limit",
+        "SubcriticalDM.terminalCDF"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    }
+  }
+}

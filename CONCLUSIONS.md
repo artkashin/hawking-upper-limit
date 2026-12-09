@@ -59,3 +59,24 @@ The revised subcritical-population hypothesis treats M_c as the maximum stable m
 Closed coagulation loses count whenever pair events are active and has no nonempty stationary distribution with ongoing mergers and no births. A specified mass-independent driven reset clock gives a stationary distribution in a contrasting ideal model. Below/above-threshold merger outcomes are both kinematically possible; the microscopic merger kernel is unknown. Marked Poisson gravity measures different moments, and distinct populations can match all four of the count, mass, Holtsmark and covariance moments while having different maxima. A detected effective mass can provide a lower bound under the postulate, but gravity alone cannot identify an activation threshold.
 
 [Activation and crossing](research/19-subcritical-activation-and-crossing.md) · [Merger population](research/20-coagulation-and-reactivation.md) · [Gravitational identifiability](research/21-marked-gravity-and-inference.md) · [Results and acceptance criteria](research/22-phase8-results.md)
+
+## Phase 9 formal verification
+
+The machine-checked recoil equations allow arbitrarily soft photons at
+every positive parent mass. A postulated inverse-mass resource gap gives
+exact thresholds for specified channels with positive-mass daughters.
+Single-photon recoil and balanced radiation yield different thresholds,
+and equality needs separate treatment for zero-mass final sectors.
+The gap is physically unverified.
+
+An explicit transition system realizes an upper stable mass and reaches
+arbitrarily small positive terminal masses. This construction establishes
+conditional consistency. A physical stability law would need a uniform
+necessary obstruction or protected sector for every mass-reducing channel.
+Gravitational interaction and reactivation require separate dynamical inputs.
+
+Finite and measure-theoretic moment inequalities provide conditional lower
+bounds. Exact matching populations have different occupied maxima, and the
+same occupied spectrum can admit different activation boundaries.
+
+[Report and acceptance answers](research/23-formal-verification.md) · [Proof dependencies](formal/dependency-graph.md) · [Open proof obligations](formal/proof-status.md)

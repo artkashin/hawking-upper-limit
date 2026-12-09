@@ -1,0 +1,19 @@
+# Proof status
+
+The inventory distinguishes authored theorems from additional Lean-generated
+theorem declarations. All entries reported as verified were accepted by Lean.
+The audit records transitive logical axioms for both sets of declarations.
+
+| Area | Machine-checked scope | Remaining obligation |
+|---|---|---|
+| Kinematics | Real arithmetic with positive parameters, conserved parent-frame four-momentum projected to energy and momentum magnitude, on-shell daughter | Extend to a full Lorentz-vector formulation and identify a microscopic amplitude |
+| Gap and recoil | Positive-daughter support, different single and balanced thresholds, limiting zero daughter | Supply a physical gap outside established controlled soft Hawking emission, covering every allowed history |
+| Stability | Exact gate predicate, full-history resource exclusion, commuting-map iteration, positive-rate and timed-closure examples | Derive a universal invariant obstruction or protected sector from physical dynamics. Establish complete channel coverage, including all-radiation transitions |
+| First-entry distributions | Conditional CDF factorization, cohort recurrence and limit, normalized densities, measures and zero atom | Construct the infinite path law and prove its recurrences inside Lean. Prove alternative spectral-kernel results or a physical applicability theorem |
+| Population | Invariant CM accounting and strict finite count loss | Formalize a continuum coagulation equation, physical kernels, driven stationary solutions and absorption amplitudes |
+| Moment inference | Weighted finite chain, integral comparisons, two support bounds without finite count, rational matching and distinct-gate examples | Formalize equality characterization and the continuous smearing counterexample |
+| Gravity | Algebraic rescaling and Poisson zero-count identity | Construct the specific spatial marked process, establish compensated field limits, characteristic function, nearest-neighbor process, Holtsmark law, tidal distribution and finite-window covariance from that process |
+| Quantum dynamics | Invariant fixed-point sector for an iterated commuting map | Construct the relevant Hamiltonian, prove operator domains and establish that the complete scattering dynamics reduces the sector |
+| Phase 1–5 numerical results | Existing Python suite re-executed | The semiclassical field derivations, nonadiabatic flux, spectral quadrature and rate-limited stochastic evaporation are outside this Lean verification |
+
+The open obligations have no admitted placeholders in the proof sources.
