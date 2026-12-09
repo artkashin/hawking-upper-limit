@@ -43,3 +43,11 @@ The fixed-background result admits soft Hawking photons. A pure bound on charact
 Even granting the parent gap, near-threshold allowed jumps overshoot. Terminal masses vary across histories, and excitation can restore the model's emission without making the residual universal. A viable universal ground-state proposal must protect the complete outgoing spectrum and supply independent daughter-state dynamics. The existence of a cold neutral black-hole horizon, microscopic capture, return after merger, and all-channel exact stability remain unresolved.
 
 [Creation and recoil](research/13-geometric-creation-threshold.md) · [Dynamical reachability and cycles](research/14-endpoints-and-reactivation.md) · [Results and acceptance criteria](research/15-phase6-results.md)
+
+## Phase 7 independent branch
+
+At the illustrative density and 10-microgram mass, a Poisson population yields a median nearest distance of 13.24 km, a median Holtsmark acceleration magnitude of 6.42e-27 m/s² and a point diagonal tide width of 2.41e-31 s^-2. Fluctuations distinguish the ideal granular and smooth models mathematically. Finite spatial averaging gives a well-defined covariance, whereas point variances diverge in the near-source tail. A tidal amplitude alone is density-only in the ideal point model. Joint spatial observables can in principle separate density and mass, given the location model and identifiable backgrounds.
+
+Existing static sensors do not approach typical granularity sensitivity at the benchmark. A nearby example can be stronger but has tiny static occupancy. Rare-event designs with motion require a separate speed, geometry and impulse calculation, and proposed arrays are not demonstrations. Gravity data alone cannot identify black holes. These results condition on the existence and assumed distribution of hypothetical transparent compact masses and do not depend on previous evaporation conclusions.
+
+[Spatial derivations](research/16-gravitational-granularity.md) · [Detector comparison](research/17-detectors-and-conditional-dynamics.md) · [Results and acceptance criteria](research/18-phase7-results.md)

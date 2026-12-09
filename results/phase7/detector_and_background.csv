@@ -1,0 +1,16 @@
+case,observable,units,value
+DM_one_point,Holtsmark median magnitude,m/s^2,6.416670653e-27
+DM_gradient,Tzz Cauchy interquartile halfwidth,s^-2,2.410578609e-31
+Earth,surface g,m/s^2,9.81
+Earth,spherical vertical gradient,s^-2,3.079579344e-06
+1 kg at 1 m,absolute acceleration scale,m/s^2,6.6743e-11
+70 kg at 5 m,absolute acceleration scale,m/s^2,1.868804e-10
+70 kg at 5 m,maximum principal gradient,s^-2,7.475216e-11
+air density contrast 0.01 kg/m3 at R=1 m,sphere surface acceleration,m/s^2,2.795724246e-12
+vertical reference displacement 1 nm,Earth gradient times displacement,m/s^2,3.079579344e-15
+ground motion 1 nm at 1 Hz,kinematic acceleration scaling,m/s^2,3.94784176e-08
+resonator trial,"Brownian white acceleration ASD, 1 g, 1 Hz, 300 K, Q=1e6",m/s^2/sqrt(Hz),1.020286637e-11
+1m baseline at 1 Hz,quasistatic displacement for DM gradient scale,m,6.106066949e-33
+lattice 0.3 nm separation,DM differential acceleration scale,m/s^2,7.231735828e-41
+1m continuum c_s=5000 m/s,illustrative DM strain scale,dimensionless,9.642314437e-39
+87 amu,force for one atom at median absolute g,N,9.269965111e-52

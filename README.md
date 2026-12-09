@@ -57,3 +57,12 @@ Results are in results/phase5. The scope is fundamental physics and transition a
     python -m unittest discover -s tests -v
 
 Outputs are in results/phase6. The postulated wavelength gap is studied as a separate model alongside the unchanged semiclassical baseline. No final mass is imposed.
+
+## Phase 7: Gravitational granularity
+
+[Spatial statistics](research/16-gravitational-granularity.md) · [Detectors and conditional motion](research/17-detectors-and-conditional-dynamics.md) · [Results and reproduction](research/18-phase7-results.md)
+
+    python -m experiments.granularity
+    python -m unittest discover -s tests -v
+
+Outputs are in results/phase7. This branch assumes hypothetical gravitational point masses and is independent of the origin and evaporation questions.
