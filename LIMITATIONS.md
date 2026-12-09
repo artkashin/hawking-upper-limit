@@ -13,3 +13,5 @@
 - Phase 4 finite-budget spectra are formal extrapolations of chosen occupation weights and photon scattering, with no established ultraviolet dynamics. The jump generator uses current-rest-frame clocks and reduced rates, and numerical floors have no physical significance.
 
 - Phase 5 uses exact dimensional, flat-space and finite-dimensional exercises plus formal Schwarzschild estimates. The projector and assumed support windows are explicit extra inputs. They do not define a covariant quantum field theory or determine the strong-curvature endpoint.
+
+- Phase 6's stochastic comparison assumes a wavelength gap and uniform sampling solely to test support. Real matrix elements, spin dynamics, microscopic capture, and a consistent horizon-bearing remnant theory are absent. Closed bands in the toy model are conditional on the included channels.

@@ -48,3 +48,12 @@ Use --rebuild-greybody to repeat the independent spin-one scattering calculation
     python -m unittest discover -s tests -v
 
 Results are in results/phase5. The scope is fundamental physics and transition admissibility, with no cosmological population modeling.
+
+## Phase 6: Geometric creation threshold
+
+[Wavelength and exact kinematics](research/13-geometric-creation-threshold.md) · [Reachability and mergers](research/14-endpoints-and-reactivation.md) · [Results and reproduction](research/15-phase6-results.md)
+
+    python -m experiments.geometric_threshold
+    python -m unittest discover -s tests -v
+
+Outputs are in results/phase6. The postulated wavelength gap is studied as a separate model alongside the unchanged semiclassical baseline. No final mass is imposed.

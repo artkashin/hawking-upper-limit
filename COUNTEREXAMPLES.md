@@ -31,3 +31,10 @@
 - A weak uniform beam has zero signed net flux across a Minkowski diamond, while its entrance energy per geometric four-volume diverges as the diamond shrinks.
 - Removing H_fi alone permits indirect paths. Only a reducing sector guarantees zero amplitude for every time and every path outside the sector.
 - Splitting energy across sequential windows changes the local event ceiling; assigning the same soft quanta to one overlapping window preserves summed transfer.
+
+## Phase 6
+
+- A formal crossing of typical energy and remaining energy leaves soft spectral support; a universal maximum wavelength-to-radius ratio is incompatible with the controlled tail.
+- Exact recoil halves the available one-photon energy. A balanced radiation cluster and an individual photon have different threshold conditions.
+- Near the parent threshold, the stipulated gap forces overshoot in the jump model. The absence of further emissions in that model does not single out a universal mass.
+- A soft final photon can have a large traced-back frequency at late retarded times, but at fixed finite time its precursor can be made soft. The tracing formula does not assign a physical intermediate energy bill to the black hole.

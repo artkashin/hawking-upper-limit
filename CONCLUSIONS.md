@@ -35,3 +35,11 @@ The naive Schwarzschild nominal energy per crossing time is independent of mass.
 None of the tested bounds supplies an independent, covariant and exact ban on all mass-reducing channels. A candidate remnant mechanism needs a physical observable and support rule, a resource floor over all allowed histories or an exact symmetry selecting a protected sector, and independent unitary, covariant dynamics with gravitational coupling. The finite-dimensional projector example demonstrates mathematical consistency at that level, not a local field theory or a derived remnant. The hypothesis survives only as an additional postulate with specific falsification targets.
 
 [Invariants and counterexamples](research/10-energy-spacetime-invariants.md) · [Exclusion and Hawking test](research/11-exclusion-and-Hawking.md) · [Compatibility and experiments](research/12-principles-and-tests.md)
+
+## Phase 6 update
+
+The fixed-background result admits soft Hawking photons. A pure bound on characteristic photon energy does not bound the support. A fixed finite wavelength-to-horizon ratio would produce a conditional inverse-mass gap but contradicts the soft tail if applied in the controlled semiclassical regime. A positive threshold follows from exact recoil when this gap is postulated, not from geometry alone. The conditional single-photon crossing is sqrt(2 pi/eta) m_P, with a different value when the bound applies to the whole balanced radiation state. A maximum quantum energy is neither necessary for the kinematic crossing nor evidence of exact exclusion. Harada's thermodynamic formation bound does not establish an evaporation endpoint.
+
+Even granting the parent gap, near-threshold allowed jumps overshoot. Terminal masses vary across histories, and excitation can restore the model's emission without making the residual universal. A viable universal ground-state proposal must protect the complete outgoing spectrum and supply independent daughter-state dynamics. The existence of a cold neutral black-hole horizon, microscopic capture, return after merger, and all-channel exact stability remain unresolved.
+
+[Creation and recoil](research/13-geometric-creation-threshold.md) · [Dynamical reachability and cycles](research/14-endpoints-and-reactivation.md) · [Results and acceptance criteria](research/15-phase6-results.md)
