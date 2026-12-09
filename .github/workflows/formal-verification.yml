@@ -2,7 +2,7 @@ name: Formal verification
 
 on:
   push:
-    branches: [phase9-formal-verification]
+    branches: [main]
   pull_request:
     paths:
       - formal/**
