@@ -1,0 +1,15 @@
+criterion,mass_mp,mass_kg
+schwarzschild_mean_equals_single_photon_recoil_cap,0.67429679829,1.467562709e-08
+light_crossing_equals_planck_time,0.5,1.0882171714e-08
+schwarzschild_mean_equals_rest_energy,0.4767998386,1.0377235433e-08
+blackbody_mean_equals_single_photon_recoil_cap,0.46363015223,1.0090605856e-08
+blackbody_mean_equals_rest_energy,0.3278360246,7.1351358273e-09
+peeling_equals_planck_time,0.25,5.4410858568e-09
+schwarzschild_lifetime_equals_planck_time,0.046557567724,1.0132948931e-09
+ideal_lifetime_equals_planck_time,0.039615036047,8.6219524941e-10
+photon_rate_equals_orthogonality_proxy,0.017403344597,3.7877236858e-10
+schwarzschild_rate_equals_orthogonality_proxy,0.015245744489,3.3181361887e-10
+schwarzschild_power_equals_planck_power,0.0057999573255,1.2623226309e-10
+power_equals_planck_power,0.0045522851275,9.9077496893e-11
+mean_interval_equals_planck_time,0.00019281710683,4.1965377316e-12
+schwarzschild_mean_interval_equals_planck_time,0.0001479712685,3.220497505e-12

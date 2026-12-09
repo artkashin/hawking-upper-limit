@@ -30,3 +30,12 @@ The plots use fixed scales and illustrative parameters; a graph floor or floatin
     python -m unittest discover -s tests -v
 
 Phase 2 writes to results/phase2. It derives the Schwarzian flux, evaluates full finite-history Bogoliubov spectra and selected outgoing packets, and evolves three reduced backreaction closures. Exact local flux cessation is possible under identifiable conditions. Rapid evolution alone produces no general all-channel shutdown.
+
+## Phase 4: Photon-production rate and finite energy budgets
+
+[Baseline and spectra](research/07-photon-budget.md) · [Rate limits and jumps](research/08-rate-limits-and-stochastic.md) · [Results and reproduction](research/09-phase4-results.md)
+
+    python -m experiments.photon_budget
+    python -m unittest discover -s tests -v
+
+Use --rebuild-greybody to repeat the independent spin-one scattering calculation. Output files are in results/phase4. Earlier phases remain unchanged apart from links and cumulative conclusions.

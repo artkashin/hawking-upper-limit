@@ -9,3 +9,5 @@
 - The putative endpoint lies beyond the experiments. The benchmark code checks mathematical implications and counterexamples in specified models. No evidence of astrophysical Hawking radiation or Planck-regime outcomes is claimed.
 
 - Phase 2 uses exact conformal flux for a single chiral sector, prescribed ray maps for spectra, and phenomenological state-energy closures for dynamic backreaction. It does not solve a four-dimensional geometry. The finite plateau is not a perpetual bath, and the stationary remnant proxy encodes a ray map only.
+
+- Phase 4 finite-budget spectra are formal extrapolations of chosen occupation weights and photon scattering, with no established ultraviolet dynamics. The jump generator uses current-rest-frame clocks and reduced rates, and numerical floors have no physical significance.

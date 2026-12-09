@@ -17,3 +17,10 @@
 - **Rapid decrease generically eliminates soft production.** A sharp fall of peeling in the numerical comparison gives a negative-energy pulse and nonzero soft occupation.
 - **A zero leading soft coefficient implies no particles.** Returning to the original affine slope removes the 1/omega leading term, with positive integrated energy and nonzero finite-frequency spectral support.
 - **Energy balance selects the shutdown.** Distinct reduced state-energy closures all satisfy balance while producing asymptotic decay, a singular evolving branch, or exact local cancellation.
+
+## Phase 4
+
+- The unrestricted photon rate grows while its counts per Schwarzschild crossing and peeling time stay constant.
+- Removing photons above the finite energy budget without reinstating their probability gives rate turnover rather than an ever-increasing count.
+- Positive constant power gives finite travel time across a mass interval. A positive maximum power alone produces no positive fixed point.
+- Infinite expected continuous photon count under a finite energy budget is compatible with a discrete terminal all-radiation transition if a separate amplitude exists. The count integral does not prove that the terminal channel is forbidden.
