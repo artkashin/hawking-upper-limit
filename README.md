@@ -39,3 +39,12 @@ Phase 2 writes to results/phase2. It derives the Schwarzian flux, evaluates full
     python -m unittest discover -s tests -v
 
 Use --rebuild-greybody to repeat the independent spin-one scattering calculation. Output files are in results/phase4. Earlier phases remain unchanged apart from links and cumulative conclusions.
+
+## Phase 5: Energy–spacetime exclusion
+
+[Dimensions, invariant candidates and counterexamples](research/10-energy-spacetime-invariants.md) · [Quantum exclusion and Hawking application](research/11-exclusion-and-Hawking.md) · [Literature, compatibility and tests](research/12-principles-and-tests.md)
+
+    python -m experiments.exclusion
+    python -m unittest discover -s tests -v
+
+Results are in results/phase5. The scope is fundamental physics and transition admissibility, with no cosmological population modeling.

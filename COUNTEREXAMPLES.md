@@ -24,3 +24,10 @@
 - Removing photons above the finite energy budget without reinstating their probability gives rate turnover rather than an ever-increasing count.
 - Positive constant power gives finite travel time across a mass interval. A positive maximum power alone produces no positive fixed point.
 - Infinite expected continuous photon count under a finite energy budget is compatible with a discrete terminal all-radiation transition if a separate amplitude exists. The count integral does not prove that the terminal channel is forbidden.
+
+## Phase 5
+
+- A nonzero null stress tensor with zero eigenvalues is measured with arbitrarily large energy density by suitably boosted observers.
+- A weak uniform beam has zero signed net flux across a Minkowski diamond, while its entrance energy per geometric four-volume diverges as the diamond shrinks.
+- Removing H_fi alone permits indirect paths. Only a reducing sector guarantees zero amplitude for every time and every path outside the sector.
+- Splitting energy across sequential windows changes the local event ceiling; assigning the same soft quanta to one overlapping window preserves summed transfer.
