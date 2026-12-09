@@ -1,0 +1,7 @@
+# Hypothesis
+
+There is a physically identifiable Q required for production in every available Hawking channel. In neutral, nonrotating evaporation Q reaches a universal bound so that for a range of masses every relevant out-state amplitude vanishes. The proposed explanation must also block positive photon frequencies arbitrarily close to zero and include multiparticle channels when available.
+
+An exact endpoint would require a definition of initial and final states, a defined emission observable, and a derivation of the implication Q >= Q_max => Gamma = 0. For a scattering description with a stable candidate |R>, the endpoint condition is ||P_red S |R>||² = 0, with P_red projecting onto all states with reduced remaining mass, including all-radiation states. For finite-time evolution the corresponding projector condition uses the evolution operator and the initial state, and an exact prohibition must hold throughout the claimed stable regime. For free-field particle counts in the in-vacuum on a fixed geometry the condition is all transmitted Bogoliubov beta coefficients zero for accessible out modes. The free-field condition alone has narrower scope than absolute stability.
+
+Distinguish a maximum achievable Q, flux saturation, loss of a steady thermal spectrum, exact shutdown of the Hawking component, and exact stability of the object. These are separate predictions. A mechanism that permits a finite late burst or other mass-loss process fails the stable-remnant test.

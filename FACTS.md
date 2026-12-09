@@ -1,0 +1,8 @@
+# Facts and deductions
+
+- Exact classical solution: an asymptotically flat Schwarzschild exterior has a one-parameter mass family with positive mass and no geometric lower bound on the formal radius. Curvature at its horizon is 12/r_s^4. These facts characterize solutions of classical equations.
+- Controlled theoretical prediction: free quantum fields in a collapse state with suitable short-distance behavior give late-time Hawking radiation in the semiclassical regime. A stationary metric alone cannot select a quantum state. Particle numbers require a choice of positive-frequency modes.
+- Mathematical deduction: a positive out-number expectation in a normalizable packet implies that the probability of observing a nonzero number is positive. For the in-vacuum that expectation is a sum/integral of squared beta coefficients.
+- Mathematical deduction: energy and four-momentum constraints admit multiphoton final states from a neutral state at rest. The existence of such states fixes no production amplitudes.
+- Controlled soft behavior: in the four-dimensional Schwarzschild photon calculation, lowest multipole dipole transmission scales as omega^4; the soft number spectrum scales as omega^3 for fixed mass. See [R3](REFERENCES.md).
+- Mathematical deduction in spherical GR: compactness fixes the sign of the product of null expansions. The signs of the individual future-directed expansions distinguish future trapping from past trapping. See [R12](REFERENCES.md).

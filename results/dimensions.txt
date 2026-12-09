@@ -1,0 +1,10 @@
+radius: PASS
+kappa: PASS
+peeling_time: PASS
+temperature: PASS
+curvature: PASS
+lifetime: PASS
+planck_mass: PASS
+compactness: PASS
+action_exponent: PASS
+evaporation_power: PASS

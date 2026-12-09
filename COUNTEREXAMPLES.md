@@ -1,0 +1,12 @@
+# Counterexamples to proposed implications
+
+| Proposed implication | Counterexample and scope |
+|---|---|
+| A large thermal scale means all photons must have large energy. | Schwarzschild photons have a positive soft tail at every sufficiently small positive frequency in the stationary domain [R1,R3]. |
+| A UV limitation removes the very modes that must always be present. | Dispersive mode conversion with a specified regular high-frequency state gives a nonzero flux in some models [R7,R8,R9]. An invariant separation prescription also gives small corrections in its intended regime [R6]. |
+| A finite comoving frequency cap forces a lower outgoing frequency or disappearance of all branches. | The bounded branch in experiment 05 has low positive laboratory frequencies and both signs of comoving frequency. This is a counterexample about branches; nonzero conversion in actual wave equations is established separately in dispersive literature. |
+| A smooth high-rate or precursor suppression becomes exact above the threshold. | Experiment 07 gives finite logarithmic weights arbitrarily far into suppression, and the sinc-squared packet has tails on either side of any finite cap. |
+| Hawking-like emission requires a permanent event horizon. | A ray map with finite exponential peeling and an affine late-time limit gives a Hawking-like finite interval under adiabatic conditions [R4]. |
+| A horizon or nonzero surface gravity alone guarantees particles. | In a stationary exterior the Boulware state has no static/asymptotic population and is singular on a regular horizon. This demonstrates state dependence, and is unsuitable as a regular evaporation endpoint [R5]. |
+| Sufficiently compact energy necessarily forms a future trapped region. | Ingoing and outgoing null data at equal C can give opposite kinds of trapping. An outgoing shell launched outside its own radius escapes [R12,R13]. |
+| Semiclassical endpoint models necessarily leave remnants. | The RST two-dimensional dilaton model admits continuation to the linear-dilaton vacuum given its endpoint boundary choice [R15]. |

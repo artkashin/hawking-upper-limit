@@ -1,2 +1,23 @@
-# hawking-upper-limit
-Reproducible research into physical limits on Hawking particle creation.
+# Does Hawking particle creation have an upper physical limit?
+
+Independent research project. Scope: a neutral, nonrotating, isolated black hole in asymptotically flat spacetime. The project uses classical gravity and quantum fields on curved backgrounds where controlled. Hawking radiation from astrophysical black holes is a semiclassical prediction without direct experimental confirmation.
+
+**Result:** No established upper limit on the production mechanism was found. In its domain, the usual calculation has an open soft photon tail. At small mass loss of semiclassical control leaves the endpoint undetermined. A hypothetical all-channel mechanism that vanishes exactly would require independently specified dynamics, and no stable remnant is inferred here.
+
+## Read and reproduce
+
+- [Formal assessment](CONCLUSIONS.md), [hypothesis](HYPOTHESIS.md), [facts](FACTS.md), [assumptions](ASSUMPTIONS.md), [limitations](LIMITATIONS.md), [counterexamples](COUNTEREXAMPLES.md), and [open questions](OPEN_QUESTIONS.md).
+- [Derivation and soft photons](research/01-mechanism.md), [upper limits and backreaction](research/02-limits-and-backreaction.md), [experiment methods and results](research/03-experiments.md), and [annotated bibliography](REFERENCES.md).
+- Source code is in [models](models/) and [experiments](experiments/). Generated CSVs, plot, and test records are in [results](results/).
+
+From the repository root, using Python 3.11 or newer:
+
+    python -m venv .venv
+    source .venv/bin/activate
+    python -m pip install -r requirements.txt
+    python -m experiments.run
+    python -m unittest discover -s tests -v
+
+On Windows PowerShell, activate with .venv\Scripts\Activate.ps1. Experiments run without external services or datasets once dependencies are installed. Validated versions are in results/environment.txt. Re-running overwrites the generated analysis files, with no random sampling. The delivered tests.txt records the verification run.
+
+The plots use fixed scales and illustrative parameters; a graph floor or floating-point underflow is never used to detect exact zeros. All Planck units are dimensional reference units, without assuming a Planck cutoff.

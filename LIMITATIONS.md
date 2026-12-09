@@ -1,0 +1,9 @@
+# Limitations
+
+- Quantum fields on a fixed or slowly varying classical background cannot settle an endpoint whose background and state cease to have controlled semiclassical predictions. Formal values for sub-Planckian masses illustrate scaling only.
+- Particle modes at null infinity are extended in time. Finite observation time has finite frequency resolution, and a stationary spectrum's support at all positive frequencies does not guarantee observable arbitrarily soft quanta during a finite final phase.
+- A cutoff in a chosen frequency basis, a covariant restriction on a two-point function, nonlinear dispersion, and a dynamical change of state are distinct operations. A result for one does not transfer to the others.
+- The local dispersion calculation omits the full in/out scattering matrix, state and boundary matching. Its contour result is independent of the displayed dispersions only inside the specified analytic neighborhood.
+- The photon proxy uses only the low-frequency power law and arbitrary normalization. The tunneling exponent is a weight and does not model exact decay into a horizonless sector. No quantum stress tensor or quantum fluctuation distribution was solved in four dimensions.
+- The outgoing shell calculation assumes outgoing initial data and can only test subsequent classical propagation. It cannot determine whether the final black-hole quantum state can produce those data.
+- The putative endpoint lies beyond the experiments. The benchmark code checks mathematical implications and counterexamples in specified models. No evidence of astrophysical Hawking radiation or Planck-regime outcomes is claimed.

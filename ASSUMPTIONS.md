@@ -1,0 +1,9 @@
+# Assumptions
+
+- Baseline is neutral, nonrotating, asymptotically flat collapse with no incoming bath. The state is the in-vacuum (Unruh-like at late times) and has regular short-distance correlations. This is quantum matter on a classical geometry.
+- Fixed-background derivations neglect backreaction. The quasi-static model assumes slow evaporation and a positive, constant luminosity coefficient. The textbook blackbody lifetime uses an ideal horizon-area emitter with no greybody factors or varying species count.
+- For the ray calculation use geometric optics and an approximately exponential null-coordinate map. The packet cap uses a narrow rectangular out-frequency band with slowly varying prefactors and a chosen incoming affine frame. It is not a generally covariant modification to a field equation.
+- Dispersive toys choose a quasi-one-dimensional preferred frame, a linear velocity profile locally, a free field, and a UV unit Lambda varied independently of mass. They probe local kinematics and monodromy. They do not model a small black hole.
+- The horizonless map is a smooth analytic toy ray map, not a solution of a sourced four-dimensional collapse metric. The shell spacetime is a spherical classical idealization with an already outgoing shell and flat interior.
+- A smooth damping multiplier and an exact step gate are illustrative flux prescriptions. Both introduce an unspecified threshold. The hard gate assumes the effect under test.
+- No discrete spacetime, quantized gravity, gravitons, quantized area/mass, minimum length, new species or interaction, fixed endpoint mass, or physical Planck cutoff is used as a premise. The Planck units in calculations merely express dimensionless ratios.
