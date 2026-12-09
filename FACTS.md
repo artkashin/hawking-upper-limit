@@ -6,3 +6,5 @@
 - Mathematical deduction: energy and four-momentum constraints admit multiphoton final states from a neutral state at rest. The existence of such states fixes no production amplitudes.
 - Controlled soft behavior: in the four-dimensional Schwarzschild photon calculation, lowest multipole dipole transmission scales as omega^4; the soft number spectrum scales as omega^3 for fixed mass. See [R3](REFERENCES.md).
 - Mathematical deduction in spherical GR: compactness fixes the sign of the product of null expansions. The signs of the individual future-directed expansions distinguish future trapping from past trapping. See [R12](REFERENCES.md).
+
+- Within the incoming vacuum of the 1+1 conformal model, the Schwarzian gives exact signed outgoing flux. Integrated flux energy is nonnegative for smooth maps with vanishing peeling on both affine tails. A flux-free Möbius interval is compatible with a nonzero global spectrum.

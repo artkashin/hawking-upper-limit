@@ -5,3 +5,6 @@
 - If a finite allowed Hawking episode has no strictly stationary late flux, what is the full transient spectrum? Which features survive a physically specified detector response?
 - Do any candidate endpoint dynamics give an exact invariant-sector or kinematic prohibition, and could that be falsified by exhibiting one nonzero inclusive channel?
 - Determine whether any such proposal generalizes to all polarizations, fields and non-spherical states without adding a mass or area floor by hand.
+
+- Can a model with a specified action, a complete out Hilbert space, and regular matching dynamically enter a stationary vacuum sector from a radiating four-dimensional collapse solution?
+- Does the exact zero-flux phase in a given two-dimensional dynamical mirror model persist under small perturbations of its action or incoming state, and what observables distinguish it from a long-lived nonthermal tail?

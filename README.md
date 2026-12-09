@@ -21,3 +21,12 @@ From the repository root, using Python 3.11 or newer:
 On Windows PowerShell, activate with .venv\Scripts\Activate.ps1. Experiments run without external services or datasets once dependencies are installed. Validated versions are in results/environment.txt. Re-running overwrites the generated analysis files, with no random sampling. The delivered tests.txt records the verification run.
 
 The plots use fixed scales and illustrative parameters; a graph floor or floating-point underflow is never used to detect exact zeros. All Planck units are dimensional reference units, without assuming a Planck cutoff.
+
+## Phase 2: Nonadiabatic Hawking radiation
+
+[Exact conformal flux and particle transformation](research/04-nonstationary-derivation.md) · [Dynamical shutdown and balance closures](research/05-dynamical-shutdown.md) · [Numerical results and convergence](research/06-phase2-results.md)
+
+    python -m experiments.nonstationary
+    python -m unittest discover -s tests -v
+
+Phase 2 writes to results/phase2. It derives the Schwarzian flux, evaluates full finite-history Bogoliubov spectra and selected outgoing packets, and evolves three reduced backreaction closures. Exact local flux cessation is possible under identifiable conditions. Rapid evolution alone produces no general all-channel shutdown.

@@ -7,3 +7,5 @@
 - The photon proxy uses only the low-frequency power law and arbitrary normalization. The tunneling exponent is a weight and does not model exact decay into a horizonless sector. No quantum stress tensor or quantum fluctuation distribution was solved in four dimensions.
 - The outgoing shell calculation assumes outgoing initial data and can only test subsequent classical propagation. It cannot determine whether the final black-hole quantum state can produce those data.
 - The putative endpoint lies beyond the experiments. The benchmark code checks mathematical implications and counterexamples in specified models. No evidence of astrophysical Hawking radiation or Planck-regime outcomes is claimed.
+
+- Phase 2 uses exact conformal flux for a single chiral sector, prescribed ray maps for spectra, and phenomenological state-energy closures for dynamic backreaction. It does not solve a four-dimensional geometry. The finite plateau is not a perpetual bath, and the stationary remnant proxy encodes a ray map only.

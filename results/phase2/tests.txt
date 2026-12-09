@@ -1,0 +1,25 @@
+test_affine_precursor_for_soft_frequency (test_models.PhysicsChecks.test_affine_precursor_for_soft_frequency) ... ok
+test_bogoliubov_ratio_via_regulated_mellin_transform (test_models.PhysicsChecks.test_bogoliubov_ratio_via_regulated_mellin_transform) ... ok
+test_bounded_dispersion_modes_and_band_edge (test_models.PhysicsChecks.test_bounded_dispersion_modes_and_band_edge) ... ok
+test_contour_residue (test_models.PhysicsChecks.test_contour_residue) ... ok
+test_dimensions (test_models.PhysicsChecks.test_dimensions) ... ok
+test_horizonless_peeling_window (test_models.PhysicsChecks.test_horizonless_peeling_window) ... ok
+test_null_expansions_and_shell_escape (test_models.PhysicsChecks.test_null_expansions_and_shell_escape) ... ok
+test_quasistatic_mass_proxy (test_models.PhysicsChecks.test_quasistatic_mass_proxy) ... ok
+test_rectangular_packet_cutoff_integral_and_nonzero_tail (test_models.PhysicsChecks.test_rectangular_packet_cutoff_integral_and_nonzero_tail) ... ok
+test_schwarzschild_planck_radius_and_scaling (test_models.PhysicsChecks.test_schwarzschild_planck_radius_and_scaling) ... ok
+test_smooth_suppression_vs_exact_gate (test_models.PhysicsChecks.test_smooth_suppression_vs_exact_gate) ... ok
+test_soft_photon_cubic_limit (test_models.PhysicsChecks.test_soft_photon_cubic_limit) ... ok
+test_tunneling_tail_and_kinematics (test_models.PhysicsChecks.test_tunneling_tail_and_kinematics) ... ok
+test_affine_vacuum (test_nonstationary.NonstationaryChecks.test_affine_vacuum) ... ok
+test_balance_closures (test_nonstationary.NonstationaryChecks.test_balance_closures) ... ok
+test_integrated_flux_for_compact_acceleration (test_nonstationary.NonstationaryChecks.test_integrated_flux_for_compact_acceleration) ... ok
+test_logistic_exact_bogoliubov (test_nonstationary.NonstationaryChecks.test_logistic_exact_bogoliubov) ... ok
+test_mobius_zero_flux_interval_nonzero_global_beta (test_nonstationary.NonstationaryChecks.test_mobius_zero_flux_interval_nonzero_global_beta) ... ok
+test_schwarzian_identity (test_nonstationary.NonstationaryChecks.test_schwarzian_identity) ... ok
+test_soft_coefficient_integral (test_nonstationary.NonstationaryChecks.test_soft_coefficient_integral) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.076s
+
+OK

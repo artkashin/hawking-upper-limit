@@ -10,3 +10,10 @@
 | A horizon or nonzero surface gravity alone guarantees particles. | In a stationary exterior the Boulware state has no static/asymptotic population and is singular on a regular horizon. This demonstrates state dependence, and is unsuitable as a regular evaporation endpoint [R5]. |
 | Sufficiently compact energy necessarily forms a future trapped region. | Ingoing and outgoing null data at equal C can give opposite kinds of trapping. An outgoing shell launched outside its own radius escapes [R12,R13]. |
 | Semiclassical endpoint models necessarily leave remnants. | The RST two-dimensional dilaton model admits continuation to the linear-dilaton vacuum given its endpoint boundary choice [R15]. |
+
+## Phase 2
+
+- **Zero instantaneous flux implies no particles.** A compact trajectory with a Möbius interval has exactly zero local flux there and nonzero global beta. A time-centered positive-frequency packet need not have support contained in that interval.
+- **Rapid decrease generically eliminates soft production.** A sharp fall of peeling in the numerical comparison gives a negative-energy pulse and nonzero soft occupation.
+- **A zero leading soft coefficient implies no particles.** Returning to the original affine slope removes the 1/omega leading term, with positive integrated energy and nonzero finite-frequency spectral support.
+- **Energy balance selects the shutdown.** Distinct reduced state-energy closures all satisfy balance while producing asymptotic decay, a singular evolving branch, or exact local cancellation.

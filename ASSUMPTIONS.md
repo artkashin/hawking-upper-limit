@@ -7,3 +7,5 @@
 - The horizonless map is a smooth analytic toy ray map, not a solution of a sourced four-dimensional collapse metric. The shell spacetime is a spherical classical idealization with an already outgoing shell and flat interior.
 - A smooth damping multiplier and an exact step gate are illustrative flux prescriptions. Both introduce an unspecified threshold. The hard gate assumes the effect under test.
 - No discrete spacetime, quantized gravity, gravitons, quantized area/mass, minimum length, new species or interaction, fixed endpoint mass, or physical Planck cutoff is used as a premise. The Planck units in calculations merely express dimensionless ratios.
+
+- Phase 2 uses one conformal massless scalar and incoming affine vacuum. Out spectra use prescribed profiles with asymptotically affine ray maps. Separate energy-balanced evolution examples add an explicit E(kappa) law; the law is not derived from an Einstein equation.
