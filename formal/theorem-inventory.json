@@ -1,6 +1,6 @@
 {
-  "authoredTheoremCount": 206,
-  "auditedTheoremDeclarations": 287,
+  "authoredTheoremCount": 220,
+  "auditedTheoremDeclarations": 304,
   "globalPhysicalAxioms": [],
   "theorems": {
     "SubcriticalDM.absorbed_energy_can_reactivate": {
@@ -202,6 +202,27 @@
       "directProjectReferences": [
         "SubcriticalDM.square_threshold"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.atomless_mass_eigenprofile_zero": {
+      "statement": "∀ (μ : MeasureTheory.Measure ℝ) [inst : MeasureTheory.NoAtoms μ] (a : ℝ) (ψ : ℝ → ℂ),\n  (∀ᵐ (m : ℝ) ∂μ, ↑(m - a) * ψ m = 0) → ψ =ᵐ[μ] 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "continuous_mass_representation",
+      "phaseSources": [
+        14
+      ],
+      "physicalInterpretation": "A positive continuous window has no mass atoms, a sharp multiplication eigenprofile vanishes almost everywhere, and a unit phase preserves all mass-window integrals.",
+      "modelAssumptionIds": [
+        "ATOMLESS_MASS_REPRESENTATION"
+      ],
+      "limitations": "No localized QFT particle or coupling to gravity is constructed. Normalization and energy-domain conditions are specified separately when interpreting a probability.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -765,6 +786,27 @@
         "RELATIVISTIC_CONSERVATION"
       ],
       "limitations": "Kinematics and finite tensors. The lemmas derive neither a microscopic transition amplitude nor full BMS charge matching.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.continuous_mass_window": {
+      "statement": "∀ {a b : ℝ},\n  a < b →\n    0 < (MeasureTheory.volume.restrict (Set.Icc a b)) Set.univ ∧\n      ∀ (m : ℝ), (MeasureTheory.volume.restrict (Set.Icc a b)) {m} = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "continuous_mass_representation",
+      "phaseSources": [
+        14
+      ],
+      "physicalInterpretation": "A positive continuous window has no mass atoms, a sharp multiplication eigenprofile vanishes almost everywhere, and a unit phase preserves all mass-window integrals.",
+      "modelAssumptionIds": [
+        "ATOMLESS_MASS_REPRESENTATION"
+      ],
+      "limitations": "No localized QFT particle or coupling to gravity is constructed. Normalization and energy-domain conditions are specified separately when interpreting a probability.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [
@@ -1340,6 +1382,27 @@
       "physicalInterpretation": "Special-relativistic boost and invariant collision examples, the normalized Schwarzschild curvature crossing, and positive rates or collective energy compatible with finite caps.",
       "modelAssumptionIds": [],
       "limitations": "No maximum collision energy, trapped-surface solution, collective amplitude, or curvature-to-coupling law is derived. The collective energy ledger is kinematic.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.finite_soft_factor_zero_iff": {
+      "statement": "∀ {factor hard : ℂ}, factor ≠ 0 → (factor * hard = 0 ↔ hard = 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "open_channel_and_soft_controls",
+      "phaseSources": [
+        14
+      ],
+      "physicalInterpretation": "The closed and open channel probabilities obey the same exact flux budget. The strict edge and leading multiplicative soft zeros have explicit nontrivial controls.",
+      "modelAssumptionIds": [
+        "LEADING_SOFT_FACTORIZATION"
+      ],
+      "limitations": "The full Cayley unitary derivation and physical soft theorem are analytical or literature results. The scattering input does not establish a microscopic Hamiltonian, crossing or an inclusive gravitational rate.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [
@@ -2449,6 +2512,34 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.inclusive_analytic_zero_extends": {
+      "statement": "∀ {X : Type u_1} [inst : MeasurableSpace X] (μ : MeasureTheory.Measure X) {D : Set ℝ} {a b : ℝ},\n  IsPreconnected D →\n    a < b →\n      Set.Ioo a b ⊆ D →\n        ∀ (samples : ℕ → ℝ),\n          Set.Ioo a b ⊆ closure (Set.range samples) →\n            ∀ (f weight : ℝ → X → ℝ),\n              (∀ᵐ (c : X) ∂μ, AnalyticOnNhd ℝ (fun m => f m c) D) →\n                (∀ (n : ℕ), ∀ᵐ (c : X) ∂μ, 0 < weight (samples n) c) →\n                  (∀ (n : ℕ),\n                      MeasureTheory.Integrable (fun c => weight (samples n) c * f (samples n) c ^ 2) μ) →\n                    (∀ (n : ℕ), ∫ (c : X), weight (samples n) c * f (samples n) c ^ 2 ∂μ = 0) →\n                      ∀ᵐ (c : X) ∂μ, ∀ m ∈ D, f m c = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "inclusive_analytic_exclusion",
+      "phaseSources": [
+        14
+      ],
+      "physicalInterpretation": "An inclusive positive integral at zero yields an almost-everywhere amplitude zero. Countably many samples give one common set of channels of full measure, and analytic continuation extends their zeros.",
+      "modelAssumptionIds": [
+        "POSITIVE_MEASURED_CHANNEL_WEIGHTS",
+        "COMMON_ANALYTIC_CHANNEL_FAMILY"
+      ],
+      "limitations": "The physical identification, completeness, phase-space weights, and analyticity of one mass family are hypotheses. The kernel proof is for real amplitudes and applies separately to real and imaginary parts where justified.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.analytic_interval_zero_continues",
+        "SubcriticalDM.positive_weight_inclusive_zero_iff"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.analytic_interval_zero_continues",
+        "SubcriticalDM.positive_weight_inclusive_zero_iff"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.inclusive_nonnegative_channel_sum_zero": {
       "statement": "∀ {n : ℕ} (a : Fin n → ℝ), ∑ i, a i ^ 2 = 0 ↔ ∀ (i : Fin n), a i = 0",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -2691,6 +2782,27 @@
         "SubcriticalDM.ReducingRadiation",
         "SubcriticalDM.invariant_sector_excludes_radiation"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.mass_phase_preserves_window": {
+      "statement": "∀ (μ : MeasureTheory.Measure ℝ) (W : Set ℝ) (ψ phase : ℝ → ℂ),\n  (∀ (m : ℝ), ‖phase m‖ = 1) → ∫ (m : ℝ) in W, ‖phase m * ψ m‖ ^ 2 ∂μ = ∫ (m : ℝ) in W, ‖ψ m‖ ^ 2 ∂μ",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "continuous_mass_representation",
+      "phaseSources": [
+        14
+      ],
+      "physicalInterpretation": "A positive continuous window has no mass atoms, a sharp multiplication eigenprofile vanishes almost everywhere, and a unit phase preserves all mass-window integrals.",
+      "modelAssumptionIds": [
+        "UNIT_MODULUS_MASS_EVOLUTION"
+      ],
+      "limitations": "No localized QFT particle or coupling to gravity is constructed. Normalization and energy-domain conditions are specified separately when interpreting a probability.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -3720,6 +3832,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.positive_weight_inclusive_zero_iff": {
+      "statement": "∀ {X : Type u_1} [inst : MeasurableSpace X] (μ : MeasureTheory.Measure X) (f weight : X → ℝ),\n  (∀ᵐ (c : X) ∂μ, 0 < weight c) →\n    MeasureTheory.Integrable (fun c => weight c * f c ^ 2) μ →\n      (∫ (c : X), weight c * f c ^ 2 ∂μ = 0 ↔ f =ᵐ[μ] 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "inclusive_analytic_exclusion",
+      "phaseSources": [
+        14
+      ],
+      "physicalInterpretation": "An inclusive positive integral at zero yields an almost-everywhere amplitude zero. Countably many samples give one common set of channels of full measure, and analytic continuation extends their zeros.",
+      "modelAssumptionIds": [
+        "POSITIVE_MEASURED_CHANNEL_WEIGHTS"
+      ],
+      "limitations": "The physical identification, completeness, phase-space weights, and analyticity of one mass family are hypotheses. The kernel proof is for real amplitudes and applies separately to real and imaginary parts where justified.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.power_activation_constant": {
       "statement": "∀ {A B p q x : ℝ},\n  0 < B →\n    0 < x →\n      p + q = 0 → (SubcriticalDM.RequiredCreation A p x < SubcriticalDM.AvailableCreation B q x ↔ A < B)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -4704,6 +4837,83 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.scattering_closed_channel": {
+      "statement": "∀ (elastic : ℝ),\n  elastic ≠ 0 →\n    SubcriticalDM.conversionProbability 0 elastic = 0 ∧\n      SubcriticalDM.elasticProbability 0 elastic = 1 ∧ 0 < 4 * elastic ^ 2 / (1 + elastic ^ 2)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "open_channel_and_soft_controls",
+      "phaseSources": [
+        14
+      ],
+      "physicalInterpretation": "The closed and open channel probabilities obey the same exact flux budget. The strict edge and leading multiplicative soft zeros have explicit nontrivial controls.",
+      "modelAssumptionIds": [
+        "CAYLEY_TWO_CHANNEL_SCATTERING"
+      ],
+      "limitations": "The full Cayley unitary derivation and physical soft theorem are analytical or literature results. The scattering input does not establish a microscopic Hamiltonian, crossing or an inclusive gravitational rate.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.scattering_probability_balance"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.conversionProbability",
+        "SubcriticalDM.conversionProbability._proof_1",
+        "SubcriticalDM.elasticProbability",
+        "SubcriticalDM.scattering_probability_balance"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.scattering_open_channel": {
+      "statement": "∀ {x : ℝ} (elastic : ℝ), 0 < x → 0 < SubcriticalDM.conversionProbability x elastic",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "open_channel_and_soft_controls",
+      "phaseSources": [
+        14
+      ],
+      "physicalInterpretation": "The closed and open channel probabilities obey the same exact flux budget. The strict edge and leading multiplicative soft zeros have explicit nontrivial controls.",
+      "modelAssumptionIds": [
+        "CAYLEY_TWO_CHANNEL_SCATTERING"
+      ],
+      "limitations": "The full Cayley unitary derivation and physical soft theorem are analytical or literature results. The scattering input does not establish a microscopic Hamiltonian, crossing or an inclusive gravitational rate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.conversionProbability",
+        "SubcriticalDM.conversionProbability._proof_1"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.scattering_probability_balance": {
+      "statement": "∀ {x : ℝ} (elastic : ℝ),\n  0 ≤ x → SubcriticalDM.elasticProbability x elastic + SubcriticalDM.conversionProbability x elastic = 1",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "open_channel_and_soft_controls",
+      "phaseSources": [
+        14
+      ],
+      "physicalInterpretation": "The closed and open channel probabilities obey the same exact flux budget. The strict edge and leading multiplicative soft zeros have explicit nontrivial controls.",
+      "modelAssumptionIds": [
+        "CAYLEY_TWO_CHANNEL_SCATTERING"
+      ],
+      "limitations": "The full Cayley unitary derivation and physical soft theorem are analytical or literature results. The scattering input does not establish a microscopic Hamiltonian, crossing or an inclusive gravitational rate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.conversionProbability",
+        "SubcriticalDM.conversionProbability._proof_1",
+        "SubcriticalDM.elasticProbability"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.schwarzschildRadius_pos": {
       "statement": "∀ {G M c : ℝ}, 0 < G → 0 < M → 0 < c → 0 < SubcriticalDM.schwarzschildRadius G M c",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -4930,6 +5140,48 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.soft_zero_leading_nonzero_remainder": {
+      "statement": "∀ (factor : ℝ) {ω : ℝ}, 0 < ω → factor * 0 = 0 ∧ factor * 0 + ω ≠ 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "open_channel_and_soft_controls",
+      "phaseSources": [
+        14
+      ],
+      "physicalInterpretation": "The closed and open channel probabilities obey the same exact flux budget. The strict edge and leading multiplicative soft zeros have explicit nontrivial controls.",
+      "modelAssumptionIds": [
+        "LEADING_SOFT_FACTORIZATION"
+      ],
+      "limitations": "The full Cayley unitary derivation and physical soft theorem are analytical or literature results. The scattering input does not establish a microscopic Hamiltonian, crossing or an inclusive gravitational rate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.square_root_boundary_support": {
+      "statement": "∀ (edge energy : ℝ), 0 < √(energy - edge) ↔ edge < energy",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "open_channel_and_soft_controls",
+      "phaseSources": [
+        14
+      ],
+      "physicalInterpretation": "The closed and open channel probabilities obey the same exact flux budget. The strict edge and leading multiplicative soft zeros have explicit nontrivial controls.",
+      "modelAssumptionIds": [
+        "SQUARE_ROOT_CHANNEL_EDGE"
+      ],
+      "limitations": "The full Cayley unitary derivation and physical soft theorem are analytical or literature results. The scattering input does not establish a microscopic Hamiltonian, crossing or an inclusive gravitational rate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.square_threshold": {
       "statement": "∀ {b M : ℝ}, 0 ≤ b → 0 < M → (b < M ^ 2 ↔ √b < M)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -5145,6 +5397,69 @@
         "SubcriticalDM.StrictAffordable",
         "SubcriticalDM.universal_floor_strict_exclusion"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.surface_edge_not_decaying": {
+      "statement": "∀ (E : ℝ), E + -1 + 1 / -1 = E - 2 ∧ ¬|1 / -1| < 1",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "single_hamiltonian_surface_algebra",
+      "phaseSources": [
+        14
+      ],
+      "physicalInterpretation": "An exact decay criterion for the recurrence root, a below-band energy inequality, and the loss of decay at the boundary.",
+      "modelAssumptionIds": [
+        "LOCAL_SURFACE_RECURRENCE"
+      ],
+      "limitations": "The lattice spectral problem is solved analytically and tested numerically. Crystal momentum and relative localization give no result for Lorentz-invariant gravitational mass sectors.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.surface_mode_below_bulk": {
+      "statement": "∀ {v E : ℝ}, v < -1 → E + v + 1 / v < E - 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "single_hamiltonian_surface_algebra",
+      "phaseSources": [
+        14
+      ],
+      "physicalInterpretation": "An exact decay criterion for the recurrence root, a below-band energy inequality, and the loss of decay at the boundary.",
+      "modelAssumptionIds": [
+        "LOCAL_SURFACE_RECURRENCE"
+      ],
+      "limitations": "The lattice spectral problem is solved analytically and tested numerically. Crystal momentum and relative localization give no result for Lorentz-invariant gravitational mass sectors.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.surface_mode_decay_iff": {
+      "statement": "∀ {v : ℝ}, v ≠ 0 → (|1 / v| < 1 ↔ 1 < |v|)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "single_hamiltonian_surface_algebra",
+      "phaseSources": [
+        14
+      ],
+      "physicalInterpretation": "An exact decay criterion for the recurrence root, a below-band energy inequality, and the loss of decay at the boundary.",
+      "modelAssumptionIds": [
+        "LOCAL_SURFACE_RECURRENCE"
+      ],
+      "limitations": "The lattice spectral problem is solved analytically and tested numerically. Crystal momentum and relative localization give no result for Lorentz-invariant gravitational mass sectors.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",

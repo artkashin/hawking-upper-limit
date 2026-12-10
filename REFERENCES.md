@@ -200,3 +200,9 @@ microphysics see Y4 and the scope discussion under R17.
 cover canonical GR, constraints and reduction, infrared asymptotic charges,
 topology and horizons, nonlinear branches, spectral representations, and
 worldline dissipative response.
+
+## Phase 14 continuous mass sectors
+
+[Verified original sources and scope notes](research/39-continuous-mass-references.md)
+cover positive spectral measures, generalized free fields, scattering and
+localization, phase-space compactness, crossing, and infrared gravity.

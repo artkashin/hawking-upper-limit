@@ -139,3 +139,18 @@ sector. If arbitrarily light daughters and their radiation can share the
 full sector, its available channel energies have infimum zero. The
 [Phase 13 results](results/phase13/) test gravitational energy balance,
 angular flux, spectral response, and reactivation in one fixed Hamiltonian.
+
+## Phase 14 continuous stable mass sectors and quantum field theory
+
+[Mass spectra and localization](research/36-continuous-mass-and-localization.md) · [Inclusive analyticity and thresholds](research/37-transition-analyticity-and-thresholds.md) · [Assessment and all 20 answers](research/38-continuous-sector-assessment.md) · [Primary sources](research/39-continuous-mass-references.md)
+
+    python -m experiments.continuous_mass
+    python -m unittest discover -s tests -v
+    cd formal
+    python3 scripts/verify.py
+
+Identical continuous two-point spectra can have different excitation
+interpretations. Under common analytic amplitudes and positive measured
+channel weights, an exact inactive interval cannot precede activation of
+those same channels. [Phase 14 controls](results/phase14/) distinguish
+changes in physical support from analytic amplitude zeros.

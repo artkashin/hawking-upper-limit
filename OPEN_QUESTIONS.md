@@ -18,3 +18,15 @@ must specify whether the channels are absent or their complete amplitudes
 are zero, explain what changes at finite invariant mass, and use the same
 interaction for preparations with and without incident radiation.
 [Phase 13 assessment](research/34-geometric-protection-assessment.md).
+
+## Phase 14 physical identification and all-channel dynamics
+
+Can one gravitational theory construct neutral, internally localized mass
+preparations across a continuous band and identify their full dressed
+scattering channels? An endpoint must explain why a shared analytic
+continuation with strictly positive lower-mass channel support fails, or
+which exact interaction identity keeps all reducing amplitudes zero. An
+argument using loss of localization must track where the full physical
+state and its conserved energy go. The operational preparation of such a
+band and its eventual scattering or merger dynamics remain unresolved.
+[Phase 14 assessment](research/38-continuous-sector-assessment.md).

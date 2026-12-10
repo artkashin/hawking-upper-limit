@@ -30,3 +30,18 @@ open. The response and reactivation controls have finite spectra or finite
 interaction blocks and do not compute gravitational absorption or merger
 amplitudes.
 [Proof scope](formal/proof-status.md).
+
+## Phase 14 limits of quantum field theory comparisons
+
+The generalized free controls do not match a dynamical gravitating object.
+The matching spectral counterexample is a statement about two-point
+measures. A stable gravitating sector needs information about its
+observables, interactions and dressed asymptotic states. The Cayley control
+is an on-shell two-channel unitary. Its collision threshold and the lattice
+localization endpoint do not compute any neutral gravitational rest-mass
+threshold. Soft factor tests constrain only the leading factor and the
+specified hard process. The conditional no-go has no claim for channels
+absent from its common support or for distinct physical representations
+with no analytic comparison. The assumptions of local phase-space
+compactness were not established in gravity.
+[Proof scope](formal/proof-status.md).

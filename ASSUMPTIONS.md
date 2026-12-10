@@ -21,3 +21,16 @@ control fixes its interaction and changes the complete incident-field
 preparation. No new gravitational charge, hard threshold or gravity
 quantization is assumed for the physical conclusion.
 [Formal assumption inventory](formal/assumption-inventory.json).
+
+## Phase 14 common mass and channel assumptions
+
+The inclusive theorem assumes a common measured channel space, weights
+strictly positive for almost every channel at dense inactive sample masses,
+and analyticity on one connected mass domain. These are mathematical
+premises. Physical crossing of specified external particles does not supply
+those premises for a continuum of distinct gravitational preparations.
+The generalized free and lattice examples specify their field content,
+operator and localization interpretation independently. The phase-space
+compactness obstruction adds a compact local preparation map and uniform
+availability of infinitely many disjoint mass windows at bounded energy.
+[Formal assumption inventory](formal/assumption-inventory.json).

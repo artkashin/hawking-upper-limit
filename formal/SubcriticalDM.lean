@@ -12,3 +12,4 @@ import SubcriticalDM.FriedrichsThreshold
 import SubcriticalDM.SpectralProtection
 
 import SubcriticalDM.GeometricSectors
+import SubcriticalDM.ContinuousMass

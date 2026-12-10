@@ -307,3 +307,29 @@ The inventory retains the standard Lean foundational dependencies for each theor
 - `fixed_prepared_step_reactivation` ← `reach_preserves_sector` · Model labels `FIXED_INCIDENT_FIELD_CHANNELS`
 - `reactivation_same_total_energy` ← no named project theorem · Model labels `FIXED_INCIDENT_FIELD_CHANNELS`, `RELATIVISTIC_CONSERVATION`
 - `subgap_support_empty` ← no named project theorem · Model labels `TWO_LEVEL_RESPONSE_SUPPORT`
+
+## Continuous_Mass_Representation
+
+- `atomless_mass_eigenprofile_zero` ← no named project theorem · Model labels `ATOMLESS_MASS_REPRESENTATION`
+- `continuous_mass_window` ← no named project theorem · Model labels `ATOMLESS_MASS_REPRESENTATION`
+- `mass_phase_preserves_window` ← no named project theorem · Model labels `UNIT_MODULUS_MASS_EVOLUTION`
+
+## Inclusive_Analytic_Exclusion
+
+- `inclusive_analytic_zero_extends` ← `analytic_interval_zero_continues`, `positive_weight_inclusive_zero_iff` · Model labels `POSITIVE_MEASURED_CHANNEL_WEIGHTS`, `COMMON_ANALYTIC_CHANNEL_FAMILY`
+- `positive_weight_inclusive_zero_iff` ← no named project theorem · Model labels `POSITIVE_MEASURED_CHANNEL_WEIGHTS`
+
+## Open_Channel_And_Soft_Controls
+
+- `finite_soft_factor_zero_iff` ← no named project theorem · Model labels `LEADING_SOFT_FACTORIZATION`
+- `scattering_closed_channel` ← `scattering_probability_balance` · Model labels `CAYLEY_TWO_CHANNEL_SCATTERING`
+- `scattering_open_channel` ← no named project theorem · Model labels `CAYLEY_TWO_CHANNEL_SCATTERING`
+- `scattering_probability_balance` ← no named project theorem · Model labels `CAYLEY_TWO_CHANNEL_SCATTERING`
+- `soft_zero_leading_nonzero_remainder` ← no named project theorem · Model labels `LEADING_SOFT_FACTORIZATION`
+- `square_root_boundary_support` ← no named project theorem · Model labels `SQUARE_ROOT_CHANNEL_EDGE`
+
+## Single_Hamiltonian_Surface_Algebra
+
+- `surface_edge_not_decaying` ← no named project theorem · Model labels `LOCAL_SURFACE_RECURRENCE`
+- `surface_mode_below_bulk` ← no named project theorem · Model labels `LOCAL_SURFACE_RECURRENCE`
+- `surface_mode_decay_iff` ← no named project theorem · Model labels `LOCAL_SURFACE_RECURRENCE`

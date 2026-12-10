@@ -91,3 +91,11 @@ conditional zero available-channel infimum, rotational scalar tensors,
 countability of distinct normalizable eigenvalues, and conditional
 field-inclusive reactivation. The [research assessment](../research/34-geometric-protection-assessment.md)
 records the analytical GR and numerical claims separately from the Lean proofs.
+
+## Phase 14 extensions
+
+[ContinuousMass.lean](SubcriticalDM/ContinuousMass.lean) checks atomless
+mass spectra, conservation of mass-window weights, a measured-channel
+analytic no-go theorem, flux identities, spectral edge and soft-factor
+algebra, and a surface branch's recurrence criterion. Its [assessment](../research/38-continuous-sector-assessment.md)
+keeps QFT and gravitational assumptions separate from the kernel results.

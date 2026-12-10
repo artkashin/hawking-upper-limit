@@ -56,3 +56,23 @@
   the isolated preparation is invariant.
 
 [Derivations and falsification ledger](research/34-geometric-protection-assessment.md).
+
+## Phase 14 quantum field theory counterexamples
+
+- A single continuous positive two-point measure is realized by a
+  generalized free field and the composite of two freely propagating
+  quanta. Its interpretation as a count of compact objects is undetermined.
+- A mass wave packet can have exactly zero autocorrelation at a chosen
+  time with its mass distribution and norm unchanged.
+- The absorptive boundary value of a holomorphic square-root function can
+  have a strict threshold. Its zero does not establish a zero of the
+  whole analytic amplitude.
+- A fixed two-channel unitary gives nontrivial elastic scattering below an
+  inelastic threshold, with positive reciprocal conversion above it.
+- A mass-changing hard zero makes the factorized leading soft term zero.
+  A separate subleading term is unconstrained by that algebra.
+- A finite-range lattice Hamiltonian has a finite energy boundary where
+  localized surface modes lose normalizability, without changing its
+  interactions. Its threshold does not concern relativistic mass.
+
+[Phase 14 assessment](research/38-continuous-sector-assessment.md).

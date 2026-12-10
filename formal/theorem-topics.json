@@ -848,5 +848,89 @@
     },
     "interpretation": "Positive conservative susceptibility with empty open subgap support, reciprocal excitation under a fixed field-inclusive relation, and an on-shell energy ledger.",
     "limitations": "Responses and incident-field couplings are model data. A microscopic gravitational response and inclusive quantum amplitudes remain open."
+  },
+  "continuous_mass_representation": {
+    "theorems": [
+      "continuous_mass_window",
+      "atomless_mass_eigenprofile_zero",
+      "mass_phase_preserves_window"
+    ],
+    "phases": [
+      14
+    ],
+    "assumptions": [
+      "ATOMLESS_MASS_REPRESENTATION"
+    ],
+    "assumptionOverrides": {
+      "mass_phase_preserves_window": [
+        "UNIT_MODULUS_MASS_EVOLUTION"
+      ]
+    },
+    "interpretation": "A positive continuous window has no mass atoms, a sharp multiplication eigenprofile vanishes almost everywhere, and a unit phase preserves all mass-window integrals.",
+    "limitations": "No localized QFT particle or coupling to gravity is constructed. Normalization and energy-domain conditions are specified separately when interpreting a probability."
+  },
+  "inclusive_analytic_exclusion": {
+    "theorems": [
+      "positive_weight_inclusive_zero_iff",
+      "inclusive_analytic_zero_extends"
+    ],
+    "phases": [
+      14
+    ],
+    "assumptions": [
+      "POSITIVE_MEASURED_CHANNEL_WEIGHTS"
+    ],
+    "assumptionOverrides": {
+      "inclusive_analytic_zero_extends": [
+        "POSITIVE_MEASURED_CHANNEL_WEIGHTS",
+        "COMMON_ANALYTIC_CHANNEL_FAMILY"
+      ]
+    },
+    "interpretation": "An inclusive positive integral at zero yields an almost-everywhere amplitude zero. Countably many samples give one common set of channels of full measure, and analytic continuation extends their zeros.",
+    "limitations": "The physical identification, completeness, phase-space weights, and analyticity of one mass family are hypotheses. The kernel proof is for real amplitudes and applies separately to real and imaginary parts where justified."
+  },
+  "open_channel_and_soft_controls": {
+    "theorems": [
+      "scattering_probability_balance",
+      "scattering_closed_channel",
+      "scattering_open_channel",
+      "square_root_boundary_support",
+      "finite_soft_factor_zero_iff",
+      "soft_zero_leading_nonzero_remainder"
+    ],
+    "phases": [
+      14
+    ],
+    "assumptions": [
+      "CAYLEY_TWO_CHANNEL_SCATTERING"
+    ],
+    "assumptionOverrides": {
+      "square_root_boundary_support": [
+        "SQUARE_ROOT_CHANNEL_EDGE"
+      ],
+      "finite_soft_factor_zero_iff": [
+        "LEADING_SOFT_FACTORIZATION"
+      ],
+      "soft_zero_leading_nonzero_remainder": [
+        "LEADING_SOFT_FACTORIZATION"
+      ]
+    },
+    "interpretation": "The closed and open channel probabilities obey the same exact flux budget. The strict edge and leading multiplicative soft zeros have explicit nontrivial controls.",
+    "limitations": "The full Cayley unitary derivation and physical soft theorem are analytical or literature results. The scattering input does not establish a microscopic Hamiltonian, crossing or an inclusive gravitational rate."
+  },
+  "single_hamiltonian_surface_algebra": {
+    "theorems": [
+      "surface_mode_decay_iff",
+      "surface_mode_below_bulk",
+      "surface_edge_not_decaying"
+    ],
+    "phases": [
+      14
+    ],
+    "assumptions": [
+      "LOCAL_SURFACE_RECURRENCE"
+    ],
+    "interpretation": "An exact decay criterion for the recurrence root, a below-band energy inequality, and the loss of decay at the boundary.",
+    "limitations": "The lattice spectral problem is solved analytically and tested numerically. Crystal momentum and relative localization give no result for Lorentz-invariant gravitational mass sectors."
   }
 }

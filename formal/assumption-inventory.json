@@ -177,6 +177,38 @@
     "EQUAL_CHARGE_ROTATION": {
       "kind": "finite dynamics countermodel",
       "statement": "A degenerate scalar charge acts as the same energy on two orthogonal states, and a rotation of these states is allowed."
+    },
+    "ATOMLESS_MASS_REPRESENTATION": {
+      "kind": "spectral model",
+      "statement": "The mass multiplication representation uses a measure for which every singleton has weight zero. The explicit test window is restricted Lebesgue measure."
+    },
+    "UNIT_MODULUS_MASS_EVOLUTION": {
+      "kind": "spectral model",
+      "statement": "A multiplier of modulus one acts pointwise in mass. The underlying no-transfer dynamics is input, independent of the displayed spectral support."
+    },
+    "POSITIVE_MEASURED_CHANNEL_WEIGHTS": {
+      "kind": "conditional scattering input",
+      "statement": "Quantities called rates are integrals of positive almost-everywhere weights times squared real amplitudes. Integrability is explicit. An absent channel is outside this premise."
+    },
+    "COMMON_ANALYTIC_CHANNEL_FAMILY": {
+      "kind": "unverified physical premise",
+      "statement": "A fixed measure represents all sampled channels. For almost every label, one real-analytic amplitude exists on a preconnected common mass domain. Countable sample masses are dense in the tested interval, and all sample weights are positive almost everywhere."
+    },
+    "CAYLEY_TWO_CHANNEL_SCATTERING": {
+      "kind": "unitary scattering control",
+      "statement": "The flux-normalized reciprocal two-channel block uses nonnegative squared mixing x and an elastic kernel entry. An absent outgoing channel is represented by x=0."
+    },
+    "SQUARE_ROOT_CHANNEL_EDGE": {
+      "kind": "spectral control",
+      "statement": "An open-channel weight is the square root of the positive excess from a specified kinematic edge. This exact support calculation does not locate a black-hole threshold."
+    },
+    "LEADING_SOFT_FACTORIZATION": {
+      "kind": "conditional asymptotic factor",
+      "statement": "The leading term is a finite (at nonzero soft energy) factor times a hard amplitude. The leading expression alone does not determine the remainder or the complete dressed amplitude."
+    },
+    "LOCAL_SURFACE_RECURRENCE": {
+      "kind": "lattice spectral control",
+      "statement": "The fixed nearest-neighbor half-plane operator yields a scalar recurrence root 1/v and boundary eigenvalue E+v+1/v. This is a dispersion band in one lattice Hamiltonian."
     }
   }
 }

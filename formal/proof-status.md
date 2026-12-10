@@ -66,3 +66,17 @@ Phase 12 proofs of finite all-channel null conditions and reactivation are
 reused. The new results provide no all-channel completeness theorem for
 physical gravity. The axiom audit verifies the Lean environment with the
 same allowed foundational axioms and no postulated global physical axioms.
+
+## Phase 14 continuous mass and analytic exclusion
+
+| Verified | Open or outside the formalization |
+|---|---|
+| A positive atomless window, no nonzero sharp multiplication eigenprofile, and invariant mass-window integrals under a unit phase | Full relativistic direct-integral state and local field constructions, KL representation, and gravitationally localized asymptotic preparations. |
+| Positive measured channel contributions, extraction of one almost-everywhere common zero set from countably many sample masses, and extension by the previous analytic identity theorem | Whether all dressed physical channels share the positive reference measure and analytic mass parameter. The theorem uses real amplitude components and explicit integrability. |
+| Exact two-channel flux probability balance, nontrivial elastic scattering at a closed channel, positivity of open conversion and strict square-root support | Analytic proof of the complete Cayley scattering matrix, optical theorem, crossing, local off-shell dynamics and matching of real gravitational amplitudes. |
+| Finite complex soft-factor zero and independence of a subleading remainder | Weinberg factorization, IR dressing, infrared-safe probability construction and nonperturbative gravity are outside the kernel scope. |
+| Lattice recurrence root criterion, below-band energy and the marginal edge witness | The infinite operator's spectral problem is solved analytically and refined numerically. A Lorentz-invariant compact gravitating branch and its exact endpoint are unresolved. |
+
+The compactness argument for uniform bounded local preparation is an
+analytical result. The audit checks the allowed foundational axioms and
+introduces no physical axioms for any of the claims.

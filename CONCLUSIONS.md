@@ -176,3 +176,27 @@ model. There is no derived finite activation mass or inevitable decay theorem
 for Planck-scale neutral configurations.
 
 [Phase 13 assessment and 18 answers](research/34-geometric-protection-assessment.md)
+
+## Phase 14 continuous stable mass assessment
+
+A positive continuous invariant-mass measure can occur in one local quantum
+field theory without decay. The generalized-free and free composite examples
+have matching two-point weights and different physical excitations. A
+continuous one-excitation subspace in a specified free theory leaves internal
+localization, gravitational coupling and preserved mass under interacting
+dynamics unproved. An independently specified single lattice Hamiltonian
+has a surface branch with a finite localization endpoint. Its energy band
+cannot be identified with the target relativistic rest-mass sector.
+
+An exact inactive interval rules out later activation of the same channels
+if they are represented on a common measure with positive weights in the
+inactive interval, and almost every amplitude has connected analytic mass
+continuation. A change of kinematic support can evade that conditional
+no-go. Crossing and leading soft factorization do not supply a continuation
+in physically distinct parent masses. Elastic gravitational interactions and
+externally prepared inelastic scattering are compatible with isolated
+stability, given a suitable spectrum and couplings. Neither a physical
+neutral localized continuum nor a finite invariant activation mass has been
+derived.
+
+[Phase 14 consolidated obstruction ledger and assessment](research/38-continuous-sector-assessment.md)
