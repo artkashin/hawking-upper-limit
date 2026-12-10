@@ -57,3 +57,15 @@ The spectral, residue and metric counterexamples are prescribed controls
 with explicitly different dynamics or UV behavior. No mass-dependent
 radiation rule is assumed.
 [Formal assumptions](formal/assumption-inventory.json).
+
+## Phase 17 collective-gravity comparison inputs
+
+The conditional portrait calculation uses a wavelength proportional to
+the Schwarzschild radius, a specified energy per constituent, an
+independent fraction of energy assigned to constituents and a
+dimensionless vertex normalization. An escape-rate estimate adds a
+pair-scattering matrix-element scale, a correlation time and a nonzero
+escape probability. These inputs imply no conserved graviton number and
+no physical mass gate. The finite bosonic and lead controls supply
+their interactions and channel data explicitly. See the [formal inventory](formal/assumption-inventory.json)
+and the [physical assessment](research/52-collective-gravity-assessment.md).

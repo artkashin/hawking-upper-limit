@@ -106,3 +106,14 @@
 - A discrete geometry spectrum can have continuous mass in each fiber.
 
 [Phase 16 assessment](research/47-quantum-scaling-assessment.md).
+
+## Phase 17 collective-gravity controls
+
+Free counterpropagating massless pairs have positive invariant mass and
+disperse. A finite Hermitian dimer redistributes occupation with no
+outgoing field. A below-band eigenstate can have a real nonzero tail
+with zero current. Binding against complete free breakup can leave a
+two-fragment channel open. Two lead couplings that agree through
+first relative order in inverse count predict different final channels
+at one constituent. The [mathematical and numerical analysis](research/51-escape-fragmentation-and-channel-space.md)
+states which inputs are stipulated and which outcomes follow.

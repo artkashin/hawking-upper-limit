@@ -386,3 +386,33 @@ The inventory retains the standard Lean foundational dependencies for each theor
 - `controlled_perturbation_preserves_nonzero_amplitude` ← no named project theorem · Model labels `UNIFORM_AMPLITUDE_REMAINDER_BOUND`
 - `odd_contact_root_iff` ← `continuous_sign_bracket_has_root` · Model labels `CONTACT_BOUND_MODE_DEFECT`
 - `two_geometry_fibers_no_sharp_mass` ← `atomless_mass_eigenprofile_zero` · Model labels `PRODUCT_GEOMETRY_MASS_SPECTRA`
+
+## Collective Invariant Mass
+
+- `fixed_count_atomless_mass` ← `atomless_mass_eigenprofile_zero`, `continuous_mass_window` · Model labels `ON_SHELL_NULL_KINEMATICS`
+- `fixed_pair_energy_mass_support` ← no named project theorem · Model labels `ON_SHELL_NULL_KINEMATICS`
+- `two_null_sum_mass_squared` ← no named project theorem · Model labels `ON_SHELL_NULL_KINEMATICS`
+
+## Conditional Corpuscular Scaling
+
+- `assumed_critical_wavelength` ← no named project theorem · Model labels `CORPUSCULAR_BOOKKEEPING`
+- `conditional_corpuscular_scaling` ← no named project theorem · Model labels `CORPUSCULAR_BOOKKEEPING`
+- `critical_product_is_input` ← no named project theorem · Model labels `CORPUSCULAR_BOOKKEEPING`
+
+## Radius And Variational Controls
+
+- `negative_dilation_trial_unbounded` ← no named project theorem · Model labels `RADIUS_SELF_ENERGY_DIAGNOSTIC`
+- `radius_diagnostic_strict_maximum` ← no named project theorem · Model labels `RADIUS_SELF_ENERGY_DIAGNOSTIC`
+
+## Finite Mode And Outgoing Controls
+
+- `closed_mode_depletion_no_escape` ← no named project theorem · Model labels `COLLECTIVE_MODE_COMPARATOR`
+- `finite_two_level_gap_positive` ← no named project theorem · Model labels `COLLECTIVE_MODE_COMPARATOR`
+- `real_profile_zero_lead_current` ← no named project theorem · Model labels `COLLECTIVE_MODE_COMPARATOR`
+
+## Fragmentation And Small-Count Ambiguity
+
+- `below_fragment_threshold_closed` ← no named project theorem · Model labels `FRAGMENT_REST_ENERGY_LEDGER`
+- `binding_against_free_not_fragmentation_stability` ← no named project theorem · Model labels `FRAGMENT_REST_ENERGY_LEDGER`
+- `finite_count_rate_difference` ← no named project theorem · Model labels `LARGE_N_COUPLING_PAIR`
+- `pair_shutdown_not_fixed_by_large_count` ← no named project theorem · Model labels `LARGE_N_COUPLING_PAIR`

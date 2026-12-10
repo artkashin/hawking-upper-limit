@@ -69,3 +69,20 @@ with external centers, rather than a gravitationally localized object.
 The framework review supplies no microscopic state or all-channel
 calculation for neutral four-dimensional quantum gravity.
 [Proof scope](formal/proof-status.md).
+
+## Phase 17 collective and few-body scope
+
+The massless Coulomb/Hartree comparisons and Newtonian energy-envelope
+variation have prescribed scalar dynamics. They leave the full tensor
+constraints, retardation, dressing, nonlinear region and physical
+spectral problem untouched. The dimer has fixed total count and no
+escape. The unitary lead has one stipulated, finite-width daughter band
+and a conserved lattice Hamiltonian. Its zero-current bound state does
+not establish a gravitational gap or an inclusive radiation zero. The
+large-count controls are formal model comparisons and determine no
+further coefficients of pure-gravity amplitudes.
+
+Perturbative graviton EFT and controlled semiclassical radiation do not
+reach the strongly quantum endpoint. A full nonperturbative theory and
+a uniform spectral or inclusive channel analysis would be needed for a
+conclusion about all physically admissible subcritical configurations.

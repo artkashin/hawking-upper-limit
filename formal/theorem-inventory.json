@@ -1,6 +1,6 @@
 {
-  "authoredTheoremCount": 249,
-  "auditedTheoremDeclarations": 339,
+  "authoredTheoremCount": 264,
+  "auditedTheoremDeclarations": 356,
   "globalPhysicalAxioms": [],
   "theorems": {
     "SubcriticalDM.absorbed_energy_can_reactivate": {
@@ -230,6 +230,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.assumed_critical_wavelength": {
+      "statement": "∀ {wavelength N C χ κ : ℝ},\n  wavelength ≠ 0 → κ ≠ 0 → N * (C * (χ / wavelength) ^ 2) = κ → wavelength ^ 2 = C * χ ^ 2 * N / κ",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "conditional corpuscular scaling",
+      "phaseSources": [
+        17
+      ],
+      "physicalInterpretation": "The dimensionless product and wavelength follow algebraically from the stated portrait inputs.",
+      "modelAssumptionIds": [
+        "CORPUSCULAR_BOOKKEEPING"
+      ],
+      "limitations": "A physical occupation operator and dynamical criticality are not derived.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.atomless_mass_eigenprofile_zero": {
       "statement": "∀ (μ : MeasureTheory.Measure ℝ) [inst : MeasureTheory.NoAtoms μ] (a : ℝ) (ψ : ℝ → ℂ),\n  (∀ᵐ (m : ℝ) ∂μ, ↑(m - a) * ψ m = 0) → ψ =ᵐ[μ] 0",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -370,6 +391,48 @@
       "directProjectReferences": [
         "SubcriticalDM.balancedSupport"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.below_fragment_threshold_closed": {
+      "statement": "∀ {parent e₁ e₂ ε : ℝ}, parent < e₁ + e₂ → 0 ≤ ε → parent - e₁ - e₂ - ε < 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "fragmentation and small-count ambiguity",
+      "phaseSources": [
+        17
+      ],
+      "physicalInterpretation": "A rest-energy budget can open an overlooked channel, and matching large-count coefficients does not decide a final coupling.",
+      "modelAssumptionIds": [
+        "FRAGMENT_REST_ENERGY_LEDGER"
+      ],
+      "limitations": "Open phase space does not itself produce a nonzero amplitude. The operators of the comparison models are supplied.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.binding_against_free_not_fragmentation_stability": {
+      "statement": "0 < 16 / 5 ∧ 16 / 5 < 4 * 1 ∧ 0 < 16 / 5 - 2 * (11 / 10) - 1 / 4 ∧ 0 < 11 / 10 ∧ 2 + 2 = 4",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "fragmentation and small-count ambiguity",
+      "phaseSources": [
+        17
+      ],
+      "physicalInterpretation": "A rest-energy budget can open an overlooked channel, and matching large-count coefficients does not decide a final coupling.",
+      "modelAssumptionIds": [
+        "FRAGMENT_REST_ENERGY_LEDGER"
+      ],
+      "limitations": "Open phase space does not itself produce a nonzero amplitude. The operators of the comparison models are supplied.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -667,6 +730,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.closed_mode_depletion_no_escape": {
+      "statement": "∃ initialPlus finalPlus initialMinus finalMinus escape,\n  initialPlus + initialMinus = finalPlus + finalMinus ∧\n    finalPlus < initialPlus ∧ escape = 0 ∧ finalMinus > initialMinus",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "finite mode and outgoing controls",
+      "phaseSources": [
+        17
+      ],
+      "physicalInterpretation": "Finite spectra, conserved total count with changing chosen occupation, and stationary lead current.",
+      "modelAssumptionIds": [
+        "COLLECTIVE_MODE_COMPARATOR"
+      ],
+      "limitations": "The zero-current result uses a real profile and does not construct an Einstein solution.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.cm_remnant_invariant": {
       "statement": "∀ {E Q p : ℝ}, 0 ≤ (E - Q) ^ 2 - p ^ 2 → SubcriticalDM.CMRemnant E Q p ^ 2 = (E - Q) ^ 2 - p ^ 2",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -729,6 +813,27 @@
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.conditional_corpuscular_scaling": {
+      "statement": "∀ {x η f χ C : ℝ},\n  0 < x →\n    0 < η →\n      0 < χ →\n        ∀ (wavelength ec occupation α : ℝ),\n          wavelength = 2 * η * x →\n            ec = χ / wavelength →\n              occupation * ec = f * x →\n                α = C * ec ^ 2 →\n                  occupation = 2 * f * η * x ^ 2 / χ ∧\n                    α = C * χ ^ 2 / (4 * η ^ 2 * x ^ 2) ∧ occupation * α = C * f * χ / (2 * η)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "conditional corpuscular scaling",
+      "phaseSources": [
+        17
+      ],
+      "physicalInterpretation": "The dimensionless product and wavelength follow algebraically from the stated portrait inputs.",
+      "modelAssumptionIds": [
+        "CORPUSCULAR_BOOKKEEPING"
+      ],
+      "limitations": "A physical occupation operator and dynamical criticality are not derived.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
         "Quot.sound",
         "propext"
       ],
@@ -1092,6 +1197,27 @@
         "SubcriticalDM.planckMass",
         "SubcriticalDM.restEnergy"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.critical_product_is_input": {
+      "statement": "1 * 1 * 1 / (2 * 1) ≠ 1 ∧ 3 * 1 * 2 / (2 * 1) ≠ 1",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "conditional corpuscular scaling",
+      "phaseSources": [
+        17
+      ],
+      "physicalInterpretation": "The dimensionless product and wavelength follow algebraically from the stated portrait inputs.",
+      "modelAssumptionIds": [
+        "CORPUSCULAR_BOOKKEEPING"
+      ],
+      "limitations": "A physical occupation operator and dynamical criticality are not derived.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -1686,6 +1812,30 @@
       "foundationalAxioms": [],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.finite_count_rate_difference": {
+      "statement": "∀ {n : ℝ},\n  n ≠ 0 →\n    ∀ (g : ℝ),\n      SubcriticalDM.pairOnlyRate n g = g ^ 2 * (1 - 1 / n) ∧\n        SubcriticalDM.extraChannelRate n g - SubcriticalDM.pairOnlyRate n g = g ^ 2 / n ^ 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "fragmentation and small-count ambiguity",
+      "phaseSources": [
+        17
+      ],
+      "physicalInterpretation": "A rest-energy budget can open an overlooked channel, and matching large-count coefficients does not decide a final coupling.",
+      "modelAssumptionIds": [
+        "LARGE_N_COUPLING_PAIR"
+      ],
+      "limitations": "Open phase space does not itself produce a nonzero amplitude. The operators of the comparison models are supplied.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.extraChannelRate",
+        "SubcriticalDM.pairOnlyRate"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.finite_quantum_cap_allows_collective_budget": {
       "statement": "∀ {total cap : ℝ}, 0 < total → 0 < cap → ∃ pairs e, 0 < pairs ∧ 0 < e ∧ e < cap ∧ 2 * ↑pairs * e = total",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1752,6 +1902,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.finite_two_level_gap_positive": {
+      "statement": "∀ (tilt hopping : ℝ), hopping ≠ 0 → 0 < √(tilt ^ 2 + 4 * hopping ^ 2)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "finite mode and outgoing controls",
+      "phaseSources": [
+        17
+      ],
+      "physicalInterpretation": "Finite spectra, conserved total count with changing chosen occupation, and stationary lead current.",
+      "modelAssumptionIds": [
+        "COLLECTIVE_MODE_COMPARATOR"
+      ],
+      "limitations": "The zero-current result uses a real profile and does not construct an Einstein solution.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.first_entry_cdf_limit": {
       "statement": "∀ {surv cdf : ℕ → ℝ} {F : ℝ},\n  surv 0 = 1 →\n    cdf 0 = 0 →\n      (∀ (n : ℕ), cdf (n + 1) = cdf n + (surv n - surv (n + 1)) * F) →\n        Filter.Tendsto surv Filter.atTop (nhds 0) → Filter.Tendsto cdf Filter.atTop (nhds F)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1787,6 +1958,33 @@
       "limitations": "PDE background, gauge, constraints, full spectral flow, nonlinear stability and quantum transitions are outside the kernel scope.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.fixed_count_atomless_mass": {
+      "statement": "∀ {a b : ℝ},\n  a < b →\n    ∀ (target : ℝ) (ψ : ℝ → ℂ),\n      (∀ᵐ (m : ℝ) ∂MeasureTheory.volume.restrict (Set.Icc a b), ↑(m - target) * ψ m = 0) →\n        0 < (MeasureTheory.volume.restrict (Set.Icc a b)) Set.univ ∧\n          ψ =ᵐ[MeasureTheory.volume.restrict (Set.Icc a b)] 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "collective invariant mass",
+      "phaseSources": [
+        17
+      ],
+      "physicalInterpretation": "Free null-momentum algebra and an independent atomless mass representation.",
+      "modelAssumptionIds": [
+        "ON_SHELL_NULL_KINEMATICS"
+      ],
+      "limitations": "Mass support does not assert internal localization, binding or interacting stability.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.atomless_mass_eigenprofile_zero",
+        "SubcriticalDM.continuous_mass_window"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.atomless_mass_eigenprofile_zero",
+        "SubcriticalDM.continuous_mass_window"
+      ],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -1874,6 +2072,27 @@
         "UNIFORM_KERNEL"
       ],
       "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.fixed_pair_energy_mass_support": {
+      "statement": "∀ {energy m : ℝ},\n  0 < energy → 0 ≤ m → m ≤ 2 * energy → ∃ c ∈ Set.Icc (-1) 1, m ^ 2 = 2 * energy ^ 2 * (1 - c)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "collective invariant mass",
+      "phaseSources": [
+        17
+      ],
+      "physicalInterpretation": "Free null-momentum algebra and an independent atomless mass representation.",
+      "modelAssumptionIds": [
+        "ON_SHELL_NULL_KINEMATICS"
+      ],
+      "limitations": "Mass support does not assert internal localization, binding or interacting stability.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [
@@ -3487,6 +3706,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.negative_dilation_trial_unbounded": {
+      "statement": "∀ {q : ℝ}, q < 0 → ∀ (target : ℝ), ∃ R, 0 < R ∧ q / R < target",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "radius and variational controls",
+      "phaseSources": [
+        17
+      ],
+      "physicalInterpretation": "The displayed profile has a positive-radius strict maximum and negative scale-homogeneous trial energies have no lower bound.",
+      "modelAssumptionIds": [
+        "RADIUS_SELF_ENERGY_DIAGNOSTIC"
+      ],
+      "limitations": "The comparator is not a physical two-graviton Hamiltonian or a trapped-surface test.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.negative_stiffness_growing_mode": {
       "statement": "∀ {ell : ℝ},\n  ell < 0 →\n    ∃ rate > 0,\n      rate ^ 2 + ell = 0 ∧\n        (∀ (t : ℝ),\n            HasDerivAt (fun x => Real.exp (rate * x)) (rate * Real.exp (rate * t)) t ∧\n              HasDerivAt (fun x => rate * Real.exp (rate * x)) (-ell * Real.exp (rate * t)) t) ∧\n          ∀ (bound : ℝ), ∃ t ≥ 0, bound < Real.exp (rate * t)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -3893,6 +4133,30 @@
       ],
       "directProjectReferences": [
         "SubcriticalDM.gap_daughter_bound"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.pair_shutdown_not_fixed_by_large_count": {
+      "statement": "∀ {g : ℝ}, g ≠ 0 → SubcriticalDM.pairOnlyRate 1 g = 0 ∧ 0 < SubcriticalDM.extraChannelRate 1 g",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "fragmentation and small-count ambiguity",
+      "phaseSources": [
+        17
+      ],
+      "physicalInterpretation": "A rest-energy budget can open an overlooked channel, and matching large-count coefficients does not decide a final coupling.",
+      "modelAssumptionIds": [
+        "LARGE_N_COUPLING_PAIR"
+      ],
+      "limitations": "Open phase space does not itself produce a nonzero amplitude. The operators of the comparison models are supplied.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.extraChannelRate",
+        "SubcriticalDM.pairOnlyRate"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -4662,6 +4926,29 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.radius_diagnostic_strict_maximum": {
+      "statement": "∀ {K B s R : ℝ},\n  0 < K →\n    0 < s →\n      0 < R →\n        R ≠ s → K * s ^ 2 = 3 * B → SubcriticalDM.radiusEnergy K B R < SubcriticalDM.radiusEnergy K B s",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "radius and variational controls",
+      "phaseSources": [
+        17
+      ],
+      "physicalInterpretation": "The displayed profile has a positive-radius strict maximum and negative scale-homogeneous trial energies have no lower bound.",
+      "modelAssumptionIds": [
+        "RADIUS_SELF_ENERGY_DIAGNOSTIC"
+      ],
+      "limitations": "The comparator is not a physical two-graviton Hamiltonian or a trapped-surface test.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.radiusEnergy"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.rank_nonzero_fiber": {
       "statement": "∀ {a p : ℝ}, a ≠ 0 → (a * p = 0 ↔ p = 0)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -4794,6 +5081,27 @@
       "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
       "modelAssumptionIds": [],
       "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.real_profile_zero_lead_current": {
+      "statement": "∀ (left right hopping : ℝ), 2 * hopping * (star ↑left * ↑right).im = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "finite mode and outgoing controls",
+      "phaseSources": [
+        17
+      ],
+      "physicalInterpretation": "Finite spectra, conserved total count with changing chosen occupation, and stationary lead current.",
+      "modelAssumptionIds": [
+        "COLLECTIVE_MODE_COMPARATOR"
+      ],
+      "limitations": "The zero-current result uses a real profile and does not construct an Einstein solution.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [
@@ -6268,6 +6576,27 @@
       "directProjectReferences": [
         "SubcriticalDM.atomless_mass_eigenprofile_zero"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.two_null_sum_mass_squared": {
+      "statement": "∀ (e₁ e₂ x₁ y₁ z₁ x₂ y₂ z₂ : ℝ),\n  e₁ ^ 2 = x₁ ^ 2 + y₁ ^ 2 + z₁ ^ 2 →\n    e₂ ^ 2 = x₂ ^ 2 + y₂ ^ 2 + z₂ ^ 2 →\n      (e₁ + e₂) ^ 2 - ((x₁ + x₂) ^ 2 + (y₁ + y₂) ^ 2 + (z₁ + z₂) ^ 2) =\n        2 * (e₁ * e₂ - (x₁ * x₂ + y₁ * y₂ + z₁ * z₂))",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "collective invariant mass",
+      "phaseSources": [
+        17
+      ],
+      "physicalInterpretation": "Free null-momentum algebra and an independent atomless mass representation.",
+      "modelAssumptionIds": [
+        "ON_SHELL_NULL_KINEMATICS"
+      ],
+      "limitations": "Mass support does not assert internal localization, binding or interacting stability.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",

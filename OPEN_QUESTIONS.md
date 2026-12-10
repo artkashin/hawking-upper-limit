@@ -50,3 +50,12 @@ of every reducing transition below the boundary. An infrared fit,
 kinematical area spectrum, or state-dependent temperature cannot supply
 that information on its own.
 [Phase 16 assessment](research/47-quantum-scaling-assessment.md).
+
+## Phase 17 microscopic spectral question
+
+Can a concrete pure-gravity theory supply an infrared-consistent,
+gauge-invariant observable for internal localization and a calculable
+inclusive spectral response? The calculation should distinguish a stable
+localized state, a resonance and an outgoing scattering continuum,
+include all gapless daughter channels, and explain any finite endpoint
+from the same dynamics. See the [Phase 17 assessment](research/52-collective-gravity-assessment.md).

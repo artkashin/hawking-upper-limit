@@ -243,3 +243,26 @@ establishes a neutral all-channel stable band terminating at an invariant
 gravitational rest mass.
 
 [Phase 16 assessment and obstruction ledger](research/47-quantum-scaling-assessment.md)
+
+## Phase 17 pure-gravity collective stability assessment
+
+Future-directed noncollinear massless momenta have positive total invariant
+mass without guaranteeing binding. A resolved asymptotic graviton count
+and a modeled occupation of the static gravitational field refer to
+different observables. The portrait's constituent inputs yield
+$N\propto M^2$, $\alpha\propto M^{-2}$ and constant $N\alpha$.
+They neither determine a critical collective coupling nor vary that
+product through a distinguished finite mass.
+
+The finite dimer depletes a mode without radiation and retains a gap at
+each finite count. A separate dressed eigenstate can have a nonzero lead
+profile and zero current, and a bare preparation in the same model can
+escape. The lead supplies an independently specified band edge. Its
+energy support is unlike the gapless daughter-plus-radiation channels
+available to a common gravitational sector with lighter daughters.
+A massless form bound and a heuristic radius maximum exclude particular
+binding arguments. Neither proves a nonperturbative pure-gravity no-go.
+An exact selection rule requires demonstrating the absence of all
+on-shell coupling within a physically admissible dressed channel space.
+
+[Phase 17 assessment and obstruction ledger](research/52-collective-gravity-assessment.md)

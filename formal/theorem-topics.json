@@ -1107,5 +1107,95 @@
     },
     "interpretation": "A conditional defect criterion for the odd spectral edge, discrete geometry labels with atomless mass, and a sufficient bound excluding an exact zero in a controlled channel.",
     "limitations": "Bessel identities, operator domain and scattering are treated analytically. Neither the mass operator in gravity nor the needed complete gravitational amplitude bound has been constructed."
+  },
+  "collective invariant mass": {
+    "theorems": [
+      "two_null_sum_mass_squared",
+      "fixed_pair_energy_mass_support",
+      "fixed_count_atomless_mass"
+    ],
+    "phases": [
+      17
+    ],
+    "interpretation": "Free null-momentum algebra and an independent atomless mass representation.",
+    "assumptions": [
+      "ON_SHELL_NULL_KINEMATICS"
+    ],
+    "limitations": "Mass support does not assert internal localization, binding or interacting stability."
+  },
+  "conditional corpuscular scaling": {
+    "theorems": [
+      "conditional_corpuscular_scaling",
+      "assumed_critical_wavelength",
+      "critical_product_is_input"
+    ],
+    "phases": [
+      17
+    ],
+    "interpretation": "The dimensionless product and wavelength follow algebraically from the stated portrait inputs.",
+    "assumptions": [
+      "CORPUSCULAR_BOOKKEEPING"
+    ],
+    "limitations": "A physical occupation operator and dynamical criticality are not derived."
+  },
+  "radius and variational controls": {
+    "theorems": [
+      "radius_diagnostic_strict_maximum",
+      "negative_dilation_trial_unbounded"
+    ],
+    "phases": [
+      17
+    ],
+    "interpretation": "The displayed profile has a positive-radius strict maximum and negative scale-homogeneous trial energies have no lower bound.",
+    "assumptions": [
+      "RADIUS_SELF_ENERGY_DIAGNOSTIC"
+    ],
+    "limitations": "The comparator is not a physical two-graviton Hamiltonian or a trapped-surface test."
+  },
+  "finite mode and outgoing controls": {
+    "theorems": [
+      "finite_two_level_gap_positive",
+      "closed_mode_depletion_no_escape",
+      "real_profile_zero_lead_current"
+    ],
+    "phases": [
+      17
+    ],
+    "interpretation": "Finite spectra, conserved total count with changing chosen occupation, and stationary lead current.",
+    "assumptions": [
+      "COLLECTIVE_MODE_COMPARATOR"
+    ],
+    "limitations": "The zero-current result uses a real profile and does not construct an Einstein solution."
+  },
+  "fragmentation and small-count ambiguity": {
+    "theorems": [
+      "below_fragment_threshold_closed",
+      "binding_against_free_not_fragmentation_stability",
+      "finite_count_rate_difference",
+      "pair_shutdown_not_fixed_by_large_count"
+    ],
+    "phases": [
+      17
+    ],
+    "interpretation": "A rest-energy budget can open an overlooked channel, and matching large-count coefficients does not decide a final coupling.",
+    "assumptions": [
+      "FRAGMENT_REST_ENERGY_LEDGER",
+      "LARGE_N_COUPLING_PAIR"
+    ],
+    "limitations": "Open phase space does not itself produce a nonzero amplitude. The operators of the comparison models are supplied.",
+    "assumptionOverrides": {
+      "below_fragment_threshold_closed": [
+        "FRAGMENT_REST_ENERGY_LEDGER"
+      ],
+      "binding_against_free_not_fragmentation_stability": [
+        "FRAGMENT_REST_ENERGY_LEDGER"
+      ],
+      "finite_count_rate_difference": [
+        "LARGE_N_COUPLING_PAIR"
+      ],
+      "pair_shutdown_not_fixed_by_large_count": [
+        "LARGE_N_COUPLING_PAIR"
+      ]
+    }
   }
 }

@@ -116,3 +116,13 @@ scaling powers, matching logarithms, local metric root bounds, exact
 cubic truncation tests, scale-setting countermodels, and spectral
 implications using Phase 14's atomless proof. The [research assessment](../research/47-quantum-scaling-assessment.md)
 keeps gravitational EFT results, UV hypotheses and formal controls separate.
+
+## Phase 17 extensions
+
+[CollectiveGravity.lean](SubcriticalDM/CollectiveGravity.lean) checks
+null-momentum kinematics, the portrait's conditional scaling and
+criticality coefficients, simple variational and finite spectral
+controls, fragmentation budgets and an exact large-count
+underdetermination counterexample. It reuses Phase 14's atomless proof
+for the independent mass representation. See [proof status](proof-status.md)
+and the [research assessment](../research/52-collective-gravity-assessment.md).

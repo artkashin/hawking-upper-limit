@@ -15,3 +15,4 @@ import SubcriticalDM.GeometricSectors
 import SubcriticalDM.ContinuousMass
 import SubcriticalDM.SelfGravitating
 import SubcriticalDM.QuantumScaling
+import SubcriticalDM.CollectiveGravity

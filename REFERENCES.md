@@ -218,3 +218,10 @@ radial perturbation and turning tests, and nonlinear or quantum leakage.
 [Primary sources with regimes and limitations](research/48-quantum-scaling-references.md)
 cover perturbative effective gravity, local and nonlocal curvature
 operators, fixed-point flows, and quantum spectral or geometric models.
+
+## Phase 17 quantum gravitational binding and collective dynamics
+
+The [Phase 17 primary-source bibliography](research/53-collective-gravity-references.md)
+covers graviton amplitudes, relativistic binding forms, vacuum geons,
+gravitational dressing, the corpuscular portrait, finite-size criticality,
+and radiation continua, including independently tested limitations.

@@ -104,3 +104,16 @@ axiom. The new proofs check implications and controlled counterexamples.
 
 The formal statements include their mathematical premises. No quantum
 gravity conjecture or mass-dependent transition gate is imported as an axiom.
+
+## Phase 17 collective-gravity controls
+
+| Kernel-verified | Analytical, numerical or open |
+|---|---|
+| Two-null-momentum mass identity and full allowed relative-cosine interval. An atomless representation with sharp eigenprofile zero, reusing Phase 14. | Relative packet localization, scattering spectrum and dressed observables use separate physical arguments. A stable gravitational branch is not constructed. |
+| Conditional corpuscular powers, criticality input and wavelength identity. Strict positive-radius maximum of the trial function and unbounded lowering of a negative homogeneous trial energy. | Herbst's sharp inequality, interaction amplitudes and the independent validity of a collective graviton Hamiltonian are outside the kernel scope. |
+| Positive two-level gap for nonzero mixing, fixed-count occupation witness and zero current of a real lead profile. | The dimer recurrence, finite-size exponents, the lead spectral measure and numeric propagation are analyzed outside Lean. |
+| Fragmentation budgets, equal leading and first inverse-count terms, and different final single-count couplings. | The lead's channel parameters and the alternate couplings are model inputs. No proof covers the complete gravitational channel space or its inclusive decay rate. |
+
+The audit admits only the project's foundational axioms. No conserved
+graviton number, collective gravity dynamics, or physical mass threshold
+is postulated globally.

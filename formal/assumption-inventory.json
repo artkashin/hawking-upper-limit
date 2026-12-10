@@ -285,6 +285,30 @@
     "UNIFORM_AMPLITUDE_REMAINDER_BOUND": {
       "kind": "conditional control of full channel",
       "statement": "One fixed nonzero baseline complex amplitude is perturbed by a correction with norm strictly below its baseline norm. A truncated expansion alone need not supply this bound."
+    },
+    "ON_SHELL_NULL_KINEMATICS": {
+      "kind": "asymptotic kinematics",
+      "statement": "Free future null momenta in Minkowski space and the specified relative-angle support. This contains no interaction or localization claim."
+    },
+    "CORPUSCULAR_BOOKKEEPING": {
+      "kind": "conditional portrait inputs",
+      "statement": "The wavelength, energy budget and dimensionless vertex scaling are the separate displayed choices. A sharp collective critical point is not inferred."
+    },
+    "RADIUS_SELF_ENERGY_DIAGNOSTIC": {
+      "kind": "heuristic variational control",
+      "statement": "A one-parameter energy K/R - B/R cubed with positive constants is used as a radius diagnostic. The Newtonian insertion does not encode the Einstein constraints."
+    },
+    "COLLECTIVE_MODE_COMPARATOR": {
+      "kind": "finite quantum control",
+      "statement": "A conserved total occupation and selected mode, or a symmetric two-level gap formula, describes a finite Hermitian comparison system with the specified couplings."
+    },
+    "FRAGMENT_REST_ENERGY_LEDGER": {
+      "kind": "conditional kinematic control",
+      "statement": "An explicit fragment rest-energy ledger and nonnegative outgoing energy define the channel budget. Matrix elements are independent inputs."
+    },
+    "LARGE_N_COUPLING_PAIR": {
+      "kind": "ultraviolet underdetermination control",
+      "statement": "The displayed pair and extra channel squared couplings agree through order 1/N and differ at N equal to one. Neither operator is derived from gravity."
     }
   }
 }

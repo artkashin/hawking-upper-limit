@@ -182,3 +182,19 @@ Quantum scale dependence does not establish a finite invariant mass
 threshold. The [Phase 16 data and diagram](results/phase16/) compare a
 controlled local curvature contribution, changes under RG scale setting,
 and a quantum spectral boundary in a specified contact interaction.
+
+## Phase 17 quantum gravitational binding and collective dynamics
+
+[Gravitons and relativistic binding](research/49-gravitons-and-relativistic-binding.md) · [Corpuscular scaling and finite-size spectra](research/50-corpuscular-portrait-and-many-body-spectra.md) · [Escape, fragmentation and gapless channels](research/51-escape-fragmentation-and-channel-space.md) · [Assessment and all 24 answers](research/52-collective-gravity-assessment.md) · [Primary sources](research/53-collective-gravity-references.md)
+
+    OPENBLAS_NUM_THREADS=1 python -m experiments.collective_gravity
+    OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
+    cd formal
+    python3 scripts/verify.py
+
+[Phase 17 results and verification](results/phase17/README.md) compare
+massless invariant-mass kinematics, relativistic variational controls,
+large-count corpuscular relations, a finite interacting dimer, and an
+explicit infinite escape channel. Agreement with selected large-mass
+Hawking powers does not determine the microscopic endpoint. No controlled
+pure-gravity construction of a stable mass interval was found.

@@ -1,0 +1,287 @@
+{
+  "E01_relativistic_mass": {
+    "pair_mass_squared_at_relative_angle": {
+      "0": 0.0,
+      "1.570796": 2.0,
+      "3.141593": 4.0
+    },
+    "isotropic_pair_density_integral": 1.0,
+    "isotropic_pair_mean_mass": 1.3333333333333335
+  },
+  "E02_binding": {
+    "sharp_nonnegative_coulomb_threshold": 1.2732395447351628,
+    "gaussian_zero_coefficient": 2,
+    "gaussian_energy_at_R1": {
+      "1": 1.1283791670955126,
+      "1.2732395447351628": 0.8200613571896926,
+      "1.5": 0.5641895835477563,
+      "2.1": -0.11283791670955137
+    },
+    "heuristic_maximum_R_for_K_B_equal_1": 1.7320508075688772,
+    "heuristic_energy_slope_curvature_at_maximum": [
+      0.3849001794597505,
+      5.551115123125783e-17,
+      -0.3849001794597507
+    ]
+  },
+  "E03_corpuscular_inputs_at_M20": {
+    "unit_coefficients": {
+      "lambda": 40.0,
+      "E_c": 0.025,
+      "N": 800.0,
+      "alpha": 0.0006250000000000001,
+      "N_alpha": 0.5000000000000001
+    },
+    "half_occupation_budget": {
+      "lambda": 40.0,
+      "E_c": 0.025,
+      "N": 400.0,
+      "alpha": 0.0006250000000000001,
+      "N_alpha": 0.25000000000000006
+    },
+    "two_radius_wavelength": {
+      "lambda": 80.0,
+      "E_c": 0.0125,
+      "N": 1600.0,
+      "alpha": 0.00015625000000000003,
+      "N_alpha": 0.25000000000000006
+    },
+    "high_vertex_and_frequency": {
+      "lambda": 40.0,
+      "E_c": 0.05,
+      "N": 400.0,
+      "alpha": 0.0075000000000000015,
+      "N_alpha": 3.0000000000000004
+    }
+  },
+  "E04_dimer_spectrum_at_N24": {
+    "0.25": {
+      "gap": 1.7458650524966224,
+      "third_level_gap": 3.5170959796050774,
+      "imbalance": 1.127170036317347e-16,
+      "imbalance_squared": 0.04771260598322932,
+      "depleted_fraction": 0.00020108015157171977,
+      "mode_entropy_nats": 2.382285635564766,
+      "harmonic_gap": 1.7320508075688772
+    },
+    "0.75": {
+      "gap": 1.1118398525320785,
+      "third_level_gap": 2.3652306845132216,
+      "imbalance": -3.0548582055905243e-16,
+      "imbalance_squared": 0.07434090918839782,
+      "depleted_fraction": 0.0038597347487681066,
+      "mode_entropy_nats": 2.6024867475129683,
+      "harmonic_gap": 1.0
+    },
+    "1": {
+      "gap": 0.6955000272833125,
+      "third_level_gap": 1.6983561259544508,
+      "imbalance": 9.917739372811152e-17,
+      "imbalance_squared": 0.11579651377030663,
+      "depleted_fraction": 0.013150898829396684,
+      "mode_entropy_nats": 2.815362463519856,
+      "harmonic_gap": 0.0
+    },
+    "1.25": {
+      "gap": 0.2473905234643965,
+      "third_level_gap": 1.1928913599201856,
+      "imbalance": 7.654901018616656e-15,
+      "imbalance_squared": 0.2565856768179343,
+      "depleted_fraction": 0.05364932676757587,
+      "mode_entropy_nats": 3.0901522907370746,
+      "harmonic_gap": 1.5
+    },
+    "1.5": {
+      "gap": 0.031215951819717702,
+      "third_level_gap": 1.516136534973029,
+      "imbalance": -4.741346204539809e-14,
+      "imbalance_squared": 0.507399298462131,
+      "depleted_fraction": 0.13959189621666193,
+      "mode_entropy_nats": 2.8684679112032243,
+      "harmonic_gap": 2.23606797749979
+    }
+  },
+  "E05_unitary_source_and_outgoing_lead": {
+    "in_band": {
+      "band": [
+        1.0,
+        5.0
+      ],
+      "source_spectral_atoms": [],
+      "continuum_weight": 0.9999999999999999,
+      "at_t40": {
+        "source_survival": 9.556642270484458e-09,
+        "outgoing_probability_past_bond": 0.9990617426194806
+      },
+      "max_norm_error": 1.3322676295501878e-15,
+      "max_current_balance_error": 2.012008181589975e-15,
+      "integrated_current_error": 4.231852209768405e-07,
+      "max_source_amplitude_120_vs_240_error": 4.233316996171142e-15,
+      "max_outgoing_120_vs_240_error": 9.992007221626409e-16,
+      "max_source_amplitude_exact_continuum_error": 2.3138437534585406e-13,
+      "stationary_dressed_state": null
+    },
+    "below_band": {
+      "band": [
+        1.0,
+        5.0
+      ],
+      "source_spectral_atoms": [
+        [
+          0.2898453238277553,
+          0.9431920633105947
+        ]
+      ],
+      "continuum_weight": 0.056807936689405154,
+      "at_t40": {
+        "source_survival": 0.8901255343538039,
+        "outgoing_probability_past_bond": 0.055048593295167855
+      },
+      "max_norm_error": 2.6645352591003757e-15,
+      "max_current_balance_error": 7.28583859910259e-17,
+      "integrated_current_error": 2.3123086387299985e-07,
+      "max_source_amplitude_120_vs_240_error": 1.7798229048217483e-15,
+      "max_outgoing_120_vs_240_error": 6.938893903907228e-17,
+      "max_source_amplitude_exact_continuum_error": 1.1317954952645939e-14,
+      "stationary_dressed_state": {
+        "lead_occupation": 0.05680793668940526,
+        "max_current": 0.0,
+        "norm": 1.0
+      }
+    },
+    "closed_dimer_energy": -32.599999999999675,
+    "closed_dimer_count": 32,
+    "max_closed_depletion_fraction": 0.14088534187650237,
+    "max_closed_return_error": 3.174477402260765e-16
+  },
+  "E06_finite_size": {
+    "critical_ground_properties": {
+      "16": {
+        "gap": 0.7908070888277159,
+        "third_level_gap": 1.946962072522819,
+        "imbalance": 2.8189256484623115e-16,
+        "imbalance_squared": 0.15223137705782952,
+        "depleted_fraction": 0.015223336220069383,
+        "mode_entropy_nats": 2.5425144010956173
+      },
+      "32": {
+        "gap": 0.6350080355107792,
+        "third_level_gap": 1.5428971015745638,
+        "imbalance": -2.9760672008369293e-16,
+        "imbalance_squared": 0.09536176054149453,
+        "depleted_fraction": 0.011705700998416835,
+        "mode_entropy_nats": 3.007786912958052
+      },
+      "64": {
+        "gap": 0.5098979447186309,
+        "third_level_gap": 1.2268468698128814,
+        "imbalance": -1.1871138621288435e-16,
+        "imbalance_squared": 0.059722269275285206,
+        "depleted_fraction": 0.008552835674913828,
+        "mode_entropy_nats": 3.4695424196254434
+      },
+      "128": {
+        "gap": 0.4090718282546959,
+        "third_level_gap": 0.9771380494113657,
+        "imbalance": 1.0406977827666771e-15,
+        "imbalance_squared": 0.03739981237451824,
+        "depleted_fraction": 0.006029286333437411,
+        "mode_entropy_nats": 3.9300174297594994
+      },
+      "256": {
+        "gap": 0.3277639086242061,
+        "third_level_gap": 0.7787048098011837,
+        "imbalance": -4.011588695777835e-15,
+        "imbalance_squared": 0.0234251650922319,
+        "depleted_fraction": 0.0041407932179331475,
+        "mode_entropy_nats": 4.390002801081655
+      },
+      "512": {
+        "gap": 0.262257110018254,
+        "third_level_gap": 0.6205587799843215,
+        "imbalance": -1.3832146496242843e-15,
+        "imbalance_squared": 0.014678024517603036,
+        "depleted_fraction": 0.0027889296589037604,
+        "mode_entropy_nats": 4.849882530964456
+      }
+    },
+    "critical_gap_log_log_fit": -0.3183407846160737,
+    "critical_gap_last_three_log_log_fit": -0.3206861499139062,
+    "avoided_crossing_minimum_gap_N24_g1_5": 0.031215951819717702,
+    "max_absolute_tilted_ground_imbalance": 0.7136287526319032
+  },
+  "E07_count_vs_mass": {
+    "fixed_asymptotic_particle_count": 2,
+    "invariant_mass_interval": [
+      0,
+      2
+    ],
+    "closed_interacting_dimer_fixed_total_count": 32,
+    "closed_chosen_mode_occupation_change": 4.508330940048076
+  },
+  "E08_fragmentation": {
+    "rest_energies": {
+      "1": 1.0,
+      "2": 1.1,
+      "3": 2.8,
+      "4": 3.2
+    },
+    "binding_against_four_free_particles": 0.7999999999999998,
+    "two_fragment_excess_energy": [
+      [
+        1,
+        3,
+        -0.5999999999999996
+      ],
+      [
+        2,
+        2,
+        1.0
+      ]
+    ],
+    "two_fragment_excess_after_radiation": [
+      [
+        1,
+        3,
+        -0.8499999999999996
+      ],
+      [
+        2,
+        2,
+        0.75
+      ]
+    ],
+    "open_kinematics_zero_coupling_survival_at_t40": 1.0
+  },
+  "E09_uv_underdetermination": {
+    "squared_couplings": {
+      "1": {
+        "a_squared": 0.0,
+        "b_squared": 0.25,
+        "difference": 0.25
+      },
+      "2": {
+        "a_squared": 0.12500000000000003,
+        "b_squared": 0.18749999999999997,
+        "difference": 0.062499999999999944
+      },
+      "8": {
+        "a_squared": 0.21875,
+        "b_squared": 0.22265625,
+        "difference": 0.00390625
+      },
+      "128": {
+        "a_squared": 0.24804687500000003,
+        "b_squared": 0.2480621337890625,
+        "difference": 1.5258789062472244e-05
+      },
+      "1024": {
+        "a_squared": 0.249755859375,
+        "b_squared": 0.24975609779357913,
+        "difference": 2.384185791293181e-07
+      }
+    },
+    "N1_A_continuum_weight": 0.0,
+    "N1_B_continuum_weight": 0.9999999999999999
+  }
+}
