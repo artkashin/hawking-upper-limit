@@ -1,0 +1,44 @@
+E01  levels 2 -> 0: excluded at cap 3/2; 2 -> 1 -> 0: reachable
+E02  M=12: exact two- and three-null-product budgets; B passes, C fails
+E03  fixed gap and final probability, variable interaction duration
+     g=0.25  time=6.283185  power=0.159155
+     g=1.00  time=1.570796  power=0.636620
+     g=4.00  time=0.392699  power=2.546479
+     gated 3-level generator at t=0.1: net amplitude=-0.004991672
+E04  same contraction: 1+0 = 9/25+16/25; termwise cut gives 0 versus 1
+E05  soft histories, exact ratios with E=1/n
+     n=10    tau=1:   1/10  tau=E: 1  tau=E^2: 10
+     n=100   tau=1:  1/100  tau=E: 1  tau=E^2: 100
+     n=1000  tau=1: 1/1000  tau=E: 1  tau=E^2: 1000
+E06  20 micrograms = 0.91893422 m_Pl; E=1.79751036e+09 J
+     P_Pl=3.62825490e+52 W; Q_Pl=8.59346133e+156 J/(m^3 s)
+     m/m_Pl   time model        A       B(common) C        D(ball)  D(diamond)
+      0.50000  crossing            0.25       0.25     0.5     0.119        3.82
+      0.50000  inverse release     0.25      0.125    0.25    0.0597       0.239
+      0.50000  inverse thermal     0.25     0.0199  0.0398    0.0095    0.000153
+      0.50000  fixed Planck        0.25       0.25     0.5     0.119        3.82
+      0.91893  crossing           0.459       0.25     0.5    0.0192       0.615
+      0.91893  inverse release    0.459      0.422   0.844    0.0325        5.01
+      0.91893  inverse thermal    0.459     0.0199  0.0398   0.00153    2.47e-05
+      0.91893  fixed Planck       0.459      0.459   0.919    0.0353        7.02
+      1.00000  crossing             0.5       0.25     0.5    0.0149       0.477
+      1.00000  inverse release      0.5        0.5       1    0.0298        7.64
+      1.00000  inverse thermal      0.5     0.0199  0.0398   0.00119    1.91e-05
+      1.00000  fixed Planck         0.5        0.5       1    0.0298        7.64
+      2.00000  crossing               1       0.25     0.5   0.00187      0.0597
+      2.00000  inverse release        1          2       4    0.0149         244
+      2.00000  inverse thermal        1     0.0199  0.0398  0.000148    2.39e-06
+      2.00000  fixed Planck           1          1       2   0.00746        15.3
+     E, P and Q ratios use independent reference caps of one Planck unit
+     B per-particle inverse time at 20 micrograms = 0.21111003 P_Pl; C inverse release = 0.84444010 P_Pl
+E07  recoil: normalized parent mass 1 in an assumed subcritical sector
+     m=    9/10  E_gamma=     19/200
+     m=  99/100  E_gamma=  199/20000
+     m=999/1000  E_gamma=1999/2000000
+     fragmentation: parent mass 10 -> two mass-4 fragments with recoil
+E08  same null momentum, observer energies 1/2 and 2
+     independent 2/3-rate events pass individually; aggregate fails at cap 1
+     arbitrary choice of a volume eight times as large changes D eightfold
+E09  fixed duration    : reachable mass levels [0, 1, 2, 3, 4]
+E09  duration = loss^2 : reachable mass levels [4]
+All nine experiment checks passed.

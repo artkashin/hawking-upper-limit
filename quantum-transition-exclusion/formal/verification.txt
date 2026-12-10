@@ -1,0 +1,31 @@
+Phase 1 verification
+
+Python 3.12.16: E01 through E09 passed; a repeat run reproduced results.txt byte for byte.
+results.txt SHA-256: fc2f74976e07880a5a36e3ce4fc9991162623bd5209b6ff236af8959c5f7ba32
+
+Lean (version 4.28.0-pre, wasm32-unknown-emscripten, commit 38f3c0c45b8df6da2652faff6dcaa15afb5a6981, Release)
+Lean frontend and kernel: success (exit 0, no warnings or errors).
+Checked Phase1.lean with -DElab.async=false -j1.
+Phase1.lean SHA-256: f31a0f03d3664dca8eab55d20acee5f3623ad1ce1f076134a6188cc67d83675c
+Execution used lean4-wasm@0.0.0 with Node v24.22.3.
+The pinned native Lean v4.28.0 is the reproduction target. The execution above used the WASM prerelease.
+The checked source contains no local axiom declarations or admitted proof terms.
+The exact-gate postulates occur as explicit hypotheses or constructed model predicates.
+
+Checked theorem declarations (16):
+  exactMaximumIsAnExactGate
+  excludedHasZeroAmplitude
+  enabledHasResourceAtMostCap
+  belowCapHistoryRulesOutAboveCapFloor
+  representationIndependentGate
+  pairPassesAAndBButViolatesCAndD
+  balancedNullPairConservesOneDimensionalMomentum
+  commonDurationMakesCImplyB
+  slowerHistoryPassesPowerGate
+  proportionalCrossingHasMassIndependentGate
+  criticalMassForFixedReleaseAndProportionalDuration
+  inverseOrientationFollowsFromAntitoneResource
+  thresholdOrientationAtEquality
+  allChannelStability
+  cascadeObeysCap
+  excludedDirectEdgeDoesNotExcludeCascade
