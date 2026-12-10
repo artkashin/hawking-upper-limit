@@ -333,3 +333,29 @@ The inventory retains the standard Lean foundational dependencies for each theor
 - `surface_edge_not_decaying` ← no named project theorem · Model labels `LOCAL_SURFACE_RECURRENCE`
 - `surface_mode_below_bulk` ← no named project theorem · Model labels `LOCAL_SURFACE_RECURRENCE`
 - `surface_mode_decay_iff` ← no named project theorem · Model labels `LOCAL_SURFACE_RECURRENCE`
+
+## Gravitating_Dilutions
+
+- `dilated_compactness` ← no named project theorem · Model labels `NEWTONIAN_GRAVITATIONAL_DILATION`
+- `dilated_mass_radius_product` ← no named project theorem · Model labels `NEWTONIAN_GRAVITATIONAL_DILATION`
+- `dilute_dilations_small_and_wide` ← no named project theorem · Model labels `NEWTONIAN_GRAVITATIONAL_DILATION`
+- `unrestricted_dilations_unbounded` ← no named project theorem · Model labels `NEWTONIAN_GRAVITATIONAL_DILATION`
+
+## Constrained_Branch_And_Spectral_Signs
+
+- `constrained_turn_tangent` ← no named project theorem · Model labels `CHARGE_CONSTRAINED_TURN`
+- `first_law_critical_points` ← no named project theorem · Model labels `CHARGE_CONSTRAINED_TURN`
+- `fold_same_mass_and_charge_opposite_sign` ← no named project theorem · Model labels `MASS_AND_CHARGE_FOLD_CONTROL`
+- `free_charge_emission_energy_forbidden` ← no named project theorem · Model labels `FREE_CHARGE_CARRIER_BUDGET`
+- `negative_stiffness_growing_mode` ← no named project theorem · Model labels `LINEAR_STIFFNESS_MODE`
+
+## Coupled_Instability_And_Radiation
+
+- `boundary_detuning_strictMono` ← no named project theorem · Model labels `COUPLED_HALF_LINE_BOUND_MODE`
+- `boundary_instability_before_radiation_edge` ← `boundary_detuning_strictMono` · Model labels `COUPLED_HALF_LINE_BOUND_MODE`
+- `real_tail_no_stationary_current` ← no named project theorem · Model labels `REAL_STATIONARY_TAIL_CURRENT`
+
+## Reduced_Localization_Counterexamples
+
+- `spread_below_window_fraction` ← no named project theorem · Model labels `FIXED_NORM_SPREADING`
+- `width_stationary_curvature_signs` ← no named project theorem · Model labels `CONSERVATIVE_GAUSSIAN_WIDTH`

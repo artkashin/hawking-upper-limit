@@ -206,3 +206,9 @@ worldline dissipative response.
 [Verified original sources and scope notes](research/39-continuous-mass-references.md)
 cover positive spectral measures, generalized free fields, scattering and
 localization, phase-space compactness, crossing, and infrared gravity.
+
+## Phase 15 self-gravitation and spectral stability
+
+[Original publications with assumptions and scope](research/43-self-gravitation-references.md)
+cover gravitational geons and vacuum rigidity, self-gravitating matter,
+radial perturbation and turning tests, and nonlinear or quantum leakage.

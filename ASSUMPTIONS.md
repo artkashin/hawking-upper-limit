@@ -34,3 +34,15 @@ operator and localization interpretation independently. The phase-space
 compactness obstruction adds a compact local preparation map and uniform
 availability of infinitely many disjoint mass windows at bounded energy.
 [Formal assumption inventory](formal/assumption-inventory.json).
+
+## Phase 15 field equations and reduced controls
+
+The relativistic branch uses a massive complex scalar with one exact
+model phase symmetry, spherical symmetry, a regular center, and decaying
+asymptotics in ordinary four-dimensional Einstein gravity. The radial
+stability classification uses the published nodeless mini-boson star
+perturbation results. A channel to a daughter on the same dilute branch
+plus free scalar charge carriers uses the asymptotic rest-energy cost of
+those carriers. The radiation and nonlinear width controls use explicitly
+specified dynamics. Neither introduces a mass-dependent radiation gate.
+[Formal assumptions](formal/assumption-inventory.json).

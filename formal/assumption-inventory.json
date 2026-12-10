@@ -209,6 +209,42 @@
     "LOCAL_SURFACE_RECURRENCE": {
       "kind": "lattice spectral control",
       "statement": "The fixed nearest-neighbor half-plane operator yields a scalar recurrence root 1/v and boundary eigenvalue E+v+1/v. This is a dispersion band in one lattice Hamiltonian."
+    },
+    "NEWTONIAN_GRAVITATIONAL_DILATION": {
+      "kind": "mathematical scaling model",
+      "statement": "A solution family is closed under the stated positive dilation with scaled mass s*m and radius r/s. Physical validity of large scale factors is an independent premise."
+    },
+    "CHARGE_CONSTRAINED_TURN": {
+      "kind": "conditional turning-point input",
+      "statement": "Along stationary configurations dM = omega*dQ with omega positive, and differentiation of constrained stationarity maps the branch tangent through the Hessian to a multiple of the constraint normal."
+    },
+    "MASS_AND_CHARGE_FOLD_CONTROL": {
+      "kind": "finite branch counterexample",
+      "statement": "Mass and charge depend on the square of a branch coordinate, while squared mode frequency changes sign with the coordinate. The identities do not determine actual boson star spectra."
+    },
+    "LINEAR_STIFFNESS_MODE": {
+      "kind": "linear spectral input",
+      "statement": "A real mode satisfies x double prime plus ell times x equals zero, with the sign of ell taken from a specified linearized operator."
+    },
+    "COUPLED_HALF_LINE_BOUND_MODE": {
+      "kind": "conservative spectral control",
+      "statement": "The oscillator coupled at a half-line boundary to a massive Klein–Gordon field has a below-band mode satisfying a = ell + g squared / sqrt(mu squared - ell)."
+    },
+    "REAL_STATIONARY_TAIL_CURRENT": {
+      "kind": "linear flux control",
+      "statement": "The stationary current factor is the imaginary part of the conjugate profile times its spatial derivative. Both are real for a common-phase decaying mode."
+    },
+    "CONSERVATIVE_GAUSSIAN_WIDTH": {
+      "kind": "reduced nonlinear model",
+      "statement": "In the Gaussian reduction both positive equilibrium radii are simple zeros of one force numerator and its positive leading coefficient fixes the curvature signs."
+    },
+    "FIXED_NORM_SPREADING": {
+      "kind": "normalization counterexample",
+      "statement": "One-dimensional packets spread while retaining norm, with fixed-window weight proportional to radius divided by packet width when the window is contained in the packet."
+    },
+    "FREE_CHARGE_CARRIER_BUDGET": {
+      "kind": "conditional kinematic model",
+      "statement": "A branch-to-branch transition loses positive charge and energy equal to mean branch frequency times the lost charge. Free escaping charge carriers cost at least their positive rest energy per unit charge."
     }
   }
 }

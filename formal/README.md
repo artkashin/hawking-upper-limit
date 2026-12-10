@@ -99,3 +99,12 @@ mass spectra, conservation of mass-window weights, a measured-channel
 analytic no-go theorem, flux identities, spectral edge and soft-factor
 algebra, and a surface branch's recurrence criterion. Its [assessment](../research/38-continuous-sector-assessment.md)
 keeps QFT and gravitational assumptions separate from the kernel results.
+
+## Phase 15 extensions
+
+[SelfGravitating.lean](SubcriticalDM/SelfGravitating.lean) checks dilation
+algebra, constrained turning points, charge-energy exclusion, explicit
+linear growth, and a coupled negative-mode model's separation from the
+radiation edge. It also checks reduced width curvature and spreading
+counterexamples. The [research assessment](../research/42-self-gravitating-assessment.md)
+records the classical EKG numerics and literature results separately.

@@ -154,3 +154,17 @@ interpretations. Under common analytic amplitudes and positive measured
 channel weights, an exact inactive interval cannot precede activation of
 those same channels. [Phase 14 controls](results/phase14/) distinguish
 changes in physical support from analytic amplitude zeros.
+
+## Phase 15 self-gravitating configurations and spectral bifurcations
+
+[Vacuum and matter comparisons](research/40-vacuum-and-self-gravitating-families.md) · [Equilibria, diagrams and spectra](research/41-boson-star-branches-and-spectra.md) · [Assessment and all 24 answers](research/42-self-gravitating-assessment.md) · [Primary sources](research/43-self-gravitation-references.md)
+
+    OPENBLAS_NUM_THREADS=1 python -m experiments.self_gravitating
+    OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
+    cd formal
+    python3 scripts/verify.py
+
+The spherical Einstein–Klein–Gordon solve reproduces the first maximum of
+the nodeless mini-boson star branch and locates matched masses on opposite
+sides of the radial stability change. [Numerical data and diagrams](results/phase15/)
+separate that classical instability from a radiation threshold.

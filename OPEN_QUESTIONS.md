@@ -30,3 +30,12 @@ argument using loss of localization must track where the full physical
 state and its conserved energy go. The operational preparation of such a
 band and its eventual scattering or merger dynamics remain unresolved.
 [Phase 14 assessment](research/38-continuous-sector-assessment.md).
+
+## Phase 15 microscopic stability and channel structure
+
+Can a neutral gravity theory derive self-consistent localized states and
+their complete dressed daughter sector, then demonstrate that an invariant
+mass scale changes the exact accessible channels? Classical branch changes
+permit a common underlying action, while the spectral sign, physical
+radiative spectrum, and location of any horizon require separate tests.
+[Phase 15 assessment](research/42-self-gravitating-assessment.md).

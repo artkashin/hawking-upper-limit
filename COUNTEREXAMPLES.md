@@ -76,3 +76,19 @@
   interactions. Its threshold does not concern relativistic mass.
 
 [Phase 14 assessment](research/38-continuous-sector-assessment.md).
+
+## Phase 15 self-consistent and spectral counterexamples
+
+- A single Einstein–matter action gives two equal-ADM-mass mini-boson
+  stars with different radii and radial stability diagnoses.
+- Two equilibria at the same scalar charge can have different
+  energies and different radial stability.
+- A coupled localized mode crosses zero squared frequency strictly
+  below its radiative continuum. Coupling to the field stays nonzero.
+- Turning off exponential instability need not remove a propagating
+  radiation channel, and an exact unstable stationary solution can
+  have zero classical background flux.
+- Positive dilute masses can approach zero and spread to arbitrarily
+  large radius while remaining individually localized in the model.
+
+[Phase 15 results](research/42-self-gravitating-assessment.md).

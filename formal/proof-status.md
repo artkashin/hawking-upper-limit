@@ -80,3 +80,15 @@ same allowed foundational axioms and no postulated global physical axioms.
 The compactness argument for uniform bounded local preparation is an
 analytical result. The audit checks the allowed foundational axioms and
 introduces no physical axioms for any of the claims.
+
+## Phase 15 self-gravitating branches and stability
+
+| Verified | Open or outside the formalization |
+|---|---|
+| Dilation algebra, lack of a cap under unrestricted scaling, and explicit low positive masses with large radii | Vacuum rigidity, full Schrödinger–Poisson and EKG solution existence, and scope of the classical and mean-field approximations. |
+| Simultaneous critical points, constrained Hessian pairings, free-carrier energy exclusion under the stated budget, and equal-label fold with opposite mode signs | Relativistic first-law derivation and domains, full radial spectra, and the complete list of quantum charge-carrying daughter channels. |
+| Exponential solution of a negative-stiffness mode, strict monotonicity of the coupled eigencondition, and sign change below the gap | The coupled operator derivation and boundary flux balance are analytical. They do not prove all-channel radiative stability for any gravitating object. |
+| Real stationary-tail current algebra, curvature of the reduced width model, and small finite-window weight at fixed norm | Full field dynamics, horizon formation, radiative migration, and physical relevance to black holes. |
+
+No mass threshold or quantum conservation law is asserted as a physical
+axiom. The new proofs check implications and controlled counterexamples.

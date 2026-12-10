@@ -200,3 +200,24 @@ neutral localized continuum nor a finite invariant activation mass has been
 derived.
 
 [Phase 14 consolidated obstruction ledger and assessment](research/38-continuous-sector-assessment.md)
+
+## Phase 15 self-gravitating stability boundaries
+
+The nodeless mini-boson star branch yields a classical radial stability
+boundary at the first maximum, $G\mu M\simeq 0.63300086$ in the stated
+normalization. A fixed EKG action yields two equilibria at $G\mu M=0.6$
+with different radius, frequency, charge and radial stability. Equal
+charge can also allow different energies and stability within one theory.
+The scalar mass sets the absolute scale. Pure classical vacuum gravity
+has no corresponding absolute scale, and known stationary vacuum rigidity
+rules out positive-mass regular solitons under its detailed hypotheses.
+
+A finite scalar sideband gap persists where the radial frequency goes to
+zero. A coupled half-line model independently shows exponential growth
+of a localized mode still separated from the radiation continuum. The
+dilute stable stellar branch extends toward zero classical mass at growing
+radius and vanishing compactness. None of these properties establishes an
+exact quantum-stable black-hole band, a cutoff in Hawking emission, or an
+inclusive amplitude for a smaller gravitational daughter.
+
+[Phase 15 assessment and obstruction ledger](research/42-self-gravitating-assessment.md)

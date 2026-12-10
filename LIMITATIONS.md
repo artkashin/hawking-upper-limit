@@ -45,3 +45,15 @@ absent from its common support or for distinct physical representations
 with no analytic comparison. The assumptions of local phase-space
 compactness were not established in gravity.
 [Proof scope](formal/proof-status.md).
+
+## Phase 15 classical and numerical scope
+
+The equilibrium solver uses collocation on a finite domain with varied
+asymptotic matching boundaries. It does not solve the full EKG radial
+perturbation operator or the relativistic initial-value problem. The
+radial classifications are imported from the literature for the stated
+branch. The reduced width calculation cannot diagnose physical horizons
+or migration. The coupled model's outgoing flux is a separate field test
+and does not compute black-hole emission. None of the numerical tolerances
+or exact model zeros determines a quantum gravity transition rate.
+[Proof scope](formal/proof-status.md).

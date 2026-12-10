@@ -1,6 +1,6 @@
 {
-  "authoredTheoremCount": 220,
-  "auditedTheoremDeclarations": 304,
+  "authoredTheoremCount": 234,
+  "auditedTheoremDeclarations": 319,
   "globalPhysicalAxioms": [],
   "theorems": {
     "SubcriticalDM.absorbed_energy_can_reactivate": {
@@ -348,6 +348,55 @@
       "directTheoremDependencies": [],
       "directProjectReferences": [
         "SubcriticalDM.balancedSupport"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.boundary_detuning_strictMono": {
+      "statement": "∀ (μ g : ℝ), StrictMonoOn (SubcriticalDM.boundaryDetuning μ g) (Set.Iio (μ ^ 2))",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "coupled_instability_and_radiation",
+      "phaseSources": [
+        15
+      ],
+      "physicalInterpretation": "Monotonicity and sign change at a finite coefficient while the continuum remains separated, and stationary current of a decaying tail.",
+      "modelAssumptionIds": [
+        "COUPLED_HALF_LINE_BOUND_MODE"
+      ],
+      "limitations": "These statements use the model eigen-equation. Operator derivation, normalizability, time evolution, and actual radiation channels of gravity are assessed separately.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.boundaryDetuning"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.boundary_instability_before_radiation_edge": {
+      "statement": "∀ {μ a ell : ℝ} (g : ℝ),\n  0 < μ →\n    ell < μ ^ 2 →\n      SubcriticalDM.boundaryDetuning μ g ell = a →\n        (ell < 0 ↔ a < g ^ 2 / μ) ∧ SubcriticalDM.boundaryDetuning μ g 0 = g ^ 2 / μ ∧ 0 < μ ^ 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "coupled_instability_and_radiation",
+      "phaseSources": [
+        15
+      ],
+      "physicalInterpretation": "Monotonicity and sign change at a finite coefficient while the continuum remains separated, and stationary current of a decaying tail.",
+      "modelAssumptionIds": [
+        "COUPLED_HALF_LINE_BOUND_MODE"
+      ],
+      "limitations": "These statements use the model eigen-equation. Operator derivation, normalizability, time evolution, and actual radiation channels of gravity are assessed separately.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.boundary_detuning_strictMono"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.boundaryDetuning",
+        "SubcriticalDM.boundary_detuning_strictMono"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -753,6 +802,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.constrained_turn_tangent": {
+      "statement": "∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : _root_.Module ℝ V] (L : V →ₗ[ℝ] V) (test : V →ₗ[ℝ] ℝ)\n  {v normal : V} {s : ℝ}, L v = s • normal → test normal = 0 → test (L v) = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "constrained_branch_and_spectral_signs",
+      "phaseSources": [
+        15
+      ],
+      "physicalInterpretation": "Mass and charge turns coincide under a first-law relation, tangent Hessian pairings vanish on the charge surface, and a fold permits different mode signs at equal mass and charge. A negative mode admits unbounded growth. A branch energy loss below the free carrier rest cost excludes this charged daughter channel.",
+      "modelAssumptionIds": [
+        "CHARGE_CONSTRAINED_TURN"
+      ],
+      "limitations": "PDE background, gauge, constraints, full spectral flow, nonlinear stability and quantum transitions are outside the kernel scope.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.continuous_constraint_cannot_flip": {
       "statement": "∀ (q : ℝ → ℝ), ContinuousOn q (Set.Icc 0 1) → (∀ t ∈ Set.Icc 0 1, q t ^ 2 = 1) → q 0 = -1 → q 1 ≠ 1",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -956,6 +1026,69 @@
       "physicalInterpretation": "Special-relativistic boost and invariant collision examples, the normalized Schwarzschild curvature crossing, and positive rates or collective energy compatible with finite caps.",
       "modelAssumptionIds": [],
       "limitations": "No maximum collision energy, trapped-surface solution, collective amplitude, or curvature-to-coupling law is derived. The collective energy ledger is kinematic.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.dilated_compactness": {
+      "statement": "∀ (m : ℝ) {r : ℝ} (s : ℝ), 0 < r → s * m / (r / s) = s ^ 2 * (m / r)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "gravitating_dilutions",
+      "phaseSources": [
+        15
+      ],
+      "physicalInterpretation": "Mass-radius and compactness identities, absence of an absolute mass cap under an unrestricted scaling, and arbitrarily wide low-mass witnesses.",
+      "modelAssumptionIds": [
+        "NEWTONIAN_GRAVITATIONAL_DILATION"
+      ],
+      "limitations": "The PDE scaling and its Newtonian regime are established analytically, separately from the checked algebra.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.dilated_mass_radius_product": {
+      "statement": "∀ (m r : ℝ) {s : ℝ}, 0 < s → s * m * (r / s) = m * r",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "gravitating_dilutions",
+      "phaseSources": [
+        15
+      ],
+      "physicalInterpretation": "Mass-radius and compactness identities, absence of an absolute mass cap under an unrestricted scaling, and arbitrarily wide low-mass witnesses.",
+      "modelAssumptionIds": [
+        "NEWTONIAN_GRAVITATIONAL_DILATION"
+      ],
+      "limitations": "The PDE scaling and its Newtonian regime are established analytically, separately from the checked algebra.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.dilute_dilations_small_and_wide": {
+      "statement": "∀ {m r ε bound : ℝ}, 0 < m → 0 < r → 0 < ε → 0 < bound → ∃ s > 0, 0 < s * m ∧ s * m < ε ∧ bound < r / s",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "gravitating_dilutions",
+      "phaseSources": [
+        15
+      ],
+      "physicalInterpretation": "Mass-radius and compactness identities, absence of an absolute mass cap under an unrestricted scaling, and arbitrarily wide low-mass witnesses.",
+      "modelAssumptionIds": [
+        "NEWTONIAN_GRAVITATIONAL_DILATION"
+      ],
+      "limitations": "The PDE scaling and its Newtonian regime are established analytically, separately from the checked algebra.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [
@@ -1456,6 +1589,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.first_law_critical_points": {
+      "statement": "∀ {dM dQ ω : ℝ}, 0 < ω → dM = ω * dQ → (dM = 0 ↔ dQ = 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "constrained_branch_and_spectral_signs",
+      "phaseSources": [
+        15
+      ],
+      "physicalInterpretation": "Mass and charge turns coincide under a first-law relation, tangent Hessian pairings vanish on the charge surface, and a fold permits different mode signs at equal mass and charge. A negative mode admits unbounded growth. A branch energy loss below the free carrier rest cost excludes this charged daughter channel.",
+      "modelAssumptionIds": [
+        "CHARGE_CONSTRAINED_TURN"
+      ],
+      "limitations": "PDE background, gauge, constraints, full spectral flow, nonlinear stability and quantum transitions are outside the kernel scope.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.fixed_dark_state_persists_under_sector_preserving_changes": {
       "statement": "∀ (bright dark : ℝ) (rows : Set (ℝ × ℝ)),\n  (∀ row ∈ rows, row.2 = 0) →\n    SubcriticalDM.AllChannelsDark rows (0, 1) ∧\n      SubcriticalDM.twoLevelAction bright dark 0 (0, 1) = (0, dark)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1575,6 +1729,48 @@
         "SubcriticalDM.reversiblePreparedStep"
       ],
       "foundationalAxioms": [
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.fold_same_mass_and_charge_opposite_sign": {
+      "statement": "∀ {peakM peakQ s : ℝ},\n  0 < s →\n    s ^ 2 < peakM →\n      s ^ 2 < peakQ →\n        peakM - s ^ 2 = peakM - (-s) ^ 2 ∧\n          peakQ - s ^ 2 = peakQ - (-s) ^ 2 ∧ 0 < peakM - s ^ 2 ∧ 0 < peakQ - s ^ 2 ∧ -s < 0 ∧ 0 < s",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "constrained_branch_and_spectral_signs",
+      "phaseSources": [
+        15
+      ],
+      "physicalInterpretation": "Mass and charge turns coincide under a first-law relation, tangent Hessian pairings vanish on the charge surface, and a fold permits different mode signs at equal mass and charge. A negative mode admits unbounded growth. A branch energy loss below the free carrier rest cost excludes this charged daughter channel.",
+      "modelAssumptionIds": [
+        "MASS_AND_CHARGE_FOLD_CONTROL"
+      ],
+      "limitations": "PDE background, gauge, constraints, full spectral flow, nonlinear stability and quantum transitions are outside the kernel scope.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.free_charge_emission_energy_forbidden": {
+      "statement": "∀ {loss charge frequency carrier : ℝ},\n  0 < charge → frequency < carrier → loss = frequency * charge → ¬carrier * charge ≤ loss",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "constrained_branch_and_spectral_signs",
+      "phaseSources": [
+        15
+      ],
+      "physicalInterpretation": "Mass and charge turns coincide under a first-law relation, tangent Hessian pairings vanish on the charge surface, and a fold permits different mode signs at equal mass and charge. A negative mode admits unbounded growth. A branch energy loss below the free carrier rest cost excludes this charged daughter channel.",
+      "modelAssumptionIds": [
+        "FREE_CHARGE_CARRIER_BUDGET"
+      ],
+      "limitations": "PDE background, gauge, constraints, full spectral flow, nonlinear stability and quantum transitions are outside the kernel scope.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
         "propext"
       ],
       "verificationStatus": "kernel-verified"
@@ -3044,6 +3240,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.negative_stiffness_growing_mode": {
+      "statement": "∀ {ell : ℝ},\n  ell < 0 →\n    ∃ rate > 0,\n      rate ^ 2 + ell = 0 ∧\n        (∀ (t : ℝ),\n            HasDerivAt (fun x => Real.exp (rate * x)) (rate * Real.exp (rate * t)) t ∧\n              HasDerivAt (fun x => rate * Real.exp (rate * x)) (-ell * Real.exp (rate * t)) t) ∧\n          ∀ (bound : ℝ), ∃ t ≥ 0, bound < Real.exp (rate * t)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "constrained_branch_and_spectral_signs",
+      "phaseSources": [
+        15
+      ],
+      "physicalInterpretation": "Mass and charge turns coincide under a first-law relation, tangent Hessian pairings vanish on the charge surface, and a fold permits different mode signs at equal mass and charge. A negative mode admits unbounded growth. A branch energy loss below the free carrier rest cost excludes this charged daughter channel.",
+      "modelAssumptionIds": [
+        "LINEAR_STIFFNESS_MODE"
+      ],
+      "limitations": "PDE background, gauge, constraints, full spectral flow, nonlinear stability and quantum transitions are outside the kernel scope.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.no_dark_eigenvector_after_mixing": {
       "statement": "∀ {bright dark g mix e : ℝ},\n  g ≠ 0 →\n    mix ≠ 0 →\n      ∀ (state : ℝ × ℝ),\n        SubcriticalDM.channelRow (g, 0) state = 0 →\n          SubcriticalDM.twoLevelAction bright dark mix state = (e * state.1, e * state.2) →\n            state = (0, 0)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -4293,6 +4510,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.real_tail_no_stationary_current": {
+      "statement": "∀ (amplitude decay radius : ℝ),\n  let profile := ↑(amplitude * Real.exp (-decay * radius));\n  let gradient := ↑(-decay * (amplitude * Real.exp (-decay * radius)));\n  (star profile * gradient).im = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "coupled_instability_and_radiation",
+      "phaseSources": [
+        15
+      ],
+      "physicalInterpretation": "Monotonicity and sign change at a finite coefficient while the continuum remains separated, and stationary current of a decaying tail.",
+      "modelAssumptionIds": [
+        "REAL_STATIONARY_TAIL_CURRENT"
+      ],
+      "limitations": "These statements use the model eigen-equation. Operator derivation, normalizability, time evolution, and actual radiation channels of gravity are assessed separately.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.recoil_bounds": {
       "statement": "∀ {M d c e p : ℝ},\n  0 < M →\n    0 < c →\n      0 < d →\n        d < M →\n          SubcriticalDM.OnShellDaughter M d c e p →\n            p * c = e → 0 < e ∧ e < SubcriticalDM.restEnergy M c / 2",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -5161,6 +5399,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.spread_below_window_fraction": {
+      "statement": "∀ {radius ε : ℝ}, 0 < radius → 0 < ε → ∃ width > radius, 0 < radius / width ∧ radius / width < ε",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "reduced_localization_counterexamples",
+      "phaseSources": [
+        15
+      ],
+      "physicalInterpretation": "Opposite curvature of two reduced equilibria, and loss of local weight at fixed normalization.",
+      "modelAssumptionIds": [
+        "FIXED_NORM_SPREADING"
+      ],
+      "limitations": "Reduced width evolution and full stress-energy are not proven by these algebraic statements.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.square_root_boundary_support": {
       "statement": "∀ (edge energy : ℝ), 0 < √(energy - edge) ↔ edge < energy",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -5750,6 +6009,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.unrestricted_dilations_unbounded": {
+      "statement": "∀ {m : ℝ}, 0 < m → ∀ (bound : ℝ), ∃ s > 0, bound < s * m",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "gravitating_dilutions",
+      "phaseSources": [
+        15
+      ],
+      "physicalInterpretation": "Mass-radius and compactness identities, absence of an absolute mass cap under an unrestricted scaling, and arbitrarily wide low-mass witnesses.",
+      "modelAssumptionIds": [
+        "NEWTONIAN_GRAVITATIONAL_DILATION"
+      ],
+      "limitations": "The PDE scaling and its Newtonian regime are established analytically, separately from the checked algebra.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.waveguide_reachability_crossing": {
       "statement": "∀ {μ ω : ℝ},\n  0 ≤ μ → 0 < ω → (SubcriticalDM.ConfigurationReach (SubcriticalDM.WaveguideStep μ ω) false true ↔ μ < ω)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -5779,6 +6059,27 @@
         "SubcriticalDM.dispersion_propagating_iff",
         "SubcriticalDM.reach_preserves_sector"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.width_stationary_curvature_signs": {
+      "statement": "∀ {B r₁ r₂ : ℝ}, 0 < B → 0 < r₁ → r₁ < r₂ → B * (r₁ - r₂) / r₁ ^ 4 < 0 ∧ 0 < B * (r₂ - r₁) / r₂ ^ 4",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "reduced_localization_counterexamples",
+      "phaseSources": [
+        15
+      ],
+      "physicalInterpretation": "Opposite curvature of two reduced equilibria, and loss of local weight at fixed normalization.",
+      "modelAssumptionIds": [
+        "CONSERVATIVE_GAUSSIAN_WIDTH"
+      ],
+      "limitations": "Reduced width evolution and full stress-energy are not proven by these algebraic statements.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",

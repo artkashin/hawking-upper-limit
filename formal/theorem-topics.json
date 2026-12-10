@@ -932,5 +932,88 @@
     ],
     "interpretation": "An exact decay criterion for the recurrence root, a below-band energy inequality, and the loss of decay at the boundary.",
     "limitations": "The lattice spectral problem is solved analytically and tested numerically. Crystal momentum and relative localization give no result for Lorentz-invariant gravitational mass sectors."
+  },
+  "gravitating_dilutions": {
+    "theorems": [
+      "dilated_mass_radius_product",
+      "dilated_compactness",
+      "unrestricted_dilations_unbounded",
+      "dilute_dilations_small_and_wide"
+    ],
+    "phases": [
+      15
+    ],
+    "assumptions": [
+      "NEWTONIAN_GRAVITATIONAL_DILATION"
+    ],
+    "interpretation": "Mass-radius and compactness identities, absence of an absolute mass cap under an unrestricted scaling, and arbitrarily wide low-mass witnesses.",
+    "limitations": "The PDE scaling and its Newtonian regime are established analytically, separately from the checked algebra."
+  },
+  "constrained_branch_and_spectral_signs": {
+    "theorems": [
+      "first_law_critical_points",
+      "free_charge_emission_energy_forbidden",
+      "constrained_turn_tangent",
+      "fold_same_mass_and_charge_opposite_sign",
+      "negative_stiffness_growing_mode"
+    ],
+    "phases": [
+      15
+    ],
+    "assumptions": [
+      "CHARGE_CONSTRAINED_TURN"
+    ],
+    "assumptionOverrides": {
+      "fold_same_mass_and_charge_opposite_sign": [
+        "MASS_AND_CHARGE_FOLD_CONTROL"
+      ],
+      "negative_stiffness_growing_mode": [
+        "LINEAR_STIFFNESS_MODE"
+      ],
+      "free_charge_emission_energy_forbidden": [
+        "FREE_CHARGE_CARRIER_BUDGET"
+      ]
+    },
+    "interpretation": "Mass and charge turns coincide under a first-law relation, tangent Hessian pairings vanish on the charge surface, and a fold permits different mode signs at equal mass and charge. A negative mode admits unbounded growth. A branch energy loss below the free carrier rest cost excludes this charged daughter channel.",
+    "limitations": "PDE background, gauge, constraints, full spectral flow, nonlinear stability and quantum transitions are outside the kernel scope."
+  },
+  "coupled_instability_and_radiation": {
+    "theorems": [
+      "boundary_detuning_strictMono",
+      "boundary_instability_before_radiation_edge",
+      "real_tail_no_stationary_current"
+    ],
+    "phases": [
+      15
+    ],
+    "assumptions": [
+      "COUPLED_HALF_LINE_BOUND_MODE"
+    ],
+    "assumptionOverrides": {
+      "real_tail_no_stationary_current": [
+        "REAL_STATIONARY_TAIL_CURRENT"
+      ]
+    },
+    "interpretation": "Monotonicity and sign change at a finite coefficient while the continuum remains separated, and stationary current of a decaying tail.",
+    "limitations": "These statements use the model eigen-equation. Operator derivation, normalizability, time evolution, and actual radiation channels of gravity are assessed separately."
+  },
+  "reduced_localization_counterexamples": {
+    "theorems": [
+      "width_stationary_curvature_signs",
+      "spread_below_window_fraction"
+    ],
+    "phases": [
+      15
+    ],
+    "assumptions": [
+      "CONSERVATIVE_GAUSSIAN_WIDTH"
+    ],
+    "assumptionOverrides": {
+      "spread_below_window_fraction": [
+        "FIXED_NORM_SPREADING"
+      ]
+    },
+    "interpretation": "Opposite curvature of two reduced equilibria, and loss of local weight at fixed normalization.",
+    "limitations": "Reduced width evolution and full stress-energy are not proven by these algebraic statements."
   }
 }
