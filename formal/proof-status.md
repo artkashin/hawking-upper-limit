@@ -42,3 +42,12 @@ and model analyses. They are outside the kernel-checked Phase 10 results.
 The finite-box Schrödinger–Poisson and finite-radius Maxwell controls are
 numerical. The band-edge proof in the research report is analytic for its
 explicit Hilbert-space model.
+
+## Phase 12 dressed states and spectral thresholds
+
+| Verified | Open or outside the formalization |
+|---|---|
+| Scalar Bochner self-energy and normalization integrability, dominated continuity, strict defect monotonicity, exact edge Gamma values, below-band root and positive-branch criteria | Full self-adjoint Friedrichs and singular Friedrichs–Lee constructions, resolvent spectrum and analytic continuation on the second sheet |
+| Exponential edge integrability criteria, square-root threshold divergence, and the below-zero obstruction | Absolute ADM energy and sector-dependent edges for a gravitational quantum state, and the sharp-pole question in its infrared representation |
+| Common-channel kernels, exact dark states, perturbation and multichannel countermodels, tuned removable-node profile and its two integrals, analytic identity theorem | A complete BIC spectral theorem, and all-order general relativity coupled to matter, soft radiation and gauge-invariant dressing |
+| Directed reactivation with unchanged spontaneous edges, and on-shell example of energy and recoil | Full pulse dynamics and Hartree nonlinear stationarity are analyzed mathematically and numerically outside Lean. Actual absorption and merger dynamics are unknown. |

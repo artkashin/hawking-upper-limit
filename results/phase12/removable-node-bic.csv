@@ -1,0 +1,5 @@
+coupling_offset,node,bare_retuning_required,initial_bic_residue
+0,0.8,0,0.862068965517
+0.0001,0.79975,-0.00021,nan
+0.01,0.775,-0.021,nan
+0.05,0.675,-0.105,nan

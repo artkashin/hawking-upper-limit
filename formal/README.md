@@ -12,7 +12,7 @@ the root of the repository run:
 ```bash
 cd formal
 lake --version
-lake exe cache get Mathlib.Analysis.SpecialFunctions.Pow.Real Mathlib.Data.Real.Pi.Bounds Mathlib.Tactic Mathlib.Analysis.SpecialFunctions.Integrals Mathlib.Probability.Distributions.Poisson
+lake exe cache get Mathlib.Analysis.SpecialFunctions.Pow.Real Mathlib.Data.Real.Pi.Bounds Mathlib.Tactic Mathlib.Analysis.SpecialFunctions.Integrals Mathlib.Probability.Distributions.Poisson Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral Mathlib.Analysis.Analytic.IsolatedZeros
 lake build
 python3 scripts/verify.py
 cd ..
@@ -68,3 +68,16 @@ checks the explicit cavity, Robin, waveguide, Schwarzschild scaling and
 variational algebra. The [research assessment](../research/28-configuration-assessment.md)
 distinguishes these results from the nonlinear PDE, geometric no-go theorem
 and full quantum operator analyses.
+
+## Phase 12 extensions
+
+[FriedrichsThreshold.lean](SubcriticalDM/FriedrichsThreshold.lean) checks
+scalar positive-gap integrability, dominated continuity, strict
+defect monotonicity, root existence and uniqueness, the exponential
+edge values and threshold normalization. It uses Mathlib's Gamma,
+Gaussian integral and measure-theoretic convergence theorems.
+[SpectralProtection.lean](SubcriticalDM/SpectralProtection.lean) checks
+finite channel kernels, a tuned embedded profile with its norm and
+discrete equation, an analytic identity argument, and reactivation
+with fixed spontaneous dynamics. The full operator results and
+numerical controls are discussed in the [assessment](../research/31-gravitational-dressing-assessment.md).

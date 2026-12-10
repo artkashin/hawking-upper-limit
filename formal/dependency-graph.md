@@ -233,3 +233,46 @@ The inventory retains the standard Lean foundational dependencies for each theor
 - `pitchfork_origin_linearization` ← no named project theorem · Model labels `CONFIGURATION_GRADIENT_FLOW`
 - `pitchfork_origin_stable_energy` ← no named project theorem · Model labels `CONFIGURATION_GRADIENT_FLOW`
 - `self_gravity_dilation_virial` ← no named project theorem · Model labels `NEWTONIAN_VARIATIONAL_BINDING`
+
+## Friedrichs_Scalar
+
+- `ae_positive_energy` ← no named project theorem · Model labels `FRIEDRICHS_SCALAR_BAND`
+- `exponential_edge_power_integrable_iff` ← no named project theorem · Model labels `FRIEDRICHS_EXPONENTIAL_EDGE`
+- `friedrichs_defect_strictAnti` ← `friedrichs_integral_antitone`, `friedrichs_nonnegative_gap_integrable` · Model labels `FRIEDRICHS_SCALAR_BAND`
+- `friedrichs_density_integrable` ← no named project theorem · Model labels `FRIEDRICHS_EXPONENTIAL_EDGE`
+- `friedrichs_density_nonnegative` ← no named project theorem · Model labels `FRIEDRICHS_EXPONENTIAL_EDGE`
+- `friedrichs_edge_finite_iff` ← `ae_positive_energy`, `exponential_edge_power_integrable_iff`, `friedrichs_edge_integrable`, `friedrichs_edge_kernel` · Model labels `FRIEDRICHS_EXPONENTIAL_EDGE`
+- `friedrichs_edge_integrable` ← `ae_positive_energy`, `friedrichs_edge_kernel` · Model labels `FRIEDRICHS_EXPONENTIAL_EDGE`
+- `friedrichs_edge_kernel` ← no named project theorem · Model labels `FRIEDRICHS_EXPONENTIAL_EDGE`
+- `friedrichs_edge_norm_finite_iff` ← `ae_positive_energy`, `exponential_edge_power_integrable_iff` · Model labels `FRIEDRICHS_EXPONENTIAL_EDGE`
+- `friedrichs_edge_value` ← `ae_positive_energy`, `friedrichs_edge_kernel` · Model labels `FRIEDRICHS_EXPONENTIAL_EDGE`
+- `friedrichs_integral_antitone` ← `ae_positive_energy` · Model labels `FRIEDRICHS_SCALAR_BAND`
+- `friedrichs_integral_continuous` ← `ae_positive_energy` · Model labels `FRIEDRICHS_SCALAR_BAND`
+- `friedrichs_nonnegative_gap_integrable` ← `ae_positive_energy` · Model labels `FRIEDRICHS_SCALAR_BAND`
+- `friedrichs_positive_gap_integrable` ← `ae_positive_energy` · Model labels `FRIEDRICHS_SCALAR_BAND`
+- `friedrichs_positive_gap_norm_integrable` ← `ae_positive_energy` · Model labels `FRIEDRICHS_SCALAR_BAND`
+- `friedrichs_residue_positive_and_le_one` ← `ae_positive_energy` · Model labels `FRIEDRICHS_SCALAR_BAND`
+- `friedrichs_root_iff_strict_threshold` ← `friedrichs_defect_strictAnti`, `friedrichs_integral_antitone`, `friedrichs_integral_continuous`, `friedrichs_nonnegative_gap_integrable` · Model labels `FRIEDRICHS_SCALAR_BAND`
+- `phase11_edge_norm_diverges` ← `friedrichs_edge_norm_finite_iff` · Model labels `FRIEDRICHS_EXPONENTIAL_EDGE`
+- `phase11_friedrichs_root` ← `friedrichs_density_nonnegative`, `friedrichs_edge_integrable`, `friedrichs_edge_value`, `friedrichs_root_iff_strict_threshold` · Model labels `FRIEDRICHS_EXPONENTIAL_EDGE`
+- `positive_branch_between_two_defects` ← `friedrichs_defect_strictAnti`, `friedrichs_root_iff_strict_threshold` · Model labels `FRIEDRICHS_SCALAR_BAND`
+- `real_below_gapless_edge_is_not_positive` ← no named project theorem · Model labels none
+
+## Embedded_Protection
+
+- `analytic_interval_zero_continues` ← no named project theorem · Model labels `ANALYTIC_PARAMETER_DOMAIN`
+- `bright_dark_model` ← no named project theorem · Model labels `BIC_ALL_CHANNEL_ROWS`
+- `embedded_tune_isolated` ← no named project theorem · Model labels `BIC_ALL_CHANNEL_ROWS`
+- `fixed_dark_state_persists_under_sector_preserving_changes` ← no named project theorem · Model labels `BIC_ALL_CHANNEL_ROWS`
+- `inclusive_nonnegative_channel_sum_zero` ← no named project theorem · Model labels `BIC_ALL_CHANNEL_ROWS`
+- `independent_channels_kill_common_dark_state` ← no named project theorem · Model labels `BIC_ALL_CHANNEL_ROWS`
+- `no_dark_eigenvector_after_mixing` ← no named project theorem · Model labels `BIC_ALL_CHANNEL_ROWS`
+- `node_alone_does_not_match_discrete_equation` ← no named project theorem · Model labels `BIC_ALL_CHANNEL_ROWS`
+- `removable_node_equation` ← no named project theorem · Model labels `BIC_ALL_CHANNEL_ROWS`
+- `tuned_node_discrete_equation` ← no named project theorem · Model labels `BIC_ALL_CHANNEL_ROWS`
+- `tuned_node_norm` ← no named project theorem · Model labels `BIC_ALL_CHANNEL_ROWS`
+
+## Dressed_Reactivation
+
+- `fixed_dynamics_reactivation_returns_lower_mass` ← `reach_preserves_sector` · Model labels `FIXED_POST_PULSE_DYNAMICS`
+- `reactivation_example_energy_and_recoil` ← no named project theorem · Model labels `FIXED_POST_PULSE_DYNAMICS`, `RELATIVISTIC_CONSERVATION`

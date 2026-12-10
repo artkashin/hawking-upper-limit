@@ -626,5 +626,126 @@
     },
     "interpretation": "A smooth quartic bifurcation and a restricted self-binding energy minimum with a virial relation.",
     "limitations": "No all-field nonlinear stability or quantum stability follows from the one-dimensional and trial-family calculations."
+  },
+  "friedrichs_scalar": {
+    "theorems": [
+      "ae_positive_energy",
+      "friedrichs_density_nonnegative",
+      "friedrichs_density_integrable",
+      "friedrichs_positive_gap_integrable",
+      "friedrichs_nonnegative_gap_integrable",
+      "friedrichs_integral_antitone",
+      "friedrichs_integral_continuous",
+      "friedrichs_defect_strictAnti",
+      "friedrichs_root_iff_strict_threshold",
+      "friedrichs_edge_kernel",
+      "friedrichs_edge_integrable",
+      "friedrichs_edge_value",
+      "phase11_friedrichs_root",
+      "friedrichs_residue_positive_and_le_one",
+      "exponential_edge_power_integrable_iff",
+      "friedrichs_edge_norm_finite_iff",
+      "friedrichs_edge_finite_iff",
+      "phase11_edge_norm_diverges",
+      "friedrichs_positive_gap_norm_integrable",
+      "real_below_gapless_edge_is_not_positive",
+      "positive_branch_between_two_defects"
+    ],
+    "phases": [
+      11,
+      12
+    ],
+    "assumptions": [
+      "FRIEDRICHS_SCALAR_BAND"
+    ],
+    "assumptionOverrides": {
+      "friedrichs_density_nonnegative": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "friedrichs_density_integrable": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "friedrichs_edge_kernel": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "friedrichs_edge_integrable": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "friedrichs_edge_value": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "phase11_friedrichs_root": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "exponential_edge_power_integrable_iff": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "friedrichs_edge_norm_finite_iff": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "friedrichs_edge_finite_iff": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "phase11_edge_norm_diverges": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "real_below_gapless_edge_is_not_positive": []
+    },
+    "interpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+    "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean."
+  },
+  "embedded_protection": {
+    "theorems": [
+      "bright_dark_model",
+      "fixed_dark_state_persists_under_sector_preserving_changes",
+      "no_dark_eigenvector_after_mixing",
+      "independent_channels_kill_common_dark_state",
+      "inclusive_nonnegative_channel_sum_zero",
+      "embedded_tune_isolated",
+      "removable_node_equation",
+      "tuned_node_norm",
+      "tuned_node_discrete_equation",
+      "node_alone_does_not_match_discrete_equation",
+      "analytic_interval_zero_continues"
+    ],
+    "phases": [
+      5,
+      9,
+      11,
+      12
+    ],
+    "assumptions": [
+      "BIC_ALL_CHANNEL_ROWS"
+    ],
+    "assumptionOverrides": {
+      "analytic_interval_zero_continues": [
+        "ANALYTIC_PARAMETER_DOMAIN"
+      ]
+    },
+    "interpretation": "Common channel null conditions, their sensitivity to independent channels, and a tuned removable-node profile with independently verified normalization and discrete integral. The identity theorem distinguishes an analytic zero interval from finite-energy support changes.",
+    "limitations": "Finite real rows and one explicit continuum profile are examples. They do not model gravitons or prove the full BIC theorem for arbitrary operators."
+  },
+  "dressed_reactivation": {
+    "theorems": [
+      "fixed_dynamics_reactivation_returns_lower_mass",
+      "reactivation_example_energy_and_recoil"
+    ],
+    "phases": [
+      6,
+      9,
+      11,
+      12
+    ],
+    "assumptions": [
+      "FIXED_POST_PULSE_DYNAMICS"
+    ],
+    "assumptionOverrides": {
+      "reactivation_example_energy_and_recoil": [
+        "FIXED_POST_PULSE_DYNAMICS",
+        "RELATIVISTIC_CONSERVATION"
+      ]
+    },
+    "interpretation": "An explicit external step prepares an excited stage in fixed spontaneous dynamics, whose available transition has a lower positive daughter; energy and recoil of the selected masses are checked.",
+    "limitations": "Physical absorption couplings and nonlinear gravitational reactivation are not derived."
   }
 }

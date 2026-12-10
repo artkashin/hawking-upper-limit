@@ -8,3 +8,5 @@ import SubcriticalDM.CreationResource
 import SubcriticalDM.CreationCountermodels
 import SubcriticalDM.ConfigurationSpace
 import SubcriticalDM.GeometrySpectra
+import SubcriticalDM.FriedrichsThreshold
+import SubcriticalDM.SpectralProtection

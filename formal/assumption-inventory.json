@@ -121,6 +121,26 @@
     "ROBIN_HALF_LINE": {
       "kind": "conditional mathematical model",
       "statement": "A normalizable negative-energy exponential on the half-line has decay rate κ>0 and Robin condition -κ=α. The full operator spectral proof is analytical outside Lean."
+    },
+    "FRIEDRICHS_SCALAR_BAND": {
+      "kind": "conditional spectral model",
+      "statement": "Regular rank-one coupling to a continuum with specified density J and positive band coordinate x. The scalar defect and normalization integrals are used only with their stated finiteness hypotheses."
+    },
+    "FRIEDRICHS_EXPONENTIAL_EDGE": {
+      "kind": "conditional spectral model",
+      "statement": "The continuum density is g² exp(-x) x^s in unit cutoff energy; the local exponent controls edge convergence."
+    },
+    "BIC_ALL_CHANNEL_ROWS": {
+      "kind": "conditional spectral model",
+      "statement": "All included channel rows and the discrete Hamiltonian are explicitly specified. A common null vector also has to satisfy the discrete equation; for an embedded solution the full continuum profile must be square integrable."
+    },
+    "ANALYTIC_PARAMETER_DOMAIN": {
+      "kind": "conditional mathematical model",
+      "statement": "The same amplitude is real analytic in a neighborhood of points of a preconnected parameter domain and vanishes on an open subinterval."
+    },
+    "FIXED_POST_PULSE_DYNAMICS": {
+      "kind": "conditional mathematical model",
+      "statement": "An external step maps the prepared stable stage into an excited stage. The autonomous post-pulse transition relation remains fixed and allows return to a different positive daughter."
     }
   }
 }

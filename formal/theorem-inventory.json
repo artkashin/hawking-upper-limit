@@ -1,6 +1,6 @@
 {
-  "authoredTheoremCount": 153,
-  "auditedTheoremDeclarations": 199,
+  "authoredTheoremCount": 187,
+  "auditedTheoremDeclarations": 255,
   "globalPhysicalAxioms": [],
   "theorems": {
     "SubcriticalDM.absorbed_energy_can_reactivate": {
@@ -88,6 +88,54 @@
         "SubcriticalDM.reach_preserves_sector"
       ],
       "foundationalAxioms": [],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.ae_positive_energy": {
+      "statement": "∀ᵐ (x : ℝ) ∂SubcriticalDM.positiveEnergyMeasure, 0 < x",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_SCALAR_BAND"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.positiveEnergyMeasure"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.analytic_interval_zero_continues": {
+      "statement": "∀ {f : ℝ → ℝ} {D : Set ℝ} {a b : ℝ},\n  AnalyticOnNhd ℝ f D →\n    IsPreconnected D → a < b → Set.Ioo a b ⊆ D → (∀ x ∈ Set.Ioo a b, f x = 0) → ∀ x ∈ D, f x = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "embedded_protection",
+      "phaseSources": [
+        5,
+        9,
+        11,
+        12
+      ],
+      "physicalInterpretation": "Common channel null conditions, their sensitivity to independent channels, and a tuned removable-node profile with independently verified normalization and discrete integral. The identity theorem distinguishes an analytic zero interval from finite-energy support changes.",
+      "modelAssumptionIds": [
+        "ANALYTIC_PARAMETER_DOMAIN"
+      ],
+      "limitations": "Finite real rows and one explicit continuum profile are examples. They do not model gravitons or prove the full BIC theorem for arbitrary operators.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
       "verificationStatus": "kernel-verified"
     },
     "SubcriticalDM.arbitrarily_small_positive_suppression": {
@@ -302,6 +350,34 @@
       "limitations": "No maximum collision energy, trapped-surface solution, collective amplitude, or curvature-to-coupling law is derived. The collective energy ledger is kinematic.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.bright_dark_model": {
+      "statement": "∀ (bright dark g : ℝ),\n  g ≠ 0 →\n    SubcriticalDM.AllChannelsDark {(g, 0)} (0, 1) ∧\n      SubcriticalDM.twoLevelAction bright dark 0 (0, 1) = (0, dark) ∧\n        SubcriticalDM.channelRow (g, 0) (1, 0) ≠ 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "embedded_protection",
+      "phaseSources": [
+        5,
+        9,
+        11,
+        12
+      ],
+      "physicalInterpretation": "Common channel null conditions, their sensitivity to independent channels, and a tuned removable-node profile with independently verified normalization and discrete integral. The identity theorem distinguishes an analytic zero interval from finite-energy support changes.",
+      "modelAssumptionIds": [
+        "BIC_ALL_CHANNEL_ROWS"
+      ],
+      "limitations": "Finite real rows and one explicit continuum profile are examples. They do not model gravitons or prove the full BIC theorem for arbitrary operators.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.AllChannelsDark",
+        "SubcriticalDM.channelRow",
+        "SubcriticalDM.twoLevelAction"
+      ],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -950,6 +1026,32 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.embedded_tune_isolated": {
+      "statement": "∀ {g node target : ℝ},\n  g ^ 2 ≠ 1 → SubcriticalDM.embeddedBare g node = SubcriticalDM.embeddedBare g target → node = target",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "embedded_protection",
+      "phaseSources": [
+        5,
+        9,
+        11,
+        12
+      ],
+      "physicalInterpretation": "Common channel null conditions, their sensitivity to independent channels, and a tuned removable-node profile with independently verified normalization and discrete integral. The identity theorem distinguishes an analytic zero interval from finite-energy support changes.",
+      "modelAssumptionIds": [
+        "BIC_ALL_CHANNEL_ROWS"
+      ],
+      "limitations": "Finite real rows and one explicit continuum profile are examples. They do not model gravitons or prove the full BIC theorem for arbitrary operators.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.embeddedBare"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.eventual_crossing": {
       "statement": "∀ {s : ℕ → ℝ} {q : ℝ},\n  0 ≤ q →\n    q < 1 →\n      s 0 ≤ 1 →\n        (∀ (n : ℕ), 0 ≤ s n) → (∀ (n : ℕ), s (n + 1) ≤ q * s n) → Filter.Tendsto s Filter.atTop (nhds 0)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1013,6 +1115,30 @@
         "SubcriticalDM.observedMoments",
         "SubcriticalDM.populationA",
         "SubcriticalDM.populationB"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.exponential_edge_power_integrable_iff": {
+      "statement": "∀ {p : ℝ},\n  MeasureTheory.Integrable (fun x => Real.exp (-x) * x ^ p) SubcriticalDM.positiveEnergyMeasure ↔ -1 < p",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.positiveEnergyMeasure"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -1137,6 +1263,74 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.fixed_dark_state_persists_under_sector_preserving_changes": {
+      "statement": "∀ (bright dark : ℝ) (rows : Set (ℝ × ℝ)),\n  (∀ row ∈ rows, row.2 = 0) →\n    SubcriticalDM.AllChannelsDark rows (0, 1) ∧\n      SubcriticalDM.twoLevelAction bright dark 0 (0, 1) = (0, dark)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "embedded_protection",
+      "phaseSources": [
+        5,
+        9,
+        11,
+        12
+      ],
+      "physicalInterpretation": "Common channel null conditions, their sensitivity to independent channels, and a tuned removable-node profile with independently verified normalization and discrete integral. The identity theorem distinguishes an analytic zero interval from finite-energy support changes.",
+      "modelAssumptionIds": [
+        "BIC_ALL_CHANNEL_ROWS"
+      ],
+      "limitations": "Finite real rows and one explicit continuum profile are examples. They do not model gravitons or prove the full BIC theorem for arbitrary operators.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.AllChannelsDark",
+        "SubcriticalDM.twoLevelAction"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.fixed_dynamics_reactivation_returns_lower_mass": {
+      "statement": "¬SubcriticalDM.ConfigurationReach SubcriticalDM.fixedPostPulseStep SubcriticalDM.LocalizedStage.stable\n      SubcriticalDM.LocalizedStage.daughter ∧\n  SubcriticalDM.excitationPulse SubcriticalDM.LocalizedStage.stable\n      SubcriticalDM.LocalizedStage.excited ∧\n    SubcriticalDM.ConfigurationReach SubcriticalDM.fixedPostPulseStep\n        SubcriticalDM.LocalizedStage.excited SubcriticalDM.LocalizedStage.daughter ∧\n      0 < SubcriticalDM.modelStageMass SubcriticalDM.LocalizedStage.daughter ∧\n        SubcriticalDM.modelStageMass SubcriticalDM.LocalizedStage.daughter <\n          SubcriticalDM.modelStageMass SubcriticalDM.LocalizedStage.stable",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "dressed_reactivation",
+      "phaseSources": [
+        6,
+        9,
+        11,
+        12
+      ],
+      "physicalInterpretation": "An explicit external step prepares an excited stage in fixed spontaneous dynamics, whose available transition has a lower positive daughter; energy and recoil of the selected masses are checked.",
+      "modelAssumptionIds": [
+        "FIXED_POST_PULSE_DYNAMICS"
+      ],
+      "limitations": "Physical absorption couplings and nonlinear gravitational reactivation are not derived.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.reach_preserves_sector"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ConfigurationReach",
+        "SubcriticalDM.ConfigurationReach.next",
+        "SubcriticalDM.ConfigurationReach.start",
+        "SubcriticalDM.InvariantSector",
+        "SubcriticalDM.LocalizedStage",
+        "SubcriticalDM.LocalizedStage.daughter",
+        "SubcriticalDM.LocalizedStage.excited",
+        "SubcriticalDM.LocalizedStage.noConfusion",
+        "SubcriticalDM.LocalizedStage.stable",
+        "SubcriticalDM.excitationPulse",
+        "SubcriticalDM.fixedPostPulseStep",
+        "SubcriticalDM.modelStageMass",
+        "SubcriticalDM.modelStageMass._proof_3",
+        "SubcriticalDM.reach_preserves_sector"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.fixed_fraction_has_distinct_endings": {
       "statement": "1 < 101 / 100 ∧\n  1 < 13 / 10 ∧\n    0 < 73 / 100 * (101 / 100) ∧\n      73 / 100 * (101 / 100) < 1 ∧\n        0 < 73 / 100 * (13 / 10) ∧\n          73 / 100 * (13 / 10) < 1 ∧ 73 / 100 * (101 / 100) ≠ 73 / 100 * (13 / 10)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1151,6 +1345,440 @@
       "limitations": "First-entry recurrences are explicit hypotheses. Infinite path-space measure and the physical Hawking kernel are not constructed.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.friedrichs_defect_strictAnti": {
+      "statement": "∀ {J : ℝ → ℝ} (edge bare : ℝ),\n  Measurable J →\n    (∀ x > 0, 0 ≤ J x) →\n      MeasureTheory.Integrable (fun x => J x / x) SubcriticalDM.positiveEnergyMeasure →\n        StrictAntiOn (SubcriticalDM.friedrichsDefect J edge bare) (Set.Ici 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_SCALAR_BAND"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.friedrichs_integral_antitone",
+        "SubcriticalDM.friedrichs_nonnegative_gap_integrable"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.friedrichsDefect",
+        "SubcriticalDM.friedrichsIntegral",
+        "SubcriticalDM.friedrichs_integral_antitone",
+        "SubcriticalDM.friedrichs_nonnegative_gap_integrable",
+        "SubcriticalDM.positiveEnergyMeasure"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.friedrichs_density_integrable": {
+      "statement": "∀ {g s : ℝ},\n  -1 < s →\n    MeasureTheory.Integrable (SubcriticalDM.friedrichsDensity g s) SubcriticalDM.positiveEnergyMeasure",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.friedrichsDensity",
+        "SubcriticalDM.positiveEnergyMeasure"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.friedrichs_density_nonnegative": {
+      "statement": "∀ (g s x : ℝ), 0 ≤ x → 0 ≤ SubcriticalDM.friedrichsDensity g s x",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.friedrichsDensity"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.friedrichs_edge_finite_iff": {
+      "statement": "∀ {g s : ℝ},\n  g ≠ 0 →\n    (MeasureTheory.Integrable (fun x => SubcriticalDM.friedrichsDensity g s x / x)\n        SubcriticalDM.positiveEnergyMeasure ↔\n      0 < s)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.ae_positive_energy",
+        "SubcriticalDM.exponential_edge_power_integrable_iff",
+        "SubcriticalDM.friedrichs_edge_integrable",
+        "SubcriticalDM.friedrichs_edge_kernel"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ae_positive_energy",
+        "SubcriticalDM.exponential_edge_power_integrable_iff",
+        "SubcriticalDM.friedrichsDensity",
+        "SubcriticalDM.friedrichs_edge_finite_iff._proof_1",
+        "SubcriticalDM.friedrichs_edge_integrable",
+        "SubcriticalDM.friedrichs_edge_kernel",
+        "SubcriticalDM.positiveEnergyMeasure"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.friedrichs_edge_integrable": {
+      "statement": "∀ {g s : ℝ},\n  0 < s →\n    MeasureTheory.Integrable (fun x => SubcriticalDM.friedrichsDensity g s x / x)\n      SubcriticalDM.positiveEnergyMeasure",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.ae_positive_energy",
+        "SubcriticalDM.friedrichs_edge_kernel"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ae_positive_energy",
+        "SubcriticalDM.friedrichsDensity",
+        "SubcriticalDM.friedrichs_edge_kernel",
+        "SubcriticalDM.positiveEnergyMeasure"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.friedrichs_edge_kernel": {
+      "statement": "∀ {g s x : ℝ}, 0 < x → SubcriticalDM.friedrichsDensity g s x / x = g ^ 2 * (Real.exp (-x) * x ^ (s - 1))",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.friedrichsDensity"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.friedrichs_edge_norm_finite_iff": {
+      "statement": "∀ {g s : ℝ},\n  g ≠ 0 →\n    (MeasureTheory.Integrable (fun x => SubcriticalDM.friedrichsDensity g s x / (x + 0) ^ 2)\n        SubcriticalDM.positiveEnergyMeasure ↔\n      1 < s)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.ae_positive_energy",
+        "SubcriticalDM.exponential_edge_power_integrable_iff"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ae_positive_energy",
+        "SubcriticalDM.exponential_edge_power_integrable_iff",
+        "SubcriticalDM.friedrichsDensity",
+        "SubcriticalDM.friedrichs_edge_norm_finite_iff._proof_1",
+        "SubcriticalDM.positiveEnergyMeasure"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.friedrichs_edge_value": {
+      "statement": "∀ {g s : ℝ},\n  0 < s → SubcriticalDM.friedrichsIntegral (SubcriticalDM.friedrichsDensity g s) 0 = g ^ 2 * Real.Gamma s",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.ae_positive_energy",
+        "SubcriticalDM.friedrichs_edge_kernel"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ae_positive_energy",
+        "SubcriticalDM.friedrichsDensity",
+        "SubcriticalDM.friedrichsIntegral",
+        "SubcriticalDM.friedrichsIntegral.eq_1",
+        "SubcriticalDM.friedrichs_edge_kernel",
+        "SubcriticalDM.positiveEnergyMeasure"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.friedrichs_integral_antitone": {
+      "statement": "∀ {J : ℝ → ℝ},\n  (∀ x > 0, 0 ≤ J x) →\n    ∀ {a b : ℝ},\n      0 ≤ a →\n        a ≤ b →\n          MeasureTheory.Integrable (fun x => J x / (x + a)) SubcriticalDM.positiveEnergyMeasure →\n            MeasureTheory.Integrable (fun x => J x / (x + b)) SubcriticalDM.positiveEnergyMeasure →\n              SubcriticalDM.friedrichsIntegral J b ≤ SubcriticalDM.friedrichsIntegral J a",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_SCALAR_BAND"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.ae_positive_energy"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ae_positive_energy",
+        "SubcriticalDM.friedrichsIntegral",
+        "SubcriticalDM.positiveEnergyMeasure"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.friedrichs_integral_continuous": {
+      "statement": "∀ {J : ℝ → ℝ},\n  Measurable J →\n    (∀ x > 0, 0 ≤ J x) →\n      MeasureTheory.Integrable (fun x => J x / x) SubcriticalDM.positiveEnergyMeasure →\n        ContinuousOn (SubcriticalDM.friedrichsIntegral J) (Set.Ici 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_SCALAR_BAND"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.ae_positive_energy"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ae_positive_energy",
+        "SubcriticalDM.friedrichsIntegral",
+        "SubcriticalDM.positiveEnergyMeasure"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.friedrichs_nonnegative_gap_integrable": {
+      "statement": "∀ {J : ℝ → ℝ},\n  Measurable J →\n    (∀ x > 0, 0 ≤ J x) →\n      MeasureTheory.Integrable (fun x => J x / x) SubcriticalDM.positiveEnergyMeasure →\n        ∀ {a : ℝ},\n          0 ≤ a → MeasureTheory.Integrable (fun x => J x / (x + a)) SubcriticalDM.positiveEnergyMeasure",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_SCALAR_BAND"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.ae_positive_energy"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ae_positive_energy",
+        "SubcriticalDM.positiveEnergyMeasure"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.friedrichs_positive_gap_integrable": {
+      "statement": "∀ {J : ℝ → ℝ},\n  MeasureTheory.Integrable J SubcriticalDM.positiveEnergyMeasure →\n    (∀ x > 0, 0 ≤ J x) →\n      ∀ {a : ℝ},\n        0 < a → MeasureTheory.Integrable (fun x => J x / (x + a)) SubcriticalDM.positiveEnergyMeasure",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_SCALAR_BAND"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.ae_positive_energy"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ae_positive_energy",
+        "SubcriticalDM.positiveEnergyMeasure"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.friedrichs_positive_gap_norm_integrable": {
+      "statement": "∀ {J : ℝ → ℝ},\n  MeasureTheory.Integrable J SubcriticalDM.positiveEnergyMeasure →\n    (∀ x > 0, 0 ≤ J x) →\n      ∀ {a : ℝ},\n        0 < a → MeasureTheory.Integrable (fun x => J x / (x + a) ^ 2) SubcriticalDM.positiveEnergyMeasure",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_SCALAR_BAND"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.ae_positive_energy"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ae_positive_energy",
+        "SubcriticalDM.positiveEnergyMeasure"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.friedrichs_residue_positive_and_le_one": {
+      "statement": "∀ {J : ℝ → ℝ} {a : ℝ},\n  (∀ x > 0, 0 ≤ J x) →\n    MeasureTheory.Integrable (fun x => J x / (x + a) ^ 2) SubcriticalDM.positiveEnergyMeasure →\n      0 < SubcriticalDM.friedrichsResidue J a ∧ SubcriticalDM.friedrichsResidue J a ≤ 1",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_SCALAR_BAND"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.ae_positive_energy"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ae_positive_energy",
+        "SubcriticalDM.friedrichsNormCorrection",
+        "SubcriticalDM.friedrichsResidue",
+        "SubcriticalDM.friedrichsResidue.eq_1",
+        "SubcriticalDM.positiveEnergyMeasure"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.friedrichs_root_iff_strict_threshold": {
+      "statement": "∀ {J : ℝ → ℝ} (edge bare : ℝ),\n  Measurable J →\n    (∀ x > 0, 0 ≤ J x) →\n      MeasureTheory.Integrable (fun x => J x / x) SubcriticalDM.positiveEnergyMeasure →\n        ((∃! a, 0 < a ∧ SubcriticalDM.friedrichsDefect J edge bare a = 0) ↔\n          bare < edge + SubcriticalDM.friedrichsIntegral J 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_SCALAR_BAND"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.friedrichs_defect_strictAnti",
+        "SubcriticalDM.friedrichs_integral_antitone",
+        "SubcriticalDM.friedrichs_integral_continuous",
+        "SubcriticalDM.friedrichs_nonnegative_gap_integrable"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.friedrichsDefect",
+        "SubcriticalDM.friedrichsIntegral",
+        "SubcriticalDM.friedrichs_defect_strictAnti",
+        "SubcriticalDM.friedrichs_integral_antitone",
+        "SubcriticalDM.friedrichs_integral_continuous",
+        "SubcriticalDM.friedrichs_nonnegative_gap_integrable",
+        "SubcriticalDM.positiveEnergyMeasure"
+      ],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -1634,6 +2262,56 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.inclusive_nonnegative_channel_sum_zero": {
+      "statement": "∀ {n : ℕ} (a : Fin n → ℝ), ∑ i, a i ^ 2 = 0 ↔ ∀ (i : Fin n), a i = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "embedded_protection",
+      "phaseSources": [
+        5,
+        9,
+        11,
+        12
+      ],
+      "physicalInterpretation": "Common channel null conditions, their sensitivity to independent channels, and a tuned removable-node profile with independently verified normalization and discrete integral. The identity theorem distinguishes an analytic zero interval from finite-energy support changes.",
+      "modelAssumptionIds": [
+        "BIC_ALL_CHANNEL_ROWS"
+      ],
+      "limitations": "Finite real rows and one explicit continuum profile are examples. They do not model gravitons or prove the full BIC theorem for arbitrary operators.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.independent_channels_kill_common_dark_state": {
+      "statement": "∀ {g h : ℝ},\n  g ≠ 0 →\n    h ≠ 0 →\n      ∀ {state : ℝ × ℝ},\n        SubcriticalDM.channelRow (g, 0) state = 0 →\n          SubcriticalDM.channelRow (0, h) state = 0 → state = (0, 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "embedded_protection",
+      "phaseSources": [
+        5,
+        9,
+        11,
+        12
+      ],
+      "physicalInterpretation": "Common channel null conditions, their sensitivity to independent channels, and a tuned removable-node profile with independently verified normalization and discrete integral. The identity theorem distinguishes an analytic zero interval from finite-energy support changes.",
+      "modelAssumptionIds": [
+        "BIC_ALL_CHANNEL_ROWS"
+      ],
+      "limitations": "Finite real rows and one explicit continuum profile are examples. They do not model gravitons or prove the full BIC theorem for arbitrary operators.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.channelRow"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.integral_product_cauchy": {
       "statement": "∀ {X : Type u_1} [inst : MeasurableSpace X] (μ : MeasureTheory.Measure X) (f g : X → ℝ),\n  MeasureTheory.Integrable (fun x => f x ^ 2) μ →\n    MeasureTheory.Integrable (fun x => g x ^ 2) μ →\n      MeasureTheory.Integrable (fun x => f x * g x) μ →\n        0 < ∫ (x : X), f x ^ 2 ∂μ →\n          (∫ (x : X), f x * g x ∂μ) ^ 2 ≤ (∫ (x : X), f x ^ 2 ∂μ) * ∫ (x : X), g x ^ 2 ∂μ",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -2067,6 +2745,33 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.no_dark_eigenvector_after_mixing": {
+      "statement": "∀ {bright dark g mix e : ℝ},\n  g ≠ 0 →\n    mix ≠ 0 →\n      ∀ (state : ℝ × ℝ),\n        SubcriticalDM.channelRow (g, 0) state = 0 →\n          SubcriticalDM.twoLevelAction bright dark mix state = (e * state.1, e * state.2) →\n            state = (0, 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "embedded_protection",
+      "phaseSources": [
+        5,
+        9,
+        11,
+        12
+      ],
+      "physicalInterpretation": "Common channel null conditions, their sensitivity to independent channels, and a tuned removable-node profile with independently verified normalization and discrete integral. The identity theorem distinguishes an analytic zero interval from finite-energy support changes.",
+      "modelAssumptionIds": [
+        "BIC_ALL_CHANNEL_ROWS"
+      ],
+      "limitations": "Finite real rows and one explicit continuum profile are examples. They do not model gravitons or prove the full BIC theorem for arbitrary operators.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.channelRow",
+        "SubcriticalDM.twoLevelAction"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.no_flux_mode_at_massive_threshold": {
       "statement": "∀ {μ : ℝ}, 0 < μ → ¬SubcriticalDM.PropagatingMode μ μ",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -2167,6 +2872,32 @@
       ],
       "directProjectReferences": [
         "SubcriticalDM.arbitrary_positive_subcritical_daughter"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.node_alone_does_not_match_discrete_equation": {
+      "statement": "∃ node g wrongBare,\n  0 < node ∧\n    0 < g ∧ g * (node - node) * Real.exp (-node / 2) = 0 ∧ wrongBare ≠ SubcriticalDM.embeddedBare g node",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "embedded_protection",
+      "phaseSources": [
+        5,
+        9,
+        11,
+        12
+      ],
+      "physicalInterpretation": "Common channel null conditions, their sensitivity to independent channels, and a tuned removable-node profile with independently verified normalization and discrete integral. The identity theorem distinguishes an analytic zero interval from finite-energy support changes.",
+      "modelAssumptionIds": [
+        "BIC_ALL_CHANNEL_ROWS"
+      ],
+      "limitations": "Finite real rows and one explicit continuum profile are examples. They do not model gravitons or prove the full BIC theorem for arbitrary operators.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.embeddedBare"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -2374,6 +3105,69 @@
       ],
       "directProjectReferences": [
         "SubcriticalDM.gap_daughter_bound"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.phase11_edge_norm_diverges": {
+      "statement": "∀ {g : ℝ},\n  g ≠ 0 →\n    ¬MeasureTheory.Integrable (fun x => SubcriticalDM.friedrichsDensity g (1 / 2) x / (x + 0) ^ 2)\n        SubcriticalDM.positiveEnergyMeasure",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.friedrichs_edge_norm_finite_iff"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.friedrichsDensity",
+        "SubcriticalDM.friedrichs_edge_norm_finite_iff",
+        "SubcriticalDM.positiveEnergyMeasure"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.phase11_friedrichs_root": {
+      "statement": "∀ (edge bare g : ℝ),\n  (∃! a,\n      0 < a ∧\n        SubcriticalDM.friedrichsDefect (SubcriticalDM.friedrichsDensity g (1 / 2)) edge bare a = 0) ↔\n    bare < edge + g ^ 2 * √Real.pi",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_EXPONENTIAL_EDGE"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.friedrichs_density_nonnegative",
+        "SubcriticalDM.friedrichs_edge_integrable",
+        "SubcriticalDM.friedrichs_edge_value",
+        "SubcriticalDM.friedrichs_root_iff_strict_threshold"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.friedrichsDefect",
+        "SubcriticalDM.friedrichsDensity",
+        "SubcriticalDM.friedrichsIntegral",
+        "SubcriticalDM.friedrichs_density_nonnegative",
+        "SubcriticalDM.friedrichs_edge_integrable",
+        "SubcriticalDM.friedrichs_edge_value",
+        "SubcriticalDM.friedrichs_root_iff_strict_threshold"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -2593,6 +3387,37 @@
       "limitations": "The theorem formalizes the sufficiency of the floor, without deriving a physical floor or computing quantum transition amplitudes.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.positive_branch_between_two_defects": {
+      "statement": "∀ {J : ℝ → ℝ} {edge bare : ℝ},\n  0 < edge →\n    Measurable J →\n      (∀ x > 0, 0 ≤ J x) →\n        MeasureTheory.Integrable (fun x => J x / x) SubcriticalDM.positiveEnergyMeasure →\n          ((∃! a, a ∈ Set.Ioo 0 edge ∧ SubcriticalDM.friedrichsDefect J edge bare a = 0) ↔\n            SubcriticalDM.friedrichsIntegral J edge < bare ∧\n              bare < edge + SubcriticalDM.friedrichsIntegral J 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [
+        "FRIEDRICHS_SCALAR_BAND"
+      ],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.friedrichs_defect_strictAnti",
+        "SubcriticalDM.friedrichs_root_iff_strict_threshold"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.friedrichsDefect",
+        "SubcriticalDM.friedrichsIntegral",
+        "SubcriticalDM.friedrichs_defect_strictAnti",
+        "SubcriticalDM.friedrichs_root_iff_strict_threshold",
+        "SubcriticalDM.positiveEnergyMeasure"
+      ],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -3032,6 +3857,58 @@
       "foundationalAxioms": [],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.reactivation_example_energy_and_recoil": {
+      "statement": "SubcriticalDM.modelStageMass SubcriticalDM.LocalizedStage.stable *\n      (SubcriticalDM.modelStageMass SubcriticalDM.LocalizedStage.stable + 2 * (3 / 2)) =\n    SubcriticalDM.modelStageMass SubcriticalDM.LocalizedStage.excited ^ 2 ∧\n  SubcriticalDM.OnShellDaughter (SubcriticalDM.modelStageMass SubcriticalDM.LocalizedStage.excited)\n    (SubcriticalDM.modelStageMass SubcriticalDM.LocalizedStage.daughter) 1 (15 / 16) (15 / 16)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "dressed_reactivation",
+      "phaseSources": [
+        6,
+        9,
+        11,
+        12
+      ],
+      "physicalInterpretation": "An explicit external step prepares an excited stage in fixed spontaneous dynamics, whose available transition has a lower positive daughter; energy and recoil of the selected masses are checked.",
+      "modelAssumptionIds": [
+        "FIXED_POST_PULSE_DYNAMICS",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Physical absorption couplings and nonlinear gravitational reactivation are not derived.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.LocalizedStage.daughter",
+        "SubcriticalDM.LocalizedStage.excited",
+        "SubcriticalDM.LocalizedStage.stable",
+        "SubcriticalDM.OnShellDaughter",
+        "SubcriticalDM.modelStageMass",
+        "SubcriticalDM.modelStageMass._proof_3"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.real_below_gapless_edge_is_not_positive": {
+      "statement": "∀ {edge gap : ℝ}, edge ≤ 0 → 0 < gap → edge - gap < 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "friedrichs_scalar",
+      "phaseSources": [
+        11,
+        12
+      ],
+      "physicalInterpretation": "Integral convergence and monotonicity give an independently checked scalar root and threshold. The gap coordinate identifies the possible normalized edge and distinguishes it from a positive dressed energy in the full gapless problem.",
+      "modelAssumptionIds": [],
+      "limitations": "The Hilbert-space operator and resolvent construction, spectral types, singular ultraviolet renormalization and second-sheet continuation are analytical outside Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.recoil_bounds": {
       "statement": "∀ {M d c e p : ℝ},\n  0 < M →\n    0 < c →\n      0 < d →\n        d < M →\n          SubcriticalDM.OnShellDaughter M d c e p →\n            p * c = e → 0 < e ∧ e < SubcriticalDM.restEnergy M c / 2",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -3143,6 +4020,30 @@
         "SubcriticalDM.photon_recoil",
         "SubcriticalDM.restEnergy"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.removable_node_equation": {
+      "statement": "∀ (g wanted energy : ℝ),\n  (wanted - energy) * (-g * Real.exp (-energy / 2)) = g * (energy - wanted) * Real.exp (-energy / 2)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "embedded_protection",
+      "phaseSources": [
+        5,
+        9,
+        11,
+        12
+      ],
+      "physicalInterpretation": "Common channel null conditions, their sensitivity to independent channels, and a tuned removable-node profile with independently verified normalization and discrete integral. The identity theorem distinguishes an analytic zero interval from finite-energy support changes.",
+      "modelAssumptionIds": [
+        "BIC_ALL_CHANNEL_ROWS"
+      ],
+      "limitations": "Finite real rows and one explicit continuum profile are examples. They do not model gravitons or prove the full BIC theorem for arbitrary operators.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -3963,6 +4864,59 @@
       "directTheoremDependencies": [],
       "directProjectReferences": [
         "SubcriticalDM.terminalCDF"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.tuned_node_discrete_equation": {
+      "statement": "∀ (g wanted : ℝ),\n  SubcriticalDM.embeddedBare g wanted +\n      ∫ (x : ℝ),\n        g * (x - wanted) * Real.exp (-x / 2) *\n          (-g * Real.exp (-x / 2)) ∂SubcriticalDM.positiveEnergyMeasure =\n    wanted",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "embedded_protection",
+      "phaseSources": [
+        5,
+        9,
+        11,
+        12
+      ],
+      "physicalInterpretation": "Common channel null conditions, their sensitivity to independent channels, and a tuned removable-node profile with independently verified normalization and discrete integral. The identity theorem distinguishes an analytic zero interval from finite-energy support changes.",
+      "modelAssumptionIds": [
+        "BIC_ALL_CHANNEL_ROWS"
+      ],
+      "limitations": "Finite real rows and one explicit continuum profile are examples. They do not model gravitons or prove the full BIC theorem for arbitrary operators.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.embeddedBare",
+        "SubcriticalDM.positiveEnergyMeasure"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.tuned_node_norm": {
+      "statement": "∀ (g : ℝ), ∫ (x : ℝ), (-g * Real.exp (-x / 2)) ^ 2 ∂SubcriticalDM.positiveEnergyMeasure = g ^ 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "embedded_protection",
+      "phaseSources": [
+        5,
+        9,
+        11,
+        12
+      ],
+      "physicalInterpretation": "Common channel null conditions, their sensitivity to independent channels, and a tuned removable-node profile with independently verified normalization and discrete integral. The identity theorem distinguishes an analytic zero interval from finite-energy support changes.",
+      "modelAssumptionIds": [
+        "BIC_ALL_CHANNEL_ROWS"
+      ],
+      "limitations": "Finite real rows and one explicit continuum profile are examples. They do not model gravitons or prove the full BIC theorem for arbitrary operators.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.positiveEnergyMeasure"
       ],
       "foundationalAxioms": [
         "Classical.choice",

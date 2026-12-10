@@ -111,3 +111,16 @@ Phase 10 outputs are in [results/phase10](results/phase10/).
 [Phase 11 results](results/phase11/) compare a genuine guide cutoff,
 Schwarzschild Maxwell scattering, Newtonian self-gravity, a smooth
 stability bifurcation and a dressed state meeting a continuum.
+
+## Phase 12 gravitationally dressed states and spectral thresholds
+
+[Friedrichs reconstruction and gapless control](research/29-friedrichs-threshold-and-gapless-spectrum.md) · [Dressed states, BICs and reactivation](research/30-embedded-states-and-reactivation.md) · [Gravitational assessment and reproduction](research/31-gravitational-dressing-assessment.md)
+
+    OPENBLAS_NUM_THREADS=1 python -W error -m experiments.dressed_spectra
+    python -m unittest discover -s tests -v
+    cd formal
+    python3 scripts/verify.py
+
+[Phase 12 results](results/phase12/) reproduce the scalar threshold and compare
+edge exponents, inclusive channel rank, nonlinear feedback, finite-volume
+survival and externally excited dynamics.

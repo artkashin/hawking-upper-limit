@@ -125,3 +125,30 @@ physical active-side witness, remains open for neutral black holes.
 The mathematical models and numerical checks do not select a remnant mass.
 
 [Configuration analysis](research/26-spacetime-configurations.md) · [Spectral and nonlinear models](research/27-spectral-geometry-and-models.md) · [Acceptance answers](research/28-configuration-assessment.md)
+
+## Phase 12 dressed-state and continuum assessment
+
+The square-root Friedrichs threshold is reproduced analytically,
+numerically and in Lean for the scalar problem. The edge eigenstate
+exists only when its continuum component is normalizable, which for
+the stated exponential family with nonzero coupling requires an
+infrared exponent above one. If the coupled continuum starts at
+zero absolute total energy, a strictly sub-band state cannot have
+positive energy on that same scale.
+
+Positive-energy embedded states are possible under common all-channel
+protection. One explicit parity model has a continuous positive
+dressed-state branch ending at a higher coupled continuum edge despite
+a globally gapless band. A tuned removable-node BIC and a small-mixing
+resonance show why an accidental zero cannot support the desired
+whole interval. The fixed-Hamiltonian pulse illustrates reactivation,
+and a separate toy Hartree model derives multiple stationary branches.
+Neither derives a physical neutral black-hole activation mass.
+
+Gravitational gauge dressing, the infrared representation, self-energy
+and self-consistent geometry are separate ingredients. None was shown
+to provide a full invariant projector blocking every smaller-mass
+outgoing sector. No event horizon occurs in the controls, and the
+conditional remnant hypothesis remains physically unverified.
+
+[Threshold derivation](research/29-friedrichs-threshold-and-gapless-spectrum.md) · [Embedded and nonlinear models](research/30-embedded-states-and-reactivation.md) · [18 acceptance answers](research/31-gravitational-dressing-assessment.md)
