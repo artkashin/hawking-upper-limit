@@ -29,3 +29,16 @@ The open obligations have no admitted placeholders in the proof sources.
 
 The analytic Hawking, soft radiation and collapse comparisons are literature
 and model analyses. They are outside the kernel-checked Phase 10 results.
+
+## Phase 11 configuration geometry
+
+| Verified | Open or outside the formalization |
+|---|---|
+| Abstract admissible states, path reachability, preservation of a sector, exclusion of a disjoint reducing sector, and existence and tunneling-style countermodels | A gauge-invariant physical configuration space and its complete self-consistent near-Planckian dynamics |
+| Dirichlet budget checks, exponential Robin root, half-line dispersion and continuous outgoing-flux threshold under stated formulas | The operator-domain and spectral calculus proofs for the full PDEs and the dressed-state resolvent theorem |
+| Schwarzschild lapse and Maxwell barrier scaling, realizable positive scaled frequency, radial null-slope sign | Exact GR scattering, nonlinear stability, the no-soliton and topology theorems, and quantum emission are not kernel-checked here |
+| Quartic flow equilibria/linearization algebra and restricted Gaussian minimum and virial relation | Full Schrödinger–Poisson existence and stability theorems, and all-channel stability of self-gravitating configurations |
+
+The finite-box Schrödinger–Poisson and finite-radius Maxwell controls are
+numerical. The band-edge proof in the research report is analytic for its
+explicit Hilbert-space model.

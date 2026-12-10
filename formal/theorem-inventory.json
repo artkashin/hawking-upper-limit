@@ -1,6 +1,6 @@
 {
-  "authoredTheoremCount": 114,
-  "auditedTheoremDeclarations": 149,
+  "authoredTheoremCount": 153,
+  "auditedTheoremDeclarations": 199,
   "globalPhysicalAxioms": [],
   "theorems": {
     "SubcriticalDM.absorbed_energy_can_reactivate": {
@@ -54,6 +54,40 @@
         "Quot.sound",
         "propext"
       ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.admissibility_does_not_imply_accessibility": {
+      "statement": "∃ laws step,\n  SubcriticalDM.PhysicalConfiguration laws false ∧\n    SubcriticalDM.PhysicalConfiguration laws true ∧\n      ¬SubcriticalDM.ConfigurationReach (SubcriticalDM.PhysicalStep laws step) false true",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_accessibility",
+      "phaseSources": [
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "physicalInterpretation": "Constrained dynamics and reachability are specified independently of state existence. Conserved sectors and earlier resource theorems give exact exclusion only under their stated hypotheses.",
+      "modelAssumptionIds": [
+        "CONFIGURATION_REACHABILITY"
+      ],
+      "limitations": "Abstract relations and finite countermodels do not construct Einstein dynamics or determine the full quantum transition amplitude.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.reach_preserves_sector"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ConfigurationLaws",
+        "SubcriticalDM.ConfigurationLaws.boundaryConditions",
+        "SubcriticalDM.ConfigurationLaws.constraints",
+        "SubcriticalDM.ConfigurationLaws.equations",
+        "SubcriticalDM.ConfigurationLaws.mk",
+        "SubcriticalDM.ConfigurationReach",
+        "SubcriticalDM.InvariantSector",
+        "SubcriticalDM.PhysicalConfiguration",
+        "SubcriticalDM.PhysicalStep",
+        "SubcriticalDM.reach_preserves_sector"
+      ],
+      "foundationalAxioms": [],
       "verificationStatus": "kernel-verified"
     },
     "SubcriticalDM.arbitrarily_small_positive_suppression": {
@@ -304,6 +338,122 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.cavity_channel_iff_ground_mode_fits": {
+      "statement": "∀ {L E : ℝ}, 0 < L → (SubcriticalDM.CavityEmission L E ↔ Real.pi / L ≤ E)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_spectra",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        11
+      ],
+      "physicalInterpretation": "Cavity budget checks, exponential Robin support, propagating-mode onset and continuity of the flux. Geometry or driving can alter a particular reachable channel.",
+      "modelAssumptionIds": [
+        "CAVITY_DIRICHLET_MODELS"
+      ],
+      "limitations": "These are consequences of explicit formulas for restricted models. They do not prove a Maxwell or black-hole spectrum theorem in Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.cavity_lowest_mode"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.CavityEmission",
+        "SubcriticalDM.cavity_lowest_mode",
+        "SubcriticalDM.dirichletFrequency"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.cavity_length_crossing": {
+      "statement": "∀ {L E : ℝ}, 0 < L → 0 < E → (SubcriticalDM.CavityEmission L E ↔ Real.pi / E ≤ L)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_spectra",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        11
+      ],
+      "physicalInterpretation": "Cavity budget checks, exponential Robin support, propagating-mode onset and continuity of the flux. Geometry or driving can alter a particular reachable channel.",
+      "modelAssumptionIds": [
+        "CAVITY_DIRICHLET_MODELS"
+      ],
+      "limitations": "These are consequences of explicit formulas for restricted models. They do not prove a Maxwell or black-hole spectrum theorem in Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.cavity_channel_iff_ground_mode_fits"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.CavityEmission",
+        "SubcriticalDM.cavity_channel_iff_ground_mode_fits"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.cavity_lowest_mode": {
+      "statement": "∀ (L : ℝ), SubcriticalDM.dirichletFrequency L 0 = Real.pi / L",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_spectra",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        11
+      ],
+      "physicalInterpretation": "Cavity budget checks, exponential Robin support, propagating-mode onset and continuity of the flux. Geometry or driving can alter a particular reachable channel.",
+      "modelAssumptionIds": [
+        "CAVITY_DIRICHLET_MODELS"
+      ],
+      "limitations": "These are consequences of explicit formulas for restricted models. They do not prove a Maxwell or black-hole spectrum theorem in Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.dirichletFrequency"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.classical_disconnection_does_not_fix_quantum_coupling": {
+      "statement": "∃ step amplitude, ¬SubcriticalDM.ConfigurationReach step false true ∧ 0 < amplitude false true ^ 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_accessibility",
+      "phaseSources": [
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "physicalInterpretation": "Constrained dynamics and reachability are specified independently of state existence. Conserved sectors and earlier resource theorems give exact exclusion only under their stated hypotheses.",
+      "modelAssumptionIds": [
+        "CONFIGURATION_CLASSICAL_QUANTUM_MODELS"
+      ],
+      "limitations": "Abstract relations and finite countermodels do not construct Einstein dynamics or determine the full quantum transition amplitude.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.reach_preserves_sector"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ConfigurationReach",
+        "SubcriticalDM.InvariantSector",
+        "SubcriticalDM.reach_preserves_sector"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.cm_remnant_invariant": {
       "statement": "∀ {E Q p : ℝ}, 0 ≤ (E - Q) ^ 2 - p ^ 2 → SubcriticalDM.CMRemnant E Q p ^ 2 = (E - Q) ^ 2 - p ^ 2",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -371,6 +521,31 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.configuration_path_can_leave_and_return": {
+      "statement": "∀ {X : Type u_1} {step : X → X → Prop} {x y z : X},\n  step x y → step y z → SubcriticalDM.ConfigurationReach step x z",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_accessibility",
+      "phaseSources": [
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "physicalInterpretation": "Constrained dynamics and reachability are specified independently of state existence. Conserved sectors and earlier resource theorems give exact exclusion only under their stated hypotheses.",
+      "modelAssumptionIds": [
+        "CONFIGURATION_REACHABILITY"
+      ],
+      "limitations": "Abstract relations and finite countermodels do not construct Einstein dynamics or determine the full quantum transition amplitude.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.ConfigurationReach",
+        "SubcriticalDM.ConfigurationReach.next",
+        "SubcriticalDM.ConfigurationReach.start"
+      ],
+      "foundationalAxioms": [],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.conservation_allows_soft_photon": {
       "statement": "∀ {M c ε : ℝ},\n  0 < M →\n    0 < c →\n      0 < ε →\n        ∃ d e p, 0 < d ∧ d < M ∧ 0 < e ∧ e < ε ∧ SubcriticalDM.OnShellDaughter M d c e p ∧ p * c = e",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -399,6 +574,30 @@
         "Quot.sound",
         "propext"
       ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.conserved_label_sector": {
+      "statement": "∀ {X : Type u_1} {Label : Type u_2} (step : X → X → Prop) (label : X → Label) (value : Label),\n  (∀ (x y : X), step x y → label x = label y) →\n    SubcriticalDM.InvariantSector step fun x => label x = value",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_accessibility",
+      "phaseSources": [
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "physicalInterpretation": "Constrained dynamics and reachability are specified independently of state existence. Conserved sectors and earlier resource theorems give exact exclusion only under their stated hypotheses.",
+      "modelAssumptionIds": [
+        "CONFIGURATION_REACHABILITY",
+        "CONFIGURATION_CONSERVED_SECTOR"
+      ],
+      "limitations": "Abstract relations and finite countermodels do not construct Einstein dynamics or determine the full quantum transition amplitude.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.InvariantSector"
+      ],
+      "foundationalAxioms": [],
       "verificationStatus": "kernel-verified"
     },
     "SubcriticalDM.consistent_activation_with_positive_terminal": {
@@ -556,6 +755,119 @@
       "limitations": "Product E times time is a model resource. No orthogonalization or compulsory physical duration is assumed by the rotation example.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.dispersion_propagating_iff": {
+      "statement": "∀ {μ ω : ℝ}, 0 ≤ μ → 0 < ω → (SubcriticalDM.PropagatingMode μ ω ↔ μ < ω)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_spectra",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        11
+      ],
+      "physicalInterpretation": "Cavity budget checks, exponential Robin support, propagating-mode onset and continuity of the flux. Geometry or driving can alter a particular reachable channel.",
+      "modelAssumptionIds": [
+        "GUIDE_HARMONIC_MODE"
+      ],
+      "limitations": "These are consequences of explicit formulas for restricted models. They do not prove a Maxwell or black-hole spectrum theorem in Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.PropagatingMode"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.driven_flux_continuous": {
+      "statement": "∀ (A μ : ℝ), Continuous (SubcriticalDM.drivenFlux A μ)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_spectra",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        11
+      ],
+      "physicalInterpretation": "Cavity budget checks, exponential Robin support, propagating-mode onset and continuity of the flux. Geometry or driving can alter a particular reachable channel.",
+      "modelAssumptionIds": [
+        "GUIDE_HARMONIC_MODE"
+      ],
+      "limitations": "These are consequences of explicit formulas for restricted models. They do not prove a Maxwell or black-hole spectrum theorem in Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.drivenFlux",
+        "SubcriticalDM.drivenFlux._proof_1"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.driven_flux_positive_iff": {
+      "statement": "∀ {A μ ω : ℝ},\n  A ≠ 0 → 0 ≤ μ → 0 < ω → (0 < SubcriticalDM.drivenFlux A μ ω ↔ SubcriticalDM.PropagatingMode μ ω)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_spectra",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        11
+      ],
+      "physicalInterpretation": "Cavity budget checks, exponential Robin support, propagating-mode onset and continuity of the flux. Geometry or driving can alter a particular reachable channel.",
+      "modelAssumptionIds": [
+        "GUIDE_HARMONIC_MODE"
+      ],
+      "limitations": "These are consequences of explicit formulas for restricted models. They do not prove a Maxwell or black-hole spectrum theorem in Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.dispersion_propagating_iff",
+        "SubcriticalDM.driven_flux_zero_below"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.PropagatingMode",
+        "SubcriticalDM.dispersion_propagating_iff",
+        "SubcriticalDM.drivenFlux",
+        "SubcriticalDM.drivenFlux._proof_1",
+        "SubcriticalDM.driven_flux_zero_below"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.driven_flux_zero_below": {
+      "statement": "∀ {A μ ω : ℝ}, 0 ≤ ω → ω ≤ μ → SubcriticalDM.drivenFlux A μ ω = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_spectra",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        11
+      ],
+      "physicalInterpretation": "Cavity budget checks, exponential Robin support, propagating-mode onset and continuity of the flux. Geometry or driving can alter a particular reachable channel.",
+      "modelAssumptionIds": [
+        "GUIDE_HARMONIC_MODE"
+      ],
+      "limitations": "These are consequences of explicit formulas for restricted models. They do not prove a Maxwell or black-hole spectrum theorem in Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.drivenFlux",
+        "SubcriticalDM.drivenFlux._proof_1"
+      ],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -730,6 +1042,35 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.external_step_can_break_spontaneous_protection": {
+      "statement": "∃ spontaneous driven,\n  (SubcriticalDM.InvariantSector spontaneous fun x => x = false) ∧\n    ¬SubcriticalDM.ConfigurationReach spontaneous false true ∧\n      SubcriticalDM.ConfigurationReach driven false true",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_accessibility",
+      "phaseSources": [
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "physicalInterpretation": "Constrained dynamics and reachability are specified independently of state existence. Conserved sectors and earlier resource theorems give exact exclusion only under their stated hypotheses.",
+      "modelAssumptionIds": [
+        "CONFIGURATION_REACHABILITY"
+      ],
+      "limitations": "Abstract relations and finite countermodels do not construct Einstein dynamics or determine the full quantum transition amplitude.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.reach_preserves_sector"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ConfigurationReach",
+        "SubcriticalDM.ConfigurationReach.next",
+        "SubcriticalDM.ConfigurationReach.start",
+        "SubcriticalDM.InvariantSector",
+        "SubcriticalDM.reach_preserves_sector"
+      ],
+      "foundationalAxioms": [],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.finite_quantum_cap_allows_collective_budget": {
       "statement": "∀ {total cap : ℝ}, 0 < total → 0 < cap → ∃ pairs e, 0 < pairs ∧ 0 < e ∧ e < cap ∧ 2 * ↑pairs * e = total",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -864,6 +1205,55 @@
         "SubcriticalDM.hardRate",
         "SubcriticalDM.hard_gate_model",
         "SubcriticalDM.stable_iff_subcritical"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.gaussian_binding_energy_square": {
+      "statement": "∀ {a b R : ℝ},\n  a ≠ 0 →\n    R ≠ 0 → SubcriticalDM.gaussianBindingEnergy a b R + b ^ 2 / (4 * a) = a * (1 / R - b / (2 * a)) ^ 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_binding",
+      "phaseSources": [
+        11
+      ],
+      "physicalInterpretation": "A smooth quartic bifurcation and a restricted self-binding energy minimum with a virial relation.",
+      "modelAssumptionIds": [
+        "NEWTONIAN_VARIATIONAL_BINDING"
+      ],
+      "limitations": "No all-field nonlinear stability or quantum stability follows from the one-dimensional and trial-family calculations.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.gaussianBindingEnergy"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.gaussian_binding_minimum": {
+      "statement": "∀ {a b R : ℝ},\n  0 < a →\n    0 < b →\n      0 < R →\n        SubcriticalDM.gaussianBindingEnergy a b (2 * a / b) ≤ SubcriticalDM.gaussianBindingEnergy a b R",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_binding",
+      "phaseSources": [
+        11
+      ],
+      "physicalInterpretation": "A smooth quartic bifurcation and a restricted self-binding energy minimum with a virial relation.",
+      "modelAssumptionIds": [
+        "NEWTONIAN_VARIATIONAL_BINDING"
+      ],
+      "limitations": "No all-field nonlinear stability or quantum stability follows from the one-dimensional and trial-family calculations.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.gaussian_binding_energy_square"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.gaussianBindingEnergy",
+        "SubcriticalDM.gaussian_binding_energy_square"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -1218,6 +1608,32 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.horizon_sign_on_radial_null_equation": {
+      "statement": "∀ {rH r : ℝ},\n  0 < r →\n    (0 < SubcriticalDM.schwarzschildLapse rH r / 2 ↔ rH < r) ∧\n      (SubcriticalDM.schwarzschildLapse rH r / 2 = 0 ↔ r = rH)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_scaling",
+      "phaseSources": [
+        4,
+        5,
+        6,
+        11
+      ],
+      "physicalInterpretation": "The classical lapse, dimensionless radial barrier and outgoing radial sign provide scaling and causal controls.",
+      "modelAssumptionIds": [
+        "SCHWARZSCHILD_CLASSICAL_RADIAL"
+      ],
+      "limitations": "No Einstein equations, analytic scattering construction or source transition amplitudes are kernel-verified by these identities.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.schwarzschildLapse"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.integral_product_cauchy": {
       "statement": "∀ {X : Type u_1} [inst : MeasurableSpace X] (μ : MeasureTheory.Measure X) (f g : X → ℝ),\n  MeasureTheory.Integrable (fun x => f x ^ 2) μ →\n    MeasureTheory.Integrable (fun x => g x ^ 2) μ →\n      MeasureTheory.Integrable (fun x => f x * g x) μ →\n        0 < ∫ (x : X), f x ^ 2 ∂μ →\n          (∫ (x : X), f x * g x ∂μ) ^ 2 ≤ (∫ (x : X), f x ^ 2 ∂μ) * ∫ (x : X), g x ^ 2 ∂μ",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1256,6 +1672,40 @@
       "directProjectReferences": [
         "SubcriticalDM.crossing_factorization",
         "SubcriticalDM.terminalCDF"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.invariant_sector_excludes_radiation": {
+      "statement": "∀ {X : Type u_1} {step : X → X → Prop} {sector radiative : X → Prop} {mass : X → ℝ} {x : X},\n  sector x →\n    SubcriticalDM.InvariantSector step sector →\n      (∀ (y : X), sector y → ¬SubcriticalDM.ReducingRadiation mass radiative x y) →\n        SubcriticalDM.ConfigurationStable step mass radiative x",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_accessibility",
+      "phaseSources": [
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "physicalInterpretation": "Constrained dynamics and reachability are specified independently of state existence. Conserved sectors and earlier resource theorems give exact exclusion only under their stated hypotheses.",
+      "modelAssumptionIds": [
+        "CONFIGURATION_REACHABILITY",
+        "CONFIGURATION_CONSERVED_SECTOR"
+      ],
+      "limitations": "Abstract relations and finite countermodels do not construct Einstein dynamics or determine the full quantum transition amplitude.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.reach_preserves_sector"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ConfigurationReach",
+        "SubcriticalDM.ConfigurationStable",
+        "SubcriticalDM.InvariantSector",
+        "SubcriticalDM.ReducingRadiation",
+        "SubcriticalDM.reach_preserves_sector"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -1344,6 +1794,37 @@
       "directTheoremDependencies": [],
       "directProjectReferences": [
         "SubcriticalDM.tidalScale"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.lower_mass_can_exist_in_another_sector": {
+      "statement": "∃ step mass,\n  SubcriticalDM.ReducingRadiation mass (fun x => x = true) false true ∧\n    SubcriticalDM.ConfigurationStable step mass (fun x => x = true) false",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_accessibility",
+      "phaseSources": [
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "physicalInterpretation": "Constrained dynamics and reachability are specified independently of state existence. Conserved sectors and earlier resource theorems give exact exclusion only under their stated hypotheses.",
+      "modelAssumptionIds": [
+        "CONFIGURATION_REACHABILITY"
+      ],
+      "limitations": "Abstract relations and finite countermodels do not construct Einstein dynamics or determine the full quantum transition amplitude.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.invariant_sector_excludes_radiation"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ConfigurationStable",
+        "SubcriticalDM.ReducingRadiation",
+        "SubcriticalDM.invariant_sector_excludes_radiation"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -1586,6 +2067,35 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.no_flux_mode_at_massive_threshold": {
+      "statement": "∀ {μ : ℝ}, 0 < μ → ¬SubcriticalDM.PropagatingMode μ μ",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_spectra",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        11
+      ],
+      "physicalInterpretation": "Cavity budget checks, exponential Robin support, propagating-mode onset and continuity of the flux. Geometry or driving can alter a particular reachable channel.",
+      "modelAssumptionIds": [
+        "GUIDE_HARMONIC_MODE"
+      ],
+      "limitations": "These are consequences of explicit formulas for restricted models. They do not prove a Maxwell or black-hole spectrum theorem in Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.dispersion_propagating_iff"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.PropagatingMode",
+        "SubcriticalDM.dispersion_propagating_iff"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.no_merging_fixed_population": {
       "statement": "∀ {α : Type u_1} {x : List α}, ¬SubcriticalDM.mergerStep x x",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1691,6 +2201,29 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.nonzero_equilibrium_iff_square": {
+      "statement": "∀ {p a : ℝ}, a ≠ 0 → (SubcriticalDM.pitchforkVelocity p a = 0 ↔ a ^ 2 = p)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_binding",
+      "phaseSources": [
+        11
+      ],
+      "physicalInterpretation": "A smooth quartic bifurcation and a restricted self-binding energy minimum with a virial relation.",
+      "modelAssumptionIds": [
+        "CONFIGURATION_GRADIENT_FLOW"
+      ],
+      "limitations": "No all-field nonlinear stability or quantum stability follows from the one-dimensional and trial-family calculations.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.pitchforkVelocity"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.off_resonant_effective_coupling_nonzero": {
       "statement": "∀ {E Δ g₁ g₂ : ℝ}, E < Δ → g₁ ≠ 0 → g₂ ≠ 0 → g₁ * g₂ / (E - Δ) ≠ 0",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1706,6 +2239,36 @@
       "limitations": "Independent candidate support and an operational history cost are inputs. Shifting a cost in a toy model does not demonstrate a stored-energy state. Amplitude existence is separate.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.opening_after_frequency_change": {
+      "statement": "∀ {μ before after : ℝ},\n  0 ≤ μ →\n    0 < before →\n      before ≤ μ →\n        μ < after →\n          ¬SubcriticalDM.ConfigurationReach (SubcriticalDM.WaveguideStep μ before) false true ∧\n            SubcriticalDM.ConfigurationReach (SubcriticalDM.WaveguideStep μ after) false true",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_spectra",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        11
+      ],
+      "physicalInterpretation": "Cavity budget checks, exponential Robin support, propagating-mode onset and continuity of the flux. Geometry or driving can alter a particular reachable channel.",
+      "modelAssumptionIds": [
+        "GUIDE_HARMONIC_MODE"
+      ],
+      "limitations": "These are consequences of explicit formulas for restricted models. They do not prove a Maxwell or black-hole spectrum theorem in Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.waveguide_reachability_crossing"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ConfigurationReach",
+        "SubcriticalDM.WaveguideStep",
+        "SubcriticalDM.waveguide_reachability_crossing"
+      ],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -1870,6 +2433,132 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.physical_reach_admissible": {
+      "statement": "∀ {X : Type u_1} {laws : SubcriticalDM.ConfigurationLaws X} {step : X → X → Prop} {x y : X},\n  SubcriticalDM.PhysicalConfiguration laws x →\n    SubcriticalDM.ConfigurationReach (SubcriticalDM.PhysicalStep laws step) x y →\n      SubcriticalDM.PhysicalConfiguration laws y",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_accessibility",
+      "phaseSources": [
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "physicalInterpretation": "Constrained dynamics and reachability are specified independently of state existence. Conserved sectors and earlier resource theorems give exact exclusion only under their stated hypotheses.",
+      "modelAssumptionIds": [
+        "CONFIGURATION_REACHABILITY"
+      ],
+      "limitations": "Abstract relations and finite countermodels do not construct Einstein dynamics or determine the full quantum transition amplitude.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.reach_preserves_sector"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ConfigurationLaws",
+        "SubcriticalDM.ConfigurationReach",
+        "SubcriticalDM.PhysicalConfiguration",
+        "SubcriticalDM.PhysicalStep",
+        "SubcriticalDM.reach_preserves_sector"
+      ],
+      "foundationalAxioms": [],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.pitchfork_broken_branch_lowers_energy": {
+      "statement": "∀ {p : ℝ}, 0 < p → SubcriticalDM.pitchforkEnergy p √p < SubcriticalDM.pitchforkEnergy p 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_binding",
+      "phaseSources": [
+        11
+      ],
+      "physicalInterpretation": "A smooth quartic bifurcation and a restricted self-binding energy minimum with a virial relation.",
+      "modelAssumptionIds": [
+        "CONFIGURATION_GRADIENT_FLOW"
+      ],
+      "limitations": "No all-field nonlinear stability or quantum stability follows from the one-dimensional and trial-family calculations.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.drivenFlux._proof_1",
+        "SubcriticalDM.pitchforkEnergy",
+        "SubcriticalDM.pitchforkEnergy._proof_2"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.pitchfork_nonzero_equilibria": {
+      "statement": "∀ {p : ℝ}, (∃ x, x ≠ 0 ∧ SubcriticalDM.pitchforkVelocity p x = 0) ↔ 0 < p",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_binding",
+      "phaseSources": [
+        11
+      ],
+      "physicalInterpretation": "A smooth quartic bifurcation and a restricted self-binding energy minimum with a virial relation.",
+      "modelAssumptionIds": [
+        "CONFIGURATION_GRADIENT_FLOW"
+      ],
+      "limitations": "No all-field nonlinear stability or quantum stability follows from the one-dimensional and trial-family calculations.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.nonzero_equilibrium_iff_square"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.nonzero_equilibrium_iff_square",
+        "SubcriticalDM.pitchforkVelocity"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.pitchfork_origin_linearization": {
+      "statement": "∀ {p a : ℝ}, a ^ 2 = p → p - 3 * a ^ 2 = -2 * p",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_binding",
+      "phaseSources": [
+        11
+      ],
+      "physicalInterpretation": "A smooth quartic bifurcation and a restricted self-binding energy minimum with a virial relation.",
+      "modelAssumptionIds": [
+        "CONFIGURATION_GRADIENT_FLOW"
+      ],
+      "limitations": "No all-field nonlinear stability or quantum stability follows from the one-dimensional and trial-family calculations.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.pitchfork_origin_stable_energy": {
+      "statement": "∀ {p : ℝ}, p ≤ 0 → ∀ (a : ℝ), SubcriticalDM.pitchforkEnergy p 0 ≤ SubcriticalDM.pitchforkEnergy p a",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_binding",
+      "phaseSources": [
+        11
+      ],
+      "physicalInterpretation": "A smooth quartic bifurcation and a restricted self-binding energy minimum with a virial relation.",
+      "modelAssumptionIds": [
+        "CONFIGURATION_GRADIENT_FLOW"
+      ],
+      "limitations": "No all-field nonlinear stability or quantum stability follows from the one-dimensional and trial-family calculations.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.drivenFlux._proof_1",
+        "SubcriticalDM.pitchforkEnergy",
+        "SubcriticalDM.pitchforkEnergy._proof_2"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.poisson_zero_mass": {
       "statement": "∀ (r : NNReal), ProbabilityTheory.poissonPMFReal r 0 = Real.exp (-↑r)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1911,6 +2600,61 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.positive_frequency_massless_bypass": {
+      "statement": "∀ {ω : ℝ}, 0 < ω → SubcriticalDM.PropagatingMode 0 ω",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_spectra",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        11
+      ],
+      "physicalInterpretation": "Cavity budget checks, exponential Robin support, propagating-mode onset and continuity of the flux. Geometry or driving can alter a particular reachable channel.",
+      "modelAssumptionIds": [
+        "GUIDE_HARMONIC_MODE"
+      ],
+      "limitations": "These are consequences of explicit formulas for restricted models. They do not prove a Maxwell or black-hole spectrum theorem in Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.dispersion_propagating_iff"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.PropagatingMode",
+        "SubcriticalDM.dispersion_propagating_iff"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.positive_mode_without_coupling_gives_zero": {
+      "statement": "∀ {L E : ℝ},\n  SubcriticalDM.CavityEmission L E →\n    ∀ (amplitude : ℕ → ℝ),\n      (∀ (i : ℕ), amplitude i = 0) → SubcriticalDM.CavityEmission L E ∧ ∀ (i : ℕ), amplitude i ^ 2 = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_spectra",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        11
+      ],
+      "physicalInterpretation": "Cavity budget checks, exponential Robin support, propagating-mode onset and continuity of the flux. Geometry or driving can alter a particular reachable channel.",
+      "modelAssumptionIds": [
+        "CAVITY_DIRICHLET_MODELS"
+      ],
+      "limitations": "These are consequences of explicit formulas for restricted models. They do not prove a Maxwell or black-hole spectrum theorem in Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.CavityEmission"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.positive_rate_not_stable": {
       "statement": "∀ {Ch : Type u_1} {rate : ℝ → Ch → ℝ} {M : ℝ} {ch : Ch}, 0 < rate M ch → ¬SubcriticalDM.Stable rate M",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1926,6 +2670,36 @@
       "directTheoremDependencies": [],
       "directProjectReferences": [
         "SubcriticalDM.Stable"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.positive_spectral_gap_still_allows_channel": {
+      "statement": "∀ {L : ℝ},\n  0 < L →\n    0 < SubcriticalDM.dirichletFrequency L 0 ∧\n      SubcriticalDM.CavityEmission L (SubcriticalDM.dirichletFrequency L 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_spectra",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        11
+      ],
+      "physicalInterpretation": "Cavity budget checks, exponential Robin support, propagating-mode onset and continuity of the flux. Geometry or driving can alter a particular reachable channel.",
+      "modelAssumptionIds": [
+        "CAVITY_DIRICHLET_MODELS"
+      ],
+      "limitations": "These are consequences of explicit formulas for restricted models. They do not prove a Maxwell or black-hole spectrum theorem in Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.cavity_lowest_mode"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.CavityEmission",
+        "SubcriticalDM.cavity_lowest_mode",
+        "SubcriticalDM.dirichletFrequency"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -2233,6 +3007,31 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.reach_preserves_sector": {
+      "statement": "∀ {X : Type u_1} {step : X → X → Prop} {sector : X → Prop},\n  SubcriticalDM.InvariantSector step sector →\n    ∀ {x y : X}, sector x → SubcriticalDM.ConfigurationReach step x y → sector y",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_accessibility",
+      "phaseSources": [
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "physicalInterpretation": "Constrained dynamics and reachability are specified independently of state existence. Conserved sectors and earlier resource theorems give exact exclusion only under their stated hypotheses.",
+      "modelAssumptionIds": [
+        "CONFIGURATION_REACHABILITY"
+      ],
+      "limitations": "Abstract relations and finite countermodels do not construct Einstein dynamics or determine the full quantum transition amplitude.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.ConfigurationReach",
+        "SubcriticalDM.ConfigurationReach.rec",
+        "SubcriticalDM.InvariantSector"
+      ],
+      "foundationalAxioms": [],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.recoil_bounds": {
       "statement": "∀ {M d c e p : ℝ},\n  0 < M →\n    0 < c →\n      0 < d →\n        d < M →\n          SubcriticalDM.OnShellDaughter M d c e p →\n            p * c = e → 0 < e ∧ e < SubcriticalDM.restEnergy M c / 2",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -2405,6 +3204,59 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.robin_bound_mode_iff": {
+      "statement": "∀ {boundary eigenvalue : ℝ},\n  SubcriticalDM.RobinBoundMode boundary eigenvalue ↔ boundary < 0 ∧ eigenvalue = -boundary ^ 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_spectra",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        11
+      ],
+      "physicalInterpretation": "Cavity budget checks, exponential Robin support, propagating-mode onset and continuity of the flux. Geometry or driving can alter a particular reachable channel.",
+      "modelAssumptionIds": [
+        "ROBIN_HALF_LINE"
+      ],
+      "limitations": "These are consequences of explicit formulas for restricted models. They do not prove a Maxwell or black-hole spectrum theorem in Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.RobinBoundMode"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.robin_no_normalizable_exponential_at_edge": {
+      "statement": "∀ {eigenvalue : ℝ}, ¬SubcriticalDM.RobinBoundMode 0 eigenvalue",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_spectra",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        11
+      ],
+      "physicalInterpretation": "Cavity budget checks, exponential Robin support, propagating-mode onset and continuity of the flux. Geometry or driving can alter a particular reachable channel.",
+      "modelAssumptionIds": [
+        "ROBIN_HALF_LINE"
+      ],
+      "limitations": "These are consequences of explicit formulas for restricted models. They do not prove a Maxwell or black-hole spectrum theorem in Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.RobinBoundMode",
+        "SubcriticalDM.robin_no_normalizable_exponential_at_edge._proof_3"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.root_moment_cauchy": {
       "statement": "∀ {ι : Type u_1} (s : Finset ι) (w r : ι → ℝ),\n  (∀ i ∈ s, 0 ≤ w i) →\n    (∀ i ∈ s, 0 ≤ r i) →\n      ∀ (a b k : ℕ),\n        2 * k = a + b →\n          SubcriticalDM.rootMoment s w r k ^ 2 ≤\n            SubcriticalDM.rootMoment s w r a * SubcriticalDM.rootMoment s w r b",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -2441,6 +3293,37 @@
       "directTheoremDependencies": [],
       "directProjectReferences": [
         "SubcriticalDM.rootMoment"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.same_charge_can_reach_radiation": {
+      "statement": "∃ step charge mass,\n  charge false = 1 ∧\n    (∀ (x y : Bool), step x y → charge x = charge y) ∧\n      ¬SubcriticalDM.ConfigurationStable step mass (fun x => x = true) false",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_accessibility",
+      "phaseSources": [
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "physicalInterpretation": "Constrained dynamics and reachability are specified independently of state existence. Conserved sectors and earlier resource theorems give exact exclusion only under their stated hypotheses.",
+      "modelAssumptionIds": [
+        "CONFIGURATION_REACHABILITY"
+      ],
+      "limitations": "Abstract relations and finite countermodels do not construct Einstein dynamics or determine the full quantum transition amplitude.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.ConfigurationReach",
+        "SubcriticalDM.ConfigurationReach.next",
+        "SubcriticalDM.ConfigurationReach.start",
+        "SubcriticalDM.ConfigurationStable",
+        "SubcriticalDM.ReducingRadiation"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -2510,6 +3393,30 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.scaled_frequency_realizable_at_every_radius": {
+      "statement": "∀ {ν c rH : ℝ}, 0 < ν → 0 < c → 0 < rH → ∃ ω, 0 < ω ∧ ω * rH / c = ν",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_scaling",
+      "phaseSources": [
+        4,
+        5,
+        6,
+        11
+      ],
+      "physicalInterpretation": "The classical lapse, dimensionless radial barrier and outgoing radial sign provide scaling and causal controls.",
+      "modelAssumptionIds": [
+        "SCHWARZSCHILD_CLASSICAL_RADIAL"
+      ],
+      "limitations": "No Einstein equations, analytic scattering construction or source transition amplitudes are kernel-verified by these identities.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.schwarzschildRadius_pos": {
       "statement": "∀ {G M c : ℝ}, 0 < G → 0 < M → 0 < c → 0 < SubcriticalDM.schwarzschildRadius G M c",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -2529,6 +3436,83 @@
         "SubcriticalDM.schwarzschildRadius",
         "SubcriticalDM.schwarzschildRadius._proof_1"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.schwarzschild_lapse_rescaling": {
+      "statement": "∀ {rH x : ℝ}, rH ≠ 0 → x ≠ 0 → SubcriticalDM.schwarzschildLapse rH (rH * x) = 1 - 1 / x",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_scaling",
+      "phaseSources": [
+        4,
+        5,
+        6,
+        11
+      ],
+      "physicalInterpretation": "The classical lapse, dimensionless radial barrier and outgoing radial sign provide scaling and causal controls.",
+      "modelAssumptionIds": [
+        "SCHWARZSCHILD_CLASSICAL_RADIAL"
+      ],
+      "limitations": "No Einstein equations, analytic scattering construction or source transition amplitudes are kernel-verified by these identities.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.schwarzschildLapse"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.schwarzschild_maxwell_rescaling": {
+      "statement": "∀ {angular rH x : ℝ},\n  rH ≠ 0 →\n    x ≠ 0 →\n      rH ^ 2 * SubcriticalDM.maxwellRadialPotential angular rH (rH * x) = angular * (1 - 1 / x) / x ^ 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_scaling",
+      "phaseSources": [
+        4,
+        5,
+        6,
+        11
+      ],
+      "physicalInterpretation": "The classical lapse, dimensionless radial barrier and outgoing radial sign provide scaling and causal controls.",
+      "modelAssumptionIds": [
+        "SCHWARZSCHILD_CLASSICAL_RADIAL"
+      ],
+      "limitations": "No Einstein equations, analytic scattering construction or source transition amplitudes are kernel-verified by these identities.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.schwarzschild_lapse_rescaling"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.maxwellRadialPotential",
+        "SubcriticalDM.schwarzschildLapse",
+        "SubcriticalDM.schwarzschild_lapse_rescaling"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.self_gravity_dilation_virial": {
+      "statement": "∀ {T W : ℝ},\n  0 < T →\n    W < 0 →\n      let scale := -W / (2 * T);\n      0 < scale ∧ 2 * (scale ^ 2 * T) + scale * W = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_binding",
+      "phaseSources": [
+        11
+      ],
+      "physicalInterpretation": "A smooth quartic bifurcation and a restricted self-binding energy minimum with a virial relation.",
+      "modelAssumptionIds": [
+        "NEWTONIAN_VARIATIONAL_BINDING"
+      ],
+      "limitations": "No all-field nonlinear stability or quantum stability follows from the one-dimensional and trial-family calculations.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -2689,6 +3673,42 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.strict_budget_excludes_reachable_radiation": {
+      "statement": "∀ {X : Type u_1} {H : Type u_2} {step : X → X → Prop} {mass : X → ℝ} {radiative : X → Prop} {x : X}\n  {candidate : H → Prop} {cost : H → ℝ} {floor budget : ℝ},\n  SubcriticalDM.NecessaryFloor candidate cost floor →\n    budget ≤ floor →\n      (∀ (y : X),\n          SubcriticalDM.ConfigurationReach step x y →\n            SubcriticalDM.ReducingRadiation mass radiative x y →\n              SubcriticalDM.StrictAffordable candidate cost budget) →\n        SubcriticalDM.ConfigurationStable step mass radiative x",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_accessibility",
+      "phaseSources": [
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "physicalInterpretation": "Constrained dynamics and reachability are specified independently of state existence. Conserved sectors and earlier resource theorems give exact exclusion only under their stated hypotheses.",
+      "modelAssumptionIds": [
+        "CONFIGURATION_REACHABILITY",
+        "UNIVERSAL_HISTORY_FLOOR",
+        "STRICT_BUDGET"
+      ],
+      "limitations": "Abstract relations and finite countermodels do not construct Einstein dynamics or determine the full quantum transition amplitude.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.universal_floor_strict_exclusion"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ConfigurationReach",
+        "SubcriticalDM.ConfigurationStable",
+        "SubcriticalDM.NecessaryFloor",
+        "SubcriticalDM.ReducingRadiation",
+        "SubcriticalDM.StrictAffordable",
+        "SubcriticalDM.universal_floor_strict_exclusion"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.strict_budget_iff_floor": {
       "statement": "∀ {H : Type u_1} {candidate : H → Prop} {cost : H → ℝ} {floor budget : ℝ},\n  SubcriticalDM.NecessaryFloor candidate cost floor →\n    SubcriticalDM.ApproachedFloor candidate cost floor →\n      (SubcriticalDM.StrictAffordable candidate cost budget ↔ floor < budget)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -2711,6 +3731,31 @@
         "SubcriticalDM.ApproachedFloor",
         "SubcriticalDM.NecessaryFloor",
         "SubcriticalDM.StrictAffordable"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.strict_local_minimum_can_have_lower_state": {
+      "statement": "∃ energy, SubcriticalDM.StrictLocalEnergyMinimum energy 0 ∧ energy 1 < energy 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_accessibility",
+      "phaseSources": [
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "physicalInterpretation": "Constrained dynamics and reachability are specified independently of state existence. Conserved sectors and earlier resource theorems give exact exclusion only under their stated hypotheses.",
+      "modelAssumptionIds": [],
+      "limitations": "Abstract relations and finite countermodels do not construct Einstein dynamics or determine the full quantum transition amplitude.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.StrictLocalEnergyMinimum"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -2995,6 +4040,42 @@
       "directProjectReferences": [
         "SubcriticalDM.NecessaryFloor",
         "SubcriticalDM.StrictAffordable"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.waveguide_reachability_crossing": {
+      "statement": "∀ {μ ω : ℝ},\n  0 ≤ μ → 0 < ω → (SubcriticalDM.ConfigurationReach (SubcriticalDM.WaveguideStep μ ω) false true ↔ μ < ω)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "configuration_spectra",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        11
+      ],
+      "physicalInterpretation": "Cavity budget checks, exponential Robin support, propagating-mode onset and continuity of the flux. Geometry or driving can alter a particular reachable channel.",
+      "modelAssumptionIds": [
+        "GUIDE_HARMONIC_MODE"
+      ],
+      "limitations": "These are consequences of explicit formulas for restricted models. They do not prove a Maxwell or black-hole spectrum theorem in Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.dispersion_propagating_iff",
+        "SubcriticalDM.reach_preserves_sector"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ConfigurationReach",
+        "SubcriticalDM.ConfigurationReach.next",
+        "SubcriticalDM.ConfigurationReach.start",
+        "SubcriticalDM.InvariantSector",
+        "SubcriticalDM.PropagatingMode",
+        "SubcriticalDM.WaveguideStep",
+        "SubcriticalDM.dispersion_propagating_iff",
+        "SubcriticalDM.reach_preserves_sector"
       ],
       "foundationalAxioms": [
         "Classical.choice",

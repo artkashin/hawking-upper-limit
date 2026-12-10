@@ -476,5 +476,155 @@
     },
     "interpretation": "Special-relativistic boost and invariant collision examples, the normalized Schwarzschild curvature crossing, and positive rates or collective energy compatible with finite caps.",
     "limitations": "No maximum collision energy, trapped-surface solution, collective amplitude, or curvature-to-coupling law is derived. The collective energy ledger is kinematic."
+  },
+  "configuration_accessibility": {
+    "theorems": [
+      "reach_preserves_sector",
+      "physical_reach_admissible",
+      "conserved_label_sector",
+      "invariant_sector_excludes_radiation",
+      "configuration_path_can_leave_and_return",
+      "admissibility_does_not_imply_accessibility",
+      "same_charge_can_reach_radiation",
+      "lower_mass_can_exist_in_another_sector",
+      "external_step_can_break_spontaneous_protection",
+      "classical_disconnection_does_not_fix_quantum_coupling",
+      "strict_local_minimum_can_have_lower_state",
+      "strict_budget_excludes_reachable_radiation"
+    ],
+    "phases": [
+      5,
+      8,
+      9,
+      10,
+      11
+    ],
+    "assumptions": [
+      "CONFIGURATION_REACHABILITY"
+    ],
+    "assumptionOverrides": {
+      "conserved_label_sector": [
+        "CONFIGURATION_REACHABILITY",
+        "CONFIGURATION_CONSERVED_SECTOR"
+      ],
+      "invariant_sector_excludes_radiation": [
+        "CONFIGURATION_REACHABILITY",
+        "CONFIGURATION_CONSERVED_SECTOR"
+      ],
+      "classical_disconnection_does_not_fix_quantum_coupling": [
+        "CONFIGURATION_CLASSICAL_QUANTUM_MODELS"
+      ],
+      "strict_local_minimum_can_have_lower_state": [],
+      "strict_budget_excludes_reachable_radiation": [
+        "CONFIGURATION_REACHABILITY",
+        "UNIVERSAL_HISTORY_FLOOR",
+        "STRICT_BUDGET"
+      ]
+    },
+    "interpretation": "Constrained dynamics and reachability are specified independently of state existence. Conserved sectors and earlier resource theorems give exact exclusion only under their stated hypotheses.",
+    "limitations": "Abstract relations and finite countermodels do not construct Einstein dynamics or determine the full quantum transition amplitude."
+  },
+  "configuration_spectra": {
+    "theorems": [
+      "cavity_lowest_mode",
+      "cavity_channel_iff_ground_mode_fits",
+      "cavity_length_crossing",
+      "positive_spectral_gap_still_allows_channel",
+      "positive_mode_without_coupling_gives_zero",
+      "dispersion_propagating_iff",
+      "positive_frequency_massless_bypass",
+      "no_flux_mode_at_massive_threshold",
+      "driven_flux_continuous",
+      "driven_flux_zero_below",
+      "driven_flux_positive_iff",
+      "waveguide_reachability_crossing",
+      "opening_after_frequency_change",
+      "robin_bound_mode_iff",
+      "robin_no_normalizable_exponential_at_edge"
+    ],
+    "phases": [
+      5,
+      6,
+      9,
+      11
+    ],
+    "assumptions": [
+      "GUIDE_HARMONIC_MODE"
+    ],
+    "assumptionOverrides": {
+      "cavity_lowest_mode": [
+        "CAVITY_DIRICHLET_MODELS"
+      ],
+      "cavity_channel_iff_ground_mode_fits": [
+        "CAVITY_DIRICHLET_MODELS"
+      ],
+      "cavity_length_crossing": [
+        "CAVITY_DIRICHLET_MODELS"
+      ],
+      "positive_spectral_gap_still_allows_channel": [
+        "CAVITY_DIRICHLET_MODELS"
+      ],
+      "positive_mode_without_coupling_gives_zero": [
+        "CAVITY_DIRICHLET_MODELS"
+      ],
+      "robin_bound_mode_iff": [
+        "ROBIN_HALF_LINE"
+      ],
+      "robin_no_normalizable_exponential_at_edge": [
+        "ROBIN_HALF_LINE"
+      ]
+    },
+    "interpretation": "Cavity budget checks, exponential Robin support, propagating-mode onset and continuity of the flux. Geometry or driving can alter a particular reachable channel.",
+    "limitations": "These are consequences of explicit formulas for restricted models. They do not prove a Maxwell or black-hole spectrum theorem in Lean."
+  },
+  "configuration_scaling": {
+    "theorems": [
+      "schwarzschild_lapse_rescaling",
+      "schwarzschild_maxwell_rescaling",
+      "horizon_sign_on_radial_null_equation",
+      "scaled_frequency_realizable_at_every_radius"
+    ],
+    "phases": [
+      4,
+      5,
+      6,
+      11
+    ],
+    "assumptions": [
+      "SCHWARZSCHILD_CLASSICAL_RADIAL"
+    ],
+    "interpretation": "The classical lapse, dimensionless radial barrier and outgoing radial sign provide scaling and causal controls.",
+    "limitations": "No Einstein equations, analytic scattering construction or source transition amplitudes are kernel-verified by these identities."
+  },
+  "configuration_binding": {
+    "theorems": [
+      "nonzero_equilibrium_iff_square",
+      "pitchfork_nonzero_equilibria",
+      "pitchfork_origin_stable_energy",
+      "pitchfork_origin_linearization",
+      "pitchfork_broken_branch_lowers_energy",
+      "gaussian_binding_energy_square",
+      "gaussian_binding_minimum",
+      "self_gravity_dilation_virial"
+    ],
+    "phases": [
+      11
+    ],
+    "assumptions": [
+      "CONFIGURATION_GRADIENT_FLOW"
+    ],
+    "assumptionOverrides": {
+      "gaussian_binding_energy_square": [
+        "NEWTONIAN_VARIATIONAL_BINDING"
+      ],
+      "gaussian_binding_minimum": [
+        "NEWTONIAN_VARIATIONAL_BINDING"
+      ],
+      "self_gravity_dilation_virial": [
+        "NEWTONIAN_VARIATIONAL_BINDING"
+      ]
+    },
+    "interpretation": "A smooth quartic bifurcation and a restricted self-binding energy minimum with a virial relation.",
+    "limitations": "No all-field nonlinear stability or quantum stability follows from the one-dimensional and trial-family calculations."
   }
 }

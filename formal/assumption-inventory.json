@@ -85,6 +85,42 @@
     "CURVATURE_SWITCH": {
       "kind": "unverified physical postulate",
       "statement": "A universal vertex deactivation at a nominated invariant curvature must be independently supplied. The checked inequality here uses horizon curvature proportional to x^(-4) independently of such a switch."
+    },
+    "CONFIGURATION_REACHABILITY": {
+      "kind": "conditional mathematical model",
+      "statement": "Separate constraints, equations, boundary predicates and candidate transition edges. Reachability is the reflexive transitive closure of those actual edges in the specified model."
+    },
+    "CONFIGURATION_CONSERVED_SECTOR": {
+      "kind": "conditional mathematical model",
+      "statement": "The complete spontaneous dynamics preserves a given label or sector. Exact exclusion further requires that every reducing radiative target lie outside that sector."
+    },
+    "CONFIGURATION_CLASSICAL_QUANTUM_MODELS": {
+      "kind": "conditional mathematical model",
+      "statement": "The classical reachability graph and the quantum transition map are separate structures. For the countermodel the quantum map is a real two-level rotation."
+    },
+    "CAVITY_DIRICHLET_MODELS": {
+      "kind": "conditional mathematical model",
+      "statement": "A one-dimensional field has positive Dirichlet frequencies (n+1)π/L; the tested budget allows an outgoing quantum only if it can pay at least the lowest frequency in wave units."
+    },
+    "GUIDE_HARMONIC_MODE": {
+      "kind": "conditional mathematical model",
+      "statement": "Specified outgoing half-line harmonic channel with dispersion ω²=k²+μ², prescribed amplitude and steady drive. The graph permits only the explicitly tested propagating branch."
+    },
+    "SCHWARZSCHILD_CLASSICAL_RADIAL": {
+      "kind": "established classical model",
+      "statement": "Fixed asymptotically flat Schwarzschild geometry. The master spin-1 barrier is proportional to (1-r_s/r)/r², and the radial outgoing null slope uses the same lapse."
+    },
+    "CONFIGURATION_GRADIENT_FLOW": {
+      "kind": "conditional mathematical model",
+      "statement": "The real one-variable quartic gradient flow has velocity p a-a³. The linearized eigenvalue follows from differentiating this polynomial."
+    },
+    "NEWTONIAN_VARIATIONAL_BINDING": {
+      "kind": "conditional mathematical model",
+      "statement": "The Newtonian Hartree energy on a Gaussian trial family is a/R²-b/R for positive coefficients. A fixed-mass dilation gives quadratic kinetic and linear gravitational scaling."
+    },
+    "ROBIN_HALF_LINE": {
+      "kind": "conditional mathematical model",
+      "statement": "A normalizable negative-energy exponential on the half-line has decay rate κ>0 and Robin condition -κ=α. The full operator spectral proof is analytical outside Lean."
     }
   }
 }

@@ -6,3 +6,5 @@ import SubcriticalDM.AssumptionModels
 import SubcriticalDM.MeasureModels
 import SubcriticalDM.CreationResource
 import SubcriticalDM.CreationCountermodels
+import SubcriticalDM.ConfigurationSpace
+import SubcriticalDM.GeometrySpectra

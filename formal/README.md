@@ -58,3 +58,13 @@ only after the candidate set is specified.
 cost ambiguity on one soft recoil space, small-action rotation, boosts and
 conditional activation and reactivation. The [research assessment](../research/25-creation-resource-assessment.md)
 describes the scope of each result.
+
+## Phase 11 extensions
+
+[ConfigurationSpace.lean](SubcriticalDM/ConfigurationSpace.lean) encodes
+constraint and boundary admissibility separately from reachability and
+conserved sectors. [GeometrySpectra.lean](SubcriticalDM/GeometrySpectra.lean)
+checks the explicit cavity, Robin, waveguide, Schwarzschild scaling and
+variational algebra. The [research assessment](../research/28-configuration-assessment.md)
+distinguishes these results from the nonlinear PDE, geometric no-go theorem
+and full quantum operator analyses.

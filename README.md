@@ -98,3 +98,16 @@ The formal results separate support, the resource cost of a candidate history,
 and a nonzero amplitude. The calculations cover arbitrary real power-law
 exponents and the conditional inverse-mass energy and action thresholds.
 Phase 10 outputs are in [results/phase10](results/phase10/).
+
+## Phase 11 spacetime geometry and admissible configurations
+
+[Configuration classes and gravitational self-support](research/26-spacetime-configurations.md) · [Spectral geometry and six controls](research/27-spectral-geometry-and-models.md) · [Assessment, falsification and reproduction](research/28-configuration-assessment.md)
+
+    python -m experiments.geometry_configurations
+    python -m unittest discover -s tests -v
+    cd formal
+    python3 scripts/verify.py
+
+[Phase 11 results](results/phase11/) compare a genuine guide cutoff,
+Schwarzschild Maxwell scattering, Newtonian self-gravity, a smooth
+stability bifurcation and a dressed state meeting a continuum.

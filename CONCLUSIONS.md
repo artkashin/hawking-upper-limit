@@ -104,3 +104,24 @@ establishes an invariant floor that excludes all spontaneous
 mass-reducing channels of a physical subcritical black hole.
 
 [Derivations and counterexamples](research/24-creation-resource.md) · [Assessment and falsification](research/25-creation-resource-assessment.md)
+
+## Phase 11 geometry and configuration accessibility
+
+Geometry and boundary conditions can change the set of allowable states or
+close a specific transition channel. A continuous dressed-state model loses
+its bound eigenstate at a continuum edge, and a waveguide gives an exact
+zero-to-positive outgoing flux as its propagating channel opens. These
+examples identify the operator domain, coupling and sectors responsible for
+the threshold. A conserved label can forbid endpoints in another sector
+while still permitting radiation with the same label.
+
+For the classical Schwarzschild family at every positive mass, the
+dimensionless exterior geometry and Maxwell radial operator are the same.
+Classical stability, nonlinear self-binding, spectral suppression and
+causal non-crossing of the horizon each address a narrower question
+than inclusive mass-loss stability. An invariant obstruction or protected
+sector for every spontaneous mass-reducing transition, together with a
+physical active-side witness, remains open for neutral black holes.
+The mathematical models and numerical checks do not select a remnant mass.
+
+[Configuration analysis](research/26-spacetime-configurations.md) · [Spectral and nonlinear models](research/27-spectral-geometry-and-models.md) · [Acceptance answers](research/28-configuration-assessment.md)

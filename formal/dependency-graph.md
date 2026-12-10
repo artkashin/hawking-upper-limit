@@ -182,3 +182,54 @@ The inventory retains the standard Lean foundational dependencies for each theor
 - `no_observer_energy_ceiling` ← no named project theorem · Model labels `LORENTZ_KINEMATICS`
 - `opposite_photon_invariant_unbounded` ← no named project theorem · Model labels `LORENTZ_KINEMATICS`
 - `opposite_photon_invariant_under_boost` ← no named project theorem · Model labels `LORENTZ_KINEMATICS`
+
+## Configuration_Accessibility
+
+- `admissibility_does_not_imply_accessibility` ← `reach_preserves_sector` · Model labels `CONFIGURATION_REACHABILITY`
+- `classical_disconnection_does_not_fix_quantum_coupling` ← `reach_preserves_sector` · Model labels `CONFIGURATION_CLASSICAL_QUANTUM_MODELS`
+- `configuration_path_can_leave_and_return` ← no named project theorem · Model labels `CONFIGURATION_REACHABILITY`
+- `conserved_label_sector` ← no named project theorem · Model labels `CONFIGURATION_REACHABILITY`, `CONFIGURATION_CONSERVED_SECTOR`
+- `external_step_can_break_spontaneous_protection` ← `reach_preserves_sector` · Model labels `CONFIGURATION_REACHABILITY`
+- `invariant_sector_excludes_radiation` ← `reach_preserves_sector` · Model labels `CONFIGURATION_REACHABILITY`, `CONFIGURATION_CONSERVED_SECTOR`
+- `lower_mass_can_exist_in_another_sector` ← `invariant_sector_excludes_radiation` · Model labels `CONFIGURATION_REACHABILITY`
+- `physical_reach_admissible` ← `reach_preserves_sector` · Model labels `CONFIGURATION_REACHABILITY`
+- `reach_preserves_sector` ← no named project theorem · Model labels `CONFIGURATION_REACHABILITY`
+- `same_charge_can_reach_radiation` ← no named project theorem · Model labels `CONFIGURATION_REACHABILITY`
+- `strict_budget_excludes_reachable_radiation` ← `universal_floor_strict_exclusion` · Model labels `CONFIGURATION_REACHABILITY`, `UNIVERSAL_HISTORY_FLOOR`, `STRICT_BUDGET`
+- `strict_local_minimum_can_have_lower_state` ← no named project theorem · Model labels none
+
+## Configuration_Spectra
+
+- `cavity_channel_iff_ground_mode_fits` ← `cavity_lowest_mode` · Model labels `CAVITY_DIRICHLET_MODELS`
+- `cavity_length_crossing` ← `cavity_channel_iff_ground_mode_fits` · Model labels `CAVITY_DIRICHLET_MODELS`
+- `cavity_lowest_mode` ← no named project theorem · Model labels `CAVITY_DIRICHLET_MODELS`
+- `dispersion_propagating_iff` ← no named project theorem · Model labels `GUIDE_HARMONIC_MODE`
+- `driven_flux_continuous` ← no named project theorem · Model labels `GUIDE_HARMONIC_MODE`
+- `driven_flux_positive_iff` ← `dispersion_propagating_iff`, `driven_flux_zero_below` · Model labels `GUIDE_HARMONIC_MODE`
+- `driven_flux_zero_below` ← no named project theorem · Model labels `GUIDE_HARMONIC_MODE`
+- `no_flux_mode_at_massive_threshold` ← `dispersion_propagating_iff` · Model labels `GUIDE_HARMONIC_MODE`
+- `opening_after_frequency_change` ← `waveguide_reachability_crossing` · Model labels `GUIDE_HARMONIC_MODE`
+- `positive_frequency_massless_bypass` ← `dispersion_propagating_iff` · Model labels `GUIDE_HARMONIC_MODE`
+- `positive_mode_without_coupling_gives_zero` ← no named project theorem · Model labels `CAVITY_DIRICHLET_MODELS`
+- `positive_spectral_gap_still_allows_channel` ← `cavity_lowest_mode` · Model labels `CAVITY_DIRICHLET_MODELS`
+- `robin_bound_mode_iff` ← no named project theorem · Model labels `ROBIN_HALF_LINE`
+- `robin_no_normalizable_exponential_at_edge` ← no named project theorem · Model labels `ROBIN_HALF_LINE`
+- `waveguide_reachability_crossing` ← `dispersion_propagating_iff`, `reach_preserves_sector` · Model labels `GUIDE_HARMONIC_MODE`
+
+## Configuration_Scaling
+
+- `horizon_sign_on_radial_null_equation` ← no named project theorem · Model labels `SCHWARZSCHILD_CLASSICAL_RADIAL`
+- `scaled_frequency_realizable_at_every_radius` ← no named project theorem · Model labels `SCHWARZSCHILD_CLASSICAL_RADIAL`
+- `schwarzschild_lapse_rescaling` ← no named project theorem · Model labels `SCHWARZSCHILD_CLASSICAL_RADIAL`
+- `schwarzschild_maxwell_rescaling` ← `schwarzschild_lapse_rescaling` · Model labels `SCHWARZSCHILD_CLASSICAL_RADIAL`
+
+## Configuration_Binding
+
+- `gaussian_binding_energy_square` ← no named project theorem · Model labels `NEWTONIAN_VARIATIONAL_BINDING`
+- `gaussian_binding_minimum` ← `gaussian_binding_energy_square` · Model labels `NEWTONIAN_VARIATIONAL_BINDING`
+- `nonzero_equilibrium_iff_square` ← no named project theorem · Model labels `CONFIGURATION_GRADIENT_FLOW`
+- `pitchfork_broken_branch_lowers_energy` ← no named project theorem · Model labels `CONFIGURATION_GRADIENT_FLOW`
+- `pitchfork_nonzero_equilibria` ← `nonzero_equilibrium_iff_square` · Model labels `CONFIGURATION_GRADIENT_FLOW`
+- `pitchfork_origin_linearization` ← no named project theorem · Model labels `CONFIGURATION_GRADIENT_FLOW`
+- `pitchfork_origin_stable_energy` ← no named project theorem · Model labels `CONFIGURATION_GRADIENT_FLOW`
+- `self_gravity_dilation_virial` ← no named project theorem · Model labels `NEWTONIAN_VARIATIONAL_BINDING`
