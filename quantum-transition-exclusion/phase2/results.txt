@@ -1,0 +1,72 @@
+SCALE  Schwarzschild reference diagnostics (extrapolated at small x)
+     M/m_Pl   r_s/l_Pl    lambda_C/l_Pl    K(r_s)*l_Pl^4    kT/(Mc^2)
+     100.00000   200.00000          0.01000          7.5e-09   3.97887e-06
+     10.00000    20.00000          0.10000          7.5e-05   0.000397887
+      2.00000     4.00000          0.50000         0.046875    0.00994718
+      0.91893     1.83787          1.08822          1.05178     0.0471185
+      0.50000     1.00000          2.00000               12      0.159155
+      0.20000     0.40000          5.00000           468.75      0.994718
+SPECTRUM  continuum edge fixed at 2; doorway adjusted across the edge
+     critical bare level = 2.266666667; band-edge pole excluded
+     e=1.6  bound=1.490659966  Z=0.917581849  continuum=0.082418151
+     e=2.2  bound=1.978885438  Z=0.505572809  continuum=0.494427191
+     e=2.4  bound=       none  Z=0.000000000  continuum=1.000000000
+     second continuum starting at zero; widths in model energy units
+     g=0.008  pole real=1.490654950  width=0.000146476693  width(g^2)=0.000146469885
+     g=0.020  pole real=1.490628613  width=0.00091570285  width(g^2)=0.00091543678
+     g=0.080  pole real=1.490158076  width=0.0147156183  width(g^2)=0.0146469885
+     bare e=0.1, only continuum edge 0: below-edge energy=-0.083875031
+FORMATION  one unitary on-shell model with competing open channels
+     sqrt(s)=1.30  Pr(remnant+X|in)=0.000000000  inverse=0.000000000  unitary error=1.11e-16
+     sqrt(s)=1.50  Pr(remnant+X|in)=0.000000000  inverse=0.000000000  unitary error=2.22e-16
+     sqrt(s)=1.55  Pr(remnant+X|in)=0.261318007  inverse=0.261318007  unitary error=2.22e-16
+     sqrt(s)=1.70  Pr(remnant+X|in)=0.579187992  inverse=0.579187992  unitary error=2.22e-16
+     sqrt(s)=2.10  Pr(remnant+X|in)=0.215605804  inverse=0.215605804  unitary error=6.40e-17
+     R+X is a different incoming channel from a lone remnant.
+RECOIL  isolated parent rest frame; exact four-momentum (c=1)
+     daughter mass=     4/5  photon energy=       9/50
+     daughter mass=    9/10  photon energy=     19/200
+     daughter mass=  99/100  photon energy=  199/20000
+     daughter mass=999/1000  photon energy=1999/2000000
+     neutral Z2 sector: one odd product fails; a pair passes charge only
+     complete conversion: balanced null pair passes B and fails C under common clock
+     fragmentation: a mass-10 parent can yield two moving mass-4 fragments
+CLOCKS  formation of R with m_R=0.8 m_Pl; C resource E_gamma/t
+     M/m_Pl     E_gamma/E_Pl    crossing    fixed t_Pl   inverse gap
+      0.91893         0.111238   0.0605253      0.111238     0.0123738
+      0.81000       0.00993827   0.00613474    0.00993827   9.87692e-05
+      0.80100      0.000999376   0.00062383   0.000999376   9.98752e-07
+      0.80010      9.99938e-05   6.24883e-05   9.99938e-05   9.99875e-09
+     power falls on these three clocks near threshold; t proportional to E^2 reverses it
+IDENTITY  continuous direct integral; stable sector can dephase
+     uniform mass wave packet on [1.2, 1.6]: |autocorrelation|^2=1.52e-33
+     discretized sector probability = 1.000000000000
+     formation edges and escape edges are independent in the graph controls
+     exact dark-state amplitude: symmetric channel 0, odd channel 2
+TRANSPORT  continuous extrapolation, discrete emissions, and stability controls
+     t=0.0  continuous mass=1.000000000
+     t=0.5  continuous mass=0.908560296
+     t=1.0  continuous mass=0.793700526
+     t=2.0  continuous mass=0.000000000
+     ladder mass=1.6  permitted same-type lines: 0.350000000, 0.600000000
+     ladder mass=1.2  permitted same-type lines: 0.333333333
+     ladder mass=0.8  permitted same-type lines: none
+     one elementary species: no same-species mass loss; separate decay widths may be positive
+     M=0.4  smooth Γ/Γ0=1.38879439e-11  direct gate passes=False  1% energy gate passes=True
+     M=0.8  smooth Γ/Γ0=0.00193045414  direct gate passes=False  1% energy gate passes=True
+     M=1.2  smooth Γ/Γ0=0.062176524  direct gate passes=True  1% energy gate passes=True
+DURATION  same resonant elementary alternatives, coupling controls transfer
+     g=1  10–90% transfer=0.927295218  full=1.570796327
+     g=0.1  10–90% transfer=9.272952180  full=15.707963268
+     g=0.01  10–90% transfer=92.729521800  full=157.079632679
+THRESHOLDS  strictly above cap; equality passes
+     M=0.25  inverse=4.00000  increasing=0.06250  bounded=0.23529  crossing=0.5
+     M=0.50  inverse=2.00000  increasing=0.25000  bounded=0.40000  crossing=0.5
+     M=1.00  inverse=1.00000  increasing=1.00000  bounded=0.50000  crossing=0.5
+     M=2.00  inverse=0.50000  increasing=4.00000  bounded=0.40000  crossing=0.5
+     M=3.00  inverse=0.33333  increasing=9.00000  bounded=0.30000  crossing=0.5
+COSMOLOGY  exponential lifetime illustration and reference yield
+     13.8 Gyr one e-fold width = 1.51141147e-33 eV
+     90% survival width = 1.59243092e-34 eV
+     20 micrograms = 1.12191772e+19 GeV; required present Y_R = 3.89815481e-29
+All Phase 2 mathematical and numerical controls passed.

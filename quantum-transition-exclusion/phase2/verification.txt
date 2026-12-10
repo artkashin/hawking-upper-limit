@@ -1,0 +1,37 @@
+Phase 2 verification
+
+Python 3.12.16: all numerical controls and 6 unit tests passed.
+Matplotlib 3.10.8 and NumPy 2.3.5: generated all three plots.
+
+Lean (version 4.28.0-pre, wasm32-unknown-emscripten, commit 38f3c0c45b8df6da2652faff6dcaa15afb5a6981, Release)
+Lean frontend and kernel: success (exit 0, no errors or warnings).
+Checked by verify_lean.py with -DElab.async=false -j1 in the WebAssembly prerelease.
+The temporary compilation unit contains the unchanged 16 Phase 1 theorems and all 16 Phase 2 theorems.
+The stable native Lean 4.28.0 pin is the reproduction target. The execution above used the WASM prerelease.
+No local axiom declarations or admitted proof terms in either checked source.
+Physical premises are explicit; real and complex spectral analyses are reported separately.
+
+SHA-256:
+  ce100da0074e4edf2e7cab502b399423a95ae89d184accca9e75c08232065079  Phase2.lean
+  8f27868a64270f8d4361c220ec23928be9524831a6ef8e6878a9943e97a2123d  results.txt
+  d915ecf50431ce8a52689ed7b9a232e2e702ebdab90551dbbe81c1ca9188b868  plots/channels-and-survival.png
+  5daa57252868ad06ef0188013e527f43445a9ef38c426b136ddbae469a076c6d  plots/planck-clocks.png
+  2afa27b13e6d7b27e949e031ca7db826815d8ef09f16ad2a9baa260e5e962c66  plots/spectral-controls.png
+
+Checked Phase 2 theorem declarations (16):
+  productionNeedsEnergyAboveSumOfRestMasses
+  positiveCompanionEnergyRequiresStrictMassOrdering
+  neutralParentWithNeutralCompanionsHasNeutralRemnant
+  totalWidthZeroRequiresEveryChannelZero
+  conservationAlongSequences
+  lightestInConservedSectorCannotLoseMass
+  formationAndConditionalSurvival
+  equalEnergyAndVolumeDoNotFixPowerGate
+  stableButInaccessibleFromAnotherPreparation
+  pathClosureIffStepClosure
+  noDecayPathIffInvariantBarrier
+  missingDirectEdgeDoesNotRuleOutDecayPath
+  identicalMassLabelSpaceSupportsDifferentConnectivity
+  sameChannelLawSupportsDifferentRegimes
+  matchingPowerLawExponentsCancel
+  powerScalingOrientationAtMatchingCap
