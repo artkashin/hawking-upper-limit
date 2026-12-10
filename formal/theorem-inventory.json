@@ -1,6 +1,6 @@
 {
-  "authoredTheoremCount": 81,
-  "auditedTheoremDeclarations": 112,
+  "authoredTheoremCount": 114,
+  "auditedTheoremDeclarations": 149,
   "globalPhysicalAxioms": [],
   "theorems": {
     "SubcriticalDM.absorbed_energy_can_reactivate": {
@@ -30,6 +30,32 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.action_floor_with_deadline": {
+      "statement": "∀ {G M S c : ℝ},\n  0 < G → 0 < M → 0 < c → 0 < S → S / SubcriticalDM.hawkingTime G M c = S / 4 * c ^ 3 / (G * M)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_action",
+      "phaseSources": [
+        5,
+        9,
+        10
+      ],
+      "physicalInterpretation": "The conditional energy-time action identity, the equivalent inverse-mass benchmark under a mandatory deadline, and positive transition probability for arbitrarily small rotation action.",
+      "modelAssumptionIds": [
+        "PEELING_DEADLINE"
+      ],
+      "limitations": "Product E times time is a model resource. No orthogonalization or compulsory physical duration is assumed by the rotation example.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.hawkingTime",
+        "SubcriticalDM.hawkingTime._proof_1"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.arbitrarily_small_positive_suppression": {
       "statement": "∀ {ε : ℝ}, 0 < ε → ∃ M, 0 < M ∧ 0 < 1 / (1 + M) ∧ 1 / (1 + M) < ε",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -42,6 +68,29 @@
       "physicalInterpretation": "The specified gate defines a maximum stable mass; small positive rate is distinct from exact silence. A two-channel countermodel distinguishes electromagnetic silence.",
       "modelAssumptionIds": [],
       "limitations": "The hard gate is a model input. The positive suppression counterexample is independent of the gate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.arbitrarily_small_rotation_action": {
+      "statement": "∀ {ε : ℝ}, 0 < ε → ∃ θ, 0 < θ ∧ θ < ε ∧ 0 < Real.sin θ ^ 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_action",
+      "phaseSources": [
+        5,
+        9,
+        10
+      ],
+      "physicalInterpretation": "The conditional energy-time action identity, the equivalent inverse-mass benchmark under a mandatory deadline, and positive transition probability for arbitrarily small rotation action.",
+      "modelAssumptionIds": [
+        "ROTATION_MODEL"
+      ],
+      "limitations": "Product E times time is a model resource. No orthogonalization or compulsory physical duration is assumed by the rotation example.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [
@@ -204,6 +253,57 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.bounded_power_can_stay_positive": {
+      "statement": "∀ {P cap : ℝ}, 0 < P → 0 < cap → 0 < min P cap ∧ min P cap ≤ cap",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_invariance",
+      "phaseSources": [
+        4,
+        5,
+        6,
+        10
+      ],
+      "physicalInterpretation": "Special-relativistic boost and invariant collision examples, the normalized Schwarzschild curvature crossing, and positive rates or collective energy compatible with finite caps.",
+      "modelAssumptionIds": [],
+      "limitations": "No maximum collision energy, trapped-surface solution, collective amplitude, or curvature-to-coupling law is derived. The collective energy ledger is kinematic.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.candidate_cost_glb": {
+      "statement": "∀ {H : Type u_1} {candidate : H → Prop} {cost : H → ℝ} {floor : ℝ},\n  SubcriticalDM.NecessaryFloor candidate cost floor →\n    SubcriticalDM.ApproachedFloor candidate cost floor → IsGLB {r | ∃ h, candidate h ∧ cost h = r} floor",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "history_resources",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Exact all-channel exclusion under a necessary floor and a strict budget, the equality criterion for inclusive budgets, and countermodels compatible with soft kinematics.",
+      "modelAssumptionIds": [
+        "UNIVERSAL_HISTORY_FLOOR",
+        "NEAR_INFIMUM"
+      ],
+      "limitations": "Independent candidate support and an operational history cost are inputs. Shifting a cost in a toy model does not demonstrate a stored-energy state. Amplitude existence is separate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.ApproachedFloor",
+        "SubcriticalDM.NecessaryFloor",
+        "SubcriticalDM.StrictAffordable"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.cm_remnant_invariant": {
       "statement": "∀ {E Q p : ℝ}, 0 ≤ (E - Q) ^ 2 - p ^ 2 → SubcriticalDM.CMRemnant E Q p ^ 2 = (E - Q) ^ 2 - p ^ 2",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -336,6 +436,64 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.creation_energy_boundary": {
+      "statement": "∀ {A hbar G c : ℝ},\n  0 < G →\n    0 < c →\n      0 < hbar →\n        0 < A →\n          let M := √A * SubcriticalDM.planckMass hbar c G;\n          SubcriticalDM.creationEnergy A hbar G M c = SubcriticalDM.restEnergy M c",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_budget",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Algebraic crossing and gate orientation for positive power-law budgets, the inverse-mass SI example, and conditional reactivation in an explicit rate-assignment model.",
+      "modelAssumptionIds": [
+        "POWER_CREATION_RESOURCE",
+        "SI_DEFINITIONS"
+      ],
+      "limitations": "The coefficients, threshold physics and actual absorption or merger amplitudes are unspecified. The rate indicator assigns realizability as part of the model.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.creationEnergy",
+        "SubcriticalDM.planckMass",
+        "SubcriticalDM.restEnergy"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.creation_energy_budget_iff": {
+      "statement": "∀ {A hbar G M c : ℝ},\n  0 < G →\n    0 < M →\n      0 < c →\n        0 < hbar →\n          0 < A →\n            (SubcriticalDM.creationEnergy A hbar G M c < SubcriticalDM.restEnergy M c ↔\n              √A * SubcriticalDM.planckMass hbar c G < M)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_budget",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Algebraic crossing and gate orientation for positive power-law budgets, the inverse-mass SI example, and conditional reactivation in an explicit rate-assignment model.",
+      "modelAssumptionIds": [
+        "POWER_CREATION_RESOURCE",
+        "SI_DEFINITIONS"
+      ],
+      "limitations": "The coefficients, threshold physics and actual absorption or merger amplitudes are unspecified. The rate indicator assigns realizability as part of the model.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.creationEnergy",
+        "SubcriticalDM.planckMass",
+        "SubcriticalDM.restEnergy"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.crossing_factorization": {
       "statement": "∀ (b : ℕ) {Mc x y : ℝ}, 0 < Mc → 0 < x → (y / x) ^ b = (Mc / x) ^ b * SubcriticalDM.terminalCDF b Mc y",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -352,6 +510,73 @@
       "directProjectReferences": [
         "SubcriticalDM.terminalCDF"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.curvature_boundary_iff": {
+      "statement": "∀ {x : ℝ}, 0 < x → (1 ≤ (x ^ 4)⁻¹ ↔ x ≤ 1)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_invariance",
+      "phaseSources": [
+        4,
+        5,
+        6,
+        10
+      ],
+      "physicalInterpretation": "Special-relativistic boost and invariant collision examples, the normalized Schwarzschild curvature crossing, and positive rates or collective energy compatible with finite caps.",
+      "modelAssumptionIds": [],
+      "limitations": "No maximum collision energy, trapped-surface solution, collective amplitude, or curvature-to-coupling law is derived. The collective energy ledger is kinematic.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.dimensionless_action_budget_iff": {
+      "statement": "∀ {a x : ℝ}, 0 < x → (a < 4 * x ^ 2 ↔ √(a / 4) < x)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_action",
+      "phaseSources": [
+        5,
+        9,
+        10
+      ],
+      "physicalInterpretation": "The conditional energy-time action identity, the equivalent inverse-mass benchmark under a mandatory deadline, and positive transition probability for arbitrarily small rotation action.",
+      "modelAssumptionIds": [
+        "PEELING_DEADLINE",
+        "STRICT_BUDGET"
+      ],
+      "limitations": "Product E times time is a model resource. No orthogonalization or compulsory physical duration is assumed by the rotation example.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.duration_can_trade_for_energy": {
+      "statement": "∀ {S ε : ℝ}, 0 < S → 0 < ε → ∃ E t, 0 < E ∧ E < ε ∧ 0 < t ∧ E * t = S",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_action",
+      "phaseSources": [
+        5,
+        9,
+        10
+      ],
+      "physicalInterpretation": "The conditional energy-time action identity, the equivalent inverse-mass benchmark under a mandatory deadline, and positive transition probability for arbitrarily small rotation action.",
+      "modelAssumptionIds": [],
+      "limitations": "Product E times time is a model resource. No orthogonalization or compulsory physical duration is assumed by the rotation example.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -496,6 +721,28 @@
       "physicalInterpretation": "The specified gate defines a maximum stable mass; small positive rate is distinct from exact silence. A two-channel countermodel distinguishes electromagnetic silence.",
       "modelAssumptionIds": [],
       "limitations": "The hard gate is a model input. The positive suppression counterexample is independent of the gate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.finite_quantum_cap_allows_collective_budget": {
+      "statement": "∀ {total cap : ℝ}, 0 < total → 0 < cap → ∃ pairs e, 0 < pairs ∧ 0 < e ∧ e < cap ∧ 2 * ↑pairs * e = total",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_invariance",
+      "phaseSources": [
+        4,
+        5,
+        6,
+        10
+      ],
+      "physicalInterpretation": "Special-relativistic boost and invariant collision examples, the normalized Schwarzschild curvature crossing, and positive rates or collective energy compatible with finite caps.",
+      "modelAssumptionIds": [],
+      "limitations": "No maximum collision energy, trapped-surface solution, collective amplitude, or curvature-to-coupling law is derived. The collective energy ledger is kinematic.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [
@@ -851,6 +1098,63 @@
       "directProjectReferences": [
         "SubcriticalDM.ExactGate",
         "SubcriticalDM.hardRate"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.hawking_action_identity": {
+      "statement": "∀ {G M c : ℝ}, c ≠ 0 → SubcriticalDM.restEnergy M c * SubcriticalDM.hawkingTime G M c = 4 * G * M ^ 2 / c",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_action",
+      "phaseSources": [
+        5,
+        9,
+        10
+      ],
+      "physicalInterpretation": "The conditional energy-time action identity, the equivalent inverse-mass benchmark under a mandatory deadline, and positive transition probability for arbitrarily small rotation action.",
+      "modelAssumptionIds": [
+        "SI_DEFINITIONS"
+      ],
+      "limitations": "Product E times time is a model resource. No orthogonalization or compulsory physical duration is assumed by the rotation example.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.hawkingTime",
+        "SubcriticalDM.hawkingTime._proof_1",
+        "SubcriticalDM.restEnergy"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.hawking_action_planck_units": {
+      "statement": "∀ {hbar G M c : ℝ},\n  0 < G →\n    0 < c →\n      0 < hbar →\n        SubcriticalDM.restEnergy M c * SubcriticalDM.hawkingTime G M c / hbar =\n          4 * (M / SubcriticalDM.planckMass hbar c G) ^ 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_action",
+      "phaseSources": [
+        5,
+        9,
+        10
+      ],
+      "physicalInterpretation": "The conditional energy-time action identity, the equivalent inverse-mass benchmark under a mandatory deadline, and positive transition probability for arbitrarily small rotation action.",
+      "modelAssumptionIds": [
+        "SI_DEFINITIONS"
+      ],
+      "limitations": "Product E times time is a model resource. No orthogonalization or compulsory physical duration is assumed by the rotation example.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.hawking_action_identity"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.hawkingTime",
+        "SubcriticalDM.hawking_action_identity",
+        "SubcriticalDM.planckMass",
+        "SubcriticalDM.restEnergy"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -1251,6 +1555,37 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.necessary_floor_limits_all_channels": {
+      "statement": "∀ {H : Type u_1} {Ch : Type u_2} {allowed : Ch → H → Prop} {cost : H → ℝ} {budget floor : ℝ},\n  SubcriticalDM.NecessaryFloor (fun h => ∃ ch, allowed ch h) cost floor →\n    budget ≤ floor → ∀ (ch : Ch), ¬SubcriticalDM.StrictAffordable (allowed ch) cost budget",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "history_resources",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Exact all-channel exclusion under a necessary floor and a strict budget, the equality criterion for inclusive budgets, and countermodels compatible with soft kinematics.",
+      "modelAssumptionIds": [
+        "UNIVERSAL_HISTORY_FLOOR",
+        "STRICT_BUDGET"
+      ],
+      "limitations": "Independent candidate support and an operational history cost are inputs. Shifting a cost in a toy model does not demonstrate a stored-energy state. Amplitude existence is separate.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.universal_floor_strict_exclusion"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.NecessaryFloor",
+        "SubcriticalDM.StrictAffordable",
+        "SubcriticalDM.universal_floor_strict_exclusion"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.no_merging_fixed_population": {
       "statement": "∀ {α : Type u_1} {x : List α}, ¬SubcriticalDM.mergerStep x x",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1277,6 +1612,32 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.no_observer_energy_ceiling": {
+      "statement": "∀ {E L : ℝ}, 0 < E → 0 < L → ∃ rapidity, L < SubcriticalDM.collinearBoost E rapidity",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_invariance",
+      "phaseSources": [
+        4,
+        5,
+        6,
+        10
+      ],
+      "physicalInterpretation": "Special-relativistic boost and invariant collision examples, the normalized Schwarzschild curvature crossing, and positive rates or collective energy compatible with finite caps.",
+      "modelAssumptionIds": [
+        "LORENTZ_KINEMATICS"
+      ],
+      "limitations": "No maximum collision energy, trapped-surface solution, collective amplitude, or curvature-to-coupling law is derived. The collective energy ledger is kinematic.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.collinearBoost"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.no_positive_daughter_floor": {
       "statement": "∀ {ε : ℝ}, 0 < ε → ∃ x y e, 1 < x ∧ 0 < y ∧ y < ε ∧ y < 1 ∧ 1 / 2 / x ≤ e ∧ y ^ 2 = x ^ 2 - 2 * x * e",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1296,6 +1657,109 @@
       ],
       "directProjectReferences": [
         "SubcriticalDM.arbitrary_positive_subcritical_daughter"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.nonstrict_budget_requires_boundary_analysis": {
+      "statement": "∀ {H : Type u_1} {candidate : H → Prop} {cost : H → ℝ} {floor : ℝ},\n  SubcriticalDM.NecessaryFloor candidate cost floor →\n    ((∃ h, candidate h ∧ cost h ≤ floor) ↔ ∃ h, candidate h ∧ cost h = floor)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "history_resources",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Exact all-channel exclusion under a necessary floor and a strict budget, the equality criterion for inclusive budgets, and countermodels compatible with soft kinematics.",
+      "modelAssumptionIds": [
+        "UNIVERSAL_HISTORY_FLOOR"
+      ],
+      "limitations": "Independent candidate support and an operational history cost are inputs. Shifting a cost in a toy model does not demonstrate a stored-energy state. Amplitude existence is separate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.NecessaryFloor"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.off_resonant_effective_coupling_nonzero": {
+      "statement": "∀ {E Δ g₁ g₂ : ℝ}, E < Δ → g₁ ≠ 0 → g₂ ≠ 0 → g₁ * g₂ / (E - Δ) ≠ 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "history_resources",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Exact all-channel exclusion under a necessary floor and a strict budget, the equality criterion for inclusive budgets, and countermodels compatible with soft kinematics.",
+      "modelAssumptionIds": [],
+      "limitations": "Independent candidate support and an operational history cost are inputs. Shifting a cost in a toy model does not demonstrate a stored-energy state. Amplitude existence is separate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.opposite_photon_invariant_unbounded": {
+      "statement": "∀ (L : ℝ), 0 < L → ∃ E, 0 < E ∧ L < SubcriticalDM.oppositePhotonInvariant E E",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_invariance",
+      "phaseSources": [
+        4,
+        5,
+        6,
+        10
+      ],
+      "physicalInterpretation": "Special-relativistic boost and invariant collision examples, the normalized Schwarzschild curvature crossing, and positive rates or collective energy compatible with finite caps.",
+      "modelAssumptionIds": [
+        "LORENTZ_KINEMATICS"
+      ],
+      "limitations": "No maximum collision energy, trapped-surface solution, collective amplitude, or curvature-to-coupling law is derived. The collective energy ledger is kinematic.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.oppositePhotonInvariant",
+        "SubcriticalDM.oppositePhotonInvariant._proof_2"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.opposite_photon_invariant_under_boost": {
+      "statement": "∀ (E₁ E₂ χ : ℝ),\n  SubcriticalDM.oppositePhotonInvariant (SubcriticalDM.collinearBoost E₁ χ)\n      (SubcriticalDM.collinearBoost E₂ (-χ)) =\n    SubcriticalDM.oppositePhotonInvariant E₁ E₂",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_invariance",
+      "phaseSources": [
+        4,
+        5,
+        6,
+        10
+      ],
+      "physicalInterpretation": "Special-relativistic boost and invariant collision examples, the normalized Schwarzschild curvature crossing, and positive rates or collective energy compatible with finite caps.",
+      "modelAssumptionIds": [
+        "LORENTZ_KINEMATICS"
+      ],
+      "limitations": "No maximum collision energy, trapped-surface solution, collective amplitude, or curvature-to-coupling law is derived. The collective energy ledger is kinematic.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.collinearBoost",
+        "SubcriticalDM.oppositePhotonInvariant",
+        "SubcriticalDM.oppositePhotonInvariant._proof_2"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -1470,6 +1934,257 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.power_activation_constant": {
+      "statement": "∀ {A B p q x : ℝ},\n  0 < B →\n    0 < x →\n      p + q = 0 → (SubcriticalDM.RequiredCreation A p x < SubcriticalDM.AvailableCreation B q x ↔ A < B)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_budget",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Algebraic crossing and gate orientation for positive power-law budgets, the inverse-mass SI example, and conditional reactivation in an explicit rate-assignment model.",
+      "modelAssumptionIds": [
+        "POWER_CREATION_RESOURCE"
+      ],
+      "limitations": "The coefficients, threshold physics and actual absorption or merger amplitudes are unspecified. The rate indicator assigns realizability as part of the model.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.power_budget_iff"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.AvailableCreation",
+        "SubcriticalDM.RequiredCreation",
+        "SubcriticalDM.power_budget_iff"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.power_activation_decreasing": {
+      "statement": "∀ {A B p q x : ℝ},\n  0 < A →\n    0 < B →\n      0 < x →\n        p + q < 0 →\n          (SubcriticalDM.RequiredCreation A p x < SubcriticalDM.AvailableCreation B q x ↔\n            x < SubcriticalDM.PowerBoundary A B p q)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_budget",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Algebraic crossing and gate orientation for positive power-law budgets, the inverse-mass SI example, and conditional reactivation in an explicit rate-assignment model.",
+      "modelAssumptionIds": [
+        "POWER_CREATION_RESOURCE"
+      ],
+      "limitations": "The coefficients, threshold physics and actual absorption or merger amplitudes are unspecified. The rate indicator assigns realizability as part of the model.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.power_boundary_value",
+        "SubcriticalDM.power_budget_iff"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.AvailableCreation",
+        "SubcriticalDM.PowerBoundary",
+        "SubcriticalDM.RequiredCreation",
+        "SubcriticalDM.power_boundary_value",
+        "SubcriticalDM.power_budget_iff"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.power_activation_increasing": {
+      "statement": "∀ {A B p q x : ℝ},\n  0 < A →\n    0 < B →\n      0 < x →\n        0 < p + q →\n          (SubcriticalDM.RequiredCreation A p x < SubcriticalDM.AvailableCreation B q x ↔\n            SubcriticalDM.PowerBoundary A B p q < x)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_budget",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Algebraic crossing and gate orientation for positive power-law budgets, the inverse-mass SI example, and conditional reactivation in an explicit rate-assignment model.",
+      "modelAssumptionIds": [
+        "POWER_CREATION_RESOURCE"
+      ],
+      "limitations": "The coefficients, threshold physics and actual absorption or merger amplitudes are unspecified. The rate indicator assigns realizability as part of the model.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.power_boundary_value",
+        "SubcriticalDM.power_budget_iff"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.AvailableCreation",
+        "SubcriticalDM.PowerBoundary",
+        "SubcriticalDM.RequiredCreation",
+        "SubcriticalDM.power_boundary_value",
+        "SubcriticalDM.power_budget_iff"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.power_boundary_unique": {
+      "statement": "∀ {A B p q x : ℝ},\n  0 < A → 0 < B → 0 < x → 0 < p + q → x ^ (p + q) = A / B → x = SubcriticalDM.PowerBoundary A B p q",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_budget",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Algebraic crossing and gate orientation for positive power-law budgets, the inverse-mass SI example, and conditional reactivation in an explicit rate-assignment model.",
+      "modelAssumptionIds": [
+        "POWER_CREATION_RESOURCE"
+      ],
+      "limitations": "The coefficients, threshold physics and actual absorption or merger amplitudes are unspecified. The rate indicator assigns realizability as part of the model.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.power_boundary_value"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.PowerBoundary",
+        "SubcriticalDM.power_boundary_value"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.power_boundary_value": {
+      "statement": "∀ {A B p q : ℝ}, 0 < A → 0 < B → p + q ≠ 0 → SubcriticalDM.PowerBoundary A B p q ^ (p + q) = A / B",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_budget",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Algebraic crossing and gate orientation for positive power-law budgets, the inverse-mass SI example, and conditional reactivation in an explicit rate-assignment model.",
+      "modelAssumptionIds": [
+        "POWER_CREATION_RESOURCE"
+      ],
+      "limitations": "The coefficients, threshold physics and actual absorption or merger amplitudes are unspecified. The rate indicator assigns realizability as part of the model.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.PowerBoundary"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.power_budget_iff": {
+      "statement": "∀ {A B p q x : ℝ},\n  0 < B →\n    0 < x →\n      (SubcriticalDM.RequiredCreation A p x < SubcriticalDM.AvailableCreation B q x ↔\n        A / B < x ^ (p + q))",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_budget",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Algebraic crossing and gate orientation for positive power-law budgets, the inverse-mass SI example, and conditional reactivation in an explicit rate-assignment model.",
+      "modelAssumptionIds": [
+        "POWER_CREATION_RESOURCE"
+      ],
+      "limitations": "The coefficients, threshold physics and actual absorption or merger amplitudes are unspecified. The rate indicator assigns realizability as part of the model.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.AvailableCreation",
+        "SubcriticalDM.RequiredCreation"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.power_gate_absorption_reactivation": {
+      "statement": "∀ {A B p q M e : ℝ},\n  0 < A →\n    0 < B →\n      0 < p + q →\n        SubcriticalDM.Stable (SubcriticalDM.resourceIndicator A B p q) M →\n          0 ≤ e →\n            SubcriticalDM.PowerBoundary A B p q ^ 2 < M * (M + 2 * e) →\n              0 < SubcriticalDM.resourceIndicator A B p q √(M * (M + 2 * e)) ()",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_budget",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Algebraic crossing and gate orientation for positive power-law budgets, the inverse-mass SI example, and conditional reactivation in an explicit rate-assignment model.",
+      "modelAssumptionIds": [
+        "POWER_CREATION_RESOURCE",
+        "STRICT_BUDGET",
+        "DYNAMICAL_REALIZATION",
+        "RELATIVISTIC_CONSERVATION",
+        "COUPLINGS"
+      ],
+      "limitations": "The coefficients, threshold physics and actual absorption or merger amplitudes are unspecified. The rate indicator assigns realizability as part of the model.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.absorbed_energy_can_reactivate",
+        "SubcriticalDM.power_gate_model"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.PowerBoundary",
+        "SubcriticalDM.Stable",
+        "SubcriticalDM.absorbed_energy_can_reactivate",
+        "SubcriticalDM.power_gate_model",
+        "SubcriticalDM.resourceIndicator"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.power_gate_model": {
+      "statement": "∀ {A B p q : ℝ},\n  0 < A →\n    0 < B →\n      0 < p + q →\n        SubcriticalDM.ExactGate (SubcriticalDM.resourceIndicator A B p q)\n          (SubcriticalDM.PowerBoundary A B p q)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "creation_budget",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Algebraic crossing and gate orientation for positive power-law budgets, the inverse-mass SI example, and conditional reactivation in an explicit rate-assignment model.",
+      "modelAssumptionIds": [
+        "POWER_CREATION_RESOURCE",
+        "STRICT_BUDGET",
+        "DYNAMICAL_REALIZATION"
+      ],
+      "limitations": "The coefficients, threshold physics and actual absorption or merger amplitudes are unspecified. The rate indicator assigns realizability as part of the model.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.power_activation_increasing"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.AvailableCreation",
+        "SubcriticalDM.ExactGate",
+        "SubcriticalDM.PowerBoundary",
+        "SubcriticalDM.RequiredCreation",
+        "SubcriticalDM.power_activation_increasing",
+        "SubcriticalDM.resourceIndicator",
+        "SubcriticalDM.resourceIndicator.eq_1"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.probability_integral": {
       "statement": "∀ {b : ℕ},\n  0 < b →\n    ∀ {Mc y : ℝ},\n      0 < Mc →\n        ∫ (x : ℝ) in 0 ..y, SubcriticalDM.terminalDensity b Mc x = SubcriticalDM.terminalCDF b Mc y",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1540,6 +2255,41 @@
         "SubcriticalDM.OnShellDaughter",
         "SubcriticalDM.photon_recoil",
         "SubcriticalDM.restEnergy"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.recoil_output_cost_approaches_zero": {
+      "statement": "∀ {M : ℝ},\n  0 < M → SubcriticalDM.ApproachedFloor (fun h => SubcriticalDM.recoilCandidate M h.1 h.2) Prod.snd 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "history_resources",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Exact all-channel exclusion under a necessary floor and a strict budget, the equality criterion for inclusive budgets, and countermodels compatible with soft kinematics.",
+      "modelAssumptionIds": [
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Independent candidate support and an operational history cost are inputs. Shifting a cost in a toy model does not demonstrate a stored-energy state. Amplitude existence is separate.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.conservation_allows_soft_photon",
+        "SubcriticalDM.photon_recoil"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ApproachedFloor",
+        "SubcriticalDM.OnShellDaughter",
+        "SubcriticalDM.StrictAffordable",
+        "SubcriticalDM.conservation_allows_soft_photon",
+        "SubcriticalDM.photon_recoil",
+        "SubcriticalDM.recoilCandidate",
+        "SubcriticalDM.recoilCandidate._proof_1"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -1727,6 +2477,39 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.same_soft_history_space_distinct_floors": {
+      "statement": "∀ {M F : ℝ},\n  0 < M →\n    let possible := fun h => SubcriticalDM.recoilCandidate M h.1 h.2;\n    SubcriticalDM.NecessaryFloor possible Prod.snd 0 ∧\n      SubcriticalDM.ApproachedFloor possible Prod.snd 0 ∧\n        SubcriticalDM.NecessaryFloor possible (fun h => F + h.2) F ∧\n          SubcriticalDM.ApproachedFloor possible (fun h => F + h.2) F",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "history_resources",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Exact all-channel exclusion under a necessary floor and a strict budget, the equality criterion for inclusive budgets, and countermodels compatible with soft kinematics.",
+      "modelAssumptionIds": [
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Independent candidate support and an operational history cost are inputs. Shifting a cost in a toy model does not demonstrate a stored-energy state. Amplitude existence is separate.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.recoil_output_cost_approaches_zero"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ApproachedFloor",
+        "SubcriticalDM.NecessaryFloor",
+        "SubcriticalDM.StrictAffordable",
+        "SubcriticalDM.recoilCandidate",
+        "SubcriticalDM.recoilCandidate._proof_1",
+        "SubcriticalDM.recoil_output_cost_approaches_zero"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.schwarzschildRadius_pos": {
       "statement": "∀ {G M c : ℝ}, 0 < G → 0 < M → 0 < c → 0 < SubcriticalDM.schwarzschildRadius G M c",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1745,6 +2528,31 @@
       "directProjectReferences": [
         "SubcriticalDM.schwarzschildRadius",
         "SubcriticalDM.schwarzschildRadius._proof_1"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.shifted_cost_has_positive_infimum": {
+      "statement": "∀ {F : ℝ},\n  0 < F →\n    0 < F ∧\n      SubcriticalDM.NecessaryFloor (fun e => 0 < e) (fun e => F + e) F ∧\n        SubcriticalDM.ApproachedFloor (fun e => 0 < e) (fun e => F + e) F",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "history_resources",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Exact all-channel exclusion under a necessary floor and a strict budget, the equality criterion for inclusive budgets, and countermodels compatible with soft kinematics.",
+      "modelAssumptionIds": [],
+      "limitations": "Independent candidate support and an operational history cost are inputs. Shifting a cost in a toy model does not demonstrate a stored-energy state. Amplitude existence is separate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.ApproachedFloor",
+        "SubcriticalDM.NecessaryFloor"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -1806,6 +2614,30 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.soft_cost_does_not_determine_rate": {
+      "statement": "∃ cost rate₁ rate₂,\n  SubcriticalDM.NecessaryFloor (fun e => 0 < e) cost 1 ∧ ∀ e > 0, rate₁ e = 0 ∧ 0 < rate₂ e",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "history_resources",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Exact all-channel exclusion under a necessary floor and a strict budget, the equality criterion for inclusive budgets, and countermodels compatible with soft kinematics.",
+      "modelAssumptionIds": [],
+      "limitations": "Independent candidate support and an operational history cost are inputs. Shifting a cost in a toy model does not demonstrate a stored-energy state. Amplitude existence is separate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.NecessaryFloor"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.square_threshold": {
       "statement": "∀ {b M : ℝ}, 0 ≤ b → 0 < M → (b < M ^ 2 ↔ √b < M)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1857,6 +2689,36 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.strict_budget_iff_floor": {
+      "statement": "∀ {H : Type u_1} {candidate : H → Prop} {cost : H → ℝ} {floor budget : ℝ},\n  SubcriticalDM.NecessaryFloor candidate cost floor →\n    SubcriticalDM.ApproachedFloor candidate cost floor →\n      (SubcriticalDM.StrictAffordable candidate cost budget ↔ floor < budget)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "history_resources",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Exact all-channel exclusion under a necessary floor and a strict budget, the equality criterion for inclusive budgets, and countermodels compatible with soft kinematics.",
+      "modelAssumptionIds": [
+        "UNIVERSAL_HISTORY_FLOOR",
+        "STRICT_BUDGET",
+        "NEAR_INFIMUM"
+      ],
+      "limitations": "Independent candidate support and an operational history cost are inputs. Shifting a cost in a toy model does not demonstrate a stored-energy state. Amplitude existence is separate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.ApproachedFloor",
+        "SubcriticalDM.NecessaryFloor",
+        "SubcriticalDM.StrictAffordable"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.stronger_support_bound": {
       "statement": "∀ {ι : Type u_1} (s : Finset ι) (w r : ι → ℝ) (Mc : ℝ),\n  (∀ i ∈ s, 0 ≤ w i) →\n    (∀ i ∈ s, 0 ≤ r i) →\n      0 ≤ Mc →\n        (∀ i ∈ s, r i ^ 2 ≤ Mc) →\n          0 < SubcriticalDM.rootMoment s w r 3 →\n            (SubcriticalDM.rootMoment s w r 4 / SubcriticalDM.rootMoment s w r 3) ^ 2 ≤ Mc",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1876,6 +2738,33 @@
       "directProjectReferences": [
         "SubcriticalDM.rootMoment",
         "SubcriticalDM.root_moment_nonneg"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.support_exact_gate_needs_boundary_rule": {
+      "statement": "SubcriticalDM.StrictAffordable (fun e => 0 < e) (fun e => 1 + e) 2 ∧\n  ¬SubcriticalDM.StrictAffordable (fun e => 0 < e) (fun e => 1 + e) 1 ∧ ∃ h, (fun x => 1) h ≤ 1",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "history_resources",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Exact all-channel exclusion under a necessary floor and a strict budget, the equality criterion for inclusive budgets, and countermodels compatible with soft kinematics.",
+      "modelAssumptionIds": [],
+      "limitations": "Independent candidate support and an operational history cost are inputs. Shifting a cost in a toy model does not demonstrate a stored-energy state. Amplitude existence is separate.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.universal_floor_strict_exclusion"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.StrictAffordable",
+        "SubcriticalDM.universal_floor_strict_exclusion"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -2078,6 +2967,34 @@
         "SubcriticalDM.eventual_crossing",
         "SubcriticalDM.first_entry_cdf_limit",
         "SubcriticalDM.terminalCDF"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.universal_floor_strict_exclusion": {
+      "statement": "∀ {H : Type u_1} {candidate : H → Prop} {cost : H → ℝ} {floor budget : ℝ},\n  SubcriticalDM.NecessaryFloor candidate cost floor →\n    budget ≤ floor → ¬SubcriticalDM.StrictAffordable candidate cost budget",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "history_resources",
+      "phaseSources": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "physicalInterpretation": "Exact all-channel exclusion under a necessary floor and a strict budget, the equality criterion for inclusive budgets, and countermodels compatible with soft kinematics.",
+      "modelAssumptionIds": [
+        "UNIVERSAL_HISTORY_FLOOR",
+        "STRICT_BUDGET"
+      ],
+      "limitations": "Independent candidate support and an operational history cost are inputs. Shifting a cost in a toy model does not demonstrate a stored-energy state. Amplitude existence is separate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.NecessaryFloor",
+        "SubcriticalDM.StrictAffordable"
       ],
       "foundationalAxioms": [
         "Classical.choice",

@@ -137,3 +137,48 @@ The inventory retains the standard Lean foundational dependencies for each theor
 - `gate_allows_nongravitating_model` ← `hard_gate_model`, `stable_iff_subcritical` · Model labels none
 - `inverse_gap_consistent_gate` ← `single_support_iff` · Model labels `GEOMETRIC_GAP`
 - `inverse_gap_history_gate` ← `single_support_iff` · Model labels `GEOMETRIC_GAP`, `DYNAMICAL_REALIZATION`
+
+## Creation_Budget
+
+- `creation_energy_boundary` ← no named project theorem · Model labels `POWER_CREATION_RESOURCE`, `SI_DEFINITIONS`
+- `creation_energy_budget_iff` ← no named project theorem · Model labels `POWER_CREATION_RESOURCE`, `SI_DEFINITIONS`
+- `power_activation_constant` ← `power_budget_iff` · Model labels `POWER_CREATION_RESOURCE`
+- `power_activation_decreasing` ← `power_boundary_value`, `power_budget_iff` · Model labels `POWER_CREATION_RESOURCE`
+- `power_activation_increasing` ← `power_boundary_value`, `power_budget_iff` · Model labels `POWER_CREATION_RESOURCE`
+- `power_boundary_unique` ← `power_boundary_value` · Model labels `POWER_CREATION_RESOURCE`
+- `power_boundary_value` ← no named project theorem · Model labels `POWER_CREATION_RESOURCE`
+- `power_budget_iff` ← no named project theorem · Model labels `POWER_CREATION_RESOURCE`
+- `power_gate_absorption_reactivation` ← `absorbed_energy_can_reactivate`, `power_gate_model` · Model labels `POWER_CREATION_RESOURCE`, `STRICT_BUDGET`, `DYNAMICAL_REALIZATION`, `RELATIVISTIC_CONSERVATION`, `COUPLINGS`
+- `power_gate_model` ← `power_activation_increasing` · Model labels `POWER_CREATION_RESOURCE`, `STRICT_BUDGET`, `DYNAMICAL_REALIZATION`
+
+## History_Resources
+
+- `candidate_cost_glb` ← no named project theorem · Model labels `UNIVERSAL_HISTORY_FLOOR`, `NEAR_INFIMUM`
+- `necessary_floor_limits_all_channels` ← `universal_floor_strict_exclusion` · Model labels `UNIVERSAL_HISTORY_FLOOR`, `STRICT_BUDGET`
+- `nonstrict_budget_requires_boundary_analysis` ← no named project theorem · Model labels `UNIVERSAL_HISTORY_FLOOR`
+- `off_resonant_effective_coupling_nonzero` ← no named project theorem · Model labels none
+- `recoil_output_cost_approaches_zero` ← `conservation_allows_soft_photon`, `photon_recoil` · Model labels `RELATIVISTIC_CONSERVATION`
+- `same_soft_history_space_distinct_floors` ← `recoil_output_cost_approaches_zero` · Model labels `RELATIVISTIC_CONSERVATION`
+- `shifted_cost_has_positive_infimum` ← no named project theorem · Model labels none
+- `soft_cost_does_not_determine_rate` ← no named project theorem · Model labels none
+- `strict_budget_iff_floor` ← no named project theorem · Model labels `UNIVERSAL_HISTORY_FLOOR`, `STRICT_BUDGET`, `NEAR_INFIMUM`
+- `support_exact_gate_needs_boundary_rule` ← `universal_floor_strict_exclusion` · Model labels none
+- `universal_floor_strict_exclusion` ← no named project theorem · Model labels `UNIVERSAL_HISTORY_FLOOR`, `STRICT_BUDGET`
+
+## Creation_Action
+
+- `action_floor_with_deadline` ← no named project theorem · Model labels `PEELING_DEADLINE`
+- `arbitrarily_small_rotation_action` ← no named project theorem · Model labels `ROTATION_MODEL`
+- `dimensionless_action_budget_iff` ← no named project theorem · Model labels `PEELING_DEADLINE`, `STRICT_BUDGET`
+- `duration_can_trade_for_energy` ← no named project theorem · Model labels none
+- `hawking_action_identity` ← no named project theorem · Model labels `SI_DEFINITIONS`
+- `hawking_action_planck_units` ← `hawking_action_identity` · Model labels `SI_DEFINITIONS`
+
+## Creation_Invariance
+
+- `bounded_power_can_stay_positive` ← no named project theorem · Model labels none
+- `curvature_boundary_iff` ← no named project theorem · Model labels none
+- `finite_quantum_cap_allows_collective_budget` ← no named project theorem · Model labels none
+- `no_observer_energy_ceiling` ← no named project theorem · Model labels `LORENTZ_KINEMATICS`
+- `opposite_photon_invariant_unbounded` ← no named project theorem · Model labels `LORENTZ_KINEMATICS`
+- `opposite_photon_invariant_under_boost` ← no named project theorem · Model labels `LORENTZ_KINEMATICS`

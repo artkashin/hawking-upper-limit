@@ -17,3 +17,15 @@ The audit records transitive logical axioms for both sets of declarations.
 | Phase 1–5 numerical results | Existing Python suite re-executed | The semiclassical field derivations, nonadiabatic flux, spectral quadrature and rate-limited stochastic evaporation are outside this Lean verification |
 
 The open obligations have no admitted placeholders in the proof sources.
+
+## Phase 10 creation resources
+
+| Verified | Open |
+|---|---|
+| Positive power-law resource crossings, inverse-mass SI identity, strict and weak budget boundary criteria, and a greatest lower bound for independently specified candidate costs | A physical cost functional on a gauge-invariant history space, a derived budget, and a uniform lower bound or protected sector for every real channel |
+| A positive shifted cost and a zero outgoing-energy infimum on the same recoil space, and an abstract gate with an absorption reactivation witness | A source of actual transition amplitudes, exact equality behavior of the physical gate, and self-consistent near-Planckian metric and field dynamics |
+| Peeling-time action identity, energy–duration trade, small-rotation positivity, and an off-resonant coupling factor | An invariant physical deadline and a necessary action unrelated to a chosen phase convention or virtual intermediate state |
+| Ordinary boosts, opposite-photon CM energy, balanced collective energy ledger, normalized curvature crossing and finite-cap counterexample | An invariant geometry-to-interaction law, actual collective amplitudes, and any physical maximum localizable energy valid across the relevant histories |
+
+The analytic Hawking, soft radiation and collapse comparisons are literature
+and model analyses. They are outside the kernel-checked Phase 10 results.

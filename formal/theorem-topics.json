@@ -319,5 +319,162 @@
         "RELATIVISTIC_CONSERVATION"
       ]
     }
+  },
+  "creation_budget": {
+    "theorems": [
+      "power_budget_iff",
+      "power_boundary_value",
+      "power_activation_increasing",
+      "power_activation_decreasing",
+      "power_activation_constant",
+      "power_boundary_unique",
+      "creation_energy_budget_iff",
+      "creation_energy_boundary",
+      "power_gate_model",
+      "power_gate_absorption_reactivation"
+    ],
+    "phases": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "assumptions": [
+      "POWER_CREATION_RESOURCE"
+    ],
+    "assumptionOverrides": {
+      "creation_energy_budget_iff": [
+        "POWER_CREATION_RESOURCE",
+        "SI_DEFINITIONS"
+      ],
+      "creation_energy_boundary": [
+        "POWER_CREATION_RESOURCE",
+        "SI_DEFINITIONS"
+      ],
+      "power_gate_model": [
+        "POWER_CREATION_RESOURCE",
+        "STRICT_BUDGET",
+        "DYNAMICAL_REALIZATION"
+      ],
+      "power_gate_absorption_reactivation": [
+        "POWER_CREATION_RESOURCE",
+        "STRICT_BUDGET",
+        "DYNAMICAL_REALIZATION",
+        "RELATIVISTIC_CONSERVATION",
+        "COUPLINGS"
+      ]
+    },
+    "interpretation": "Algebraic crossing and gate orientation for positive power-law budgets, the inverse-mass SI example, and conditional reactivation in an explicit rate-assignment model.",
+    "limitations": "The coefficients, threshold physics and actual absorption or merger amplitudes are unspecified. The rate indicator assigns realizability as part of the model."
+  },
+  "history_resources": {
+    "theorems": [
+      "universal_floor_strict_exclusion",
+      "strict_budget_iff_floor",
+      "nonstrict_budget_requires_boundary_analysis",
+      "necessary_floor_limits_all_channels",
+      "recoil_output_cost_approaches_zero",
+      "shifted_cost_has_positive_infimum",
+      "same_soft_history_space_distinct_floors",
+      "soft_cost_does_not_determine_rate",
+      "support_exact_gate_needs_boundary_rule",
+      "candidate_cost_glb",
+      "off_resonant_effective_coupling_nonzero"
+    ],
+    "phases": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "assumptions": [
+      "UNIVERSAL_HISTORY_FLOOR",
+      "STRICT_BUDGET"
+    ],
+    "assumptionOverrides": {
+      "strict_budget_iff_floor": [
+        "UNIVERSAL_HISTORY_FLOOR",
+        "STRICT_BUDGET",
+        "NEAR_INFIMUM"
+      ],
+      "nonstrict_budget_requires_boundary_analysis": [
+        "UNIVERSAL_HISTORY_FLOOR"
+      ],
+      "recoil_output_cost_approaches_zero": [
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "shifted_cost_has_positive_infimum": [],
+      "same_soft_history_space_distinct_floors": [
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "soft_cost_does_not_determine_rate": [],
+      "support_exact_gate_needs_boundary_rule": [],
+      "candidate_cost_glb": [
+        "UNIVERSAL_HISTORY_FLOOR",
+        "NEAR_INFIMUM"
+      ],
+      "off_resonant_effective_coupling_nonzero": []
+    },
+    "interpretation": "Exact all-channel exclusion under a necessary floor and a strict budget, the equality criterion for inclusive budgets, and countermodels compatible with soft kinematics.",
+    "limitations": "Independent candidate support and an operational history cost are inputs. Shifting a cost in a toy model does not demonstrate a stored-energy state. Amplitude existence is separate."
+  },
+  "creation_action": {
+    "theorems": [
+      "hawking_action_identity",
+      "hawking_action_planck_units",
+      "action_floor_with_deadline",
+      "duration_can_trade_for_energy",
+      "arbitrarily_small_rotation_action",
+      "dimensionless_action_budget_iff"
+    ],
+    "phases": [
+      5,
+      9,
+      10
+    ],
+    "assumptions": [
+      "SI_DEFINITIONS"
+    ],
+    "assumptionOverrides": {
+      "action_floor_with_deadline": [
+        "PEELING_DEADLINE"
+      ],
+      "duration_can_trade_for_energy": [],
+      "arbitrarily_small_rotation_action": [
+        "ROTATION_MODEL"
+      ],
+      "dimensionless_action_budget_iff": [
+        "PEELING_DEADLINE",
+        "STRICT_BUDGET"
+      ]
+    },
+    "interpretation": "The conditional energy-time action identity, the equivalent inverse-mass benchmark under a mandatory deadline, and positive transition probability for arbitrarily small rotation action.",
+    "limitations": "Product E times time is a model resource. No orthogonalization or compulsory physical duration is assumed by the rotation example."
+  },
+  "creation_invariance": {
+    "theorems": [
+      "bounded_power_can_stay_positive",
+      "no_observer_energy_ceiling",
+      "opposite_photon_invariant_under_boost",
+      "opposite_photon_invariant_unbounded",
+      "curvature_boundary_iff",
+      "finite_quantum_cap_allows_collective_budget"
+    ],
+    "phases": [
+      4,
+      5,
+      6,
+      10
+    ],
+    "assumptions": [
+      "LORENTZ_KINEMATICS"
+    ],
+    "assumptionOverrides": {
+      "bounded_power_can_stay_positive": [],
+      "curvature_boundary_iff": [],
+      "finite_quantum_cap_allows_collective_budget": []
+    },
+    "interpretation": "Special-relativistic boost and invariant collision examples, the normalized Schwarzschild curvature crossing, and positive rates or collective energy compatible with finite caps.",
+    "limitations": "No maximum collision energy, trapped-surface solution, collective amplitude, or curvature-to-coupling law is derived. The collective energy ledger is kinematic."
   }
 }

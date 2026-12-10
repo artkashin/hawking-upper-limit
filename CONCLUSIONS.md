@@ -80,3 +80,27 @@ bounds. Exact matching populations have different occupied maxima, and the
 same occupied spectrum can admit different activation boundaries.
 
 [Report and acceptance answers](research/23-formal-verification.md) · [Proof dependencies](formal/dependency-graph.md) · [Open proof obligations](formal/proof-status.md)
+
+## Phase 10 creation resource assessment
+
+A strictly positive necessary cost for an entire transition is logically
+compatible with arbitrarily soft radiation. Lean verifies a zero infimum of
+outgoing energy and a positive shifted toy-cost infimum on the same set of
+recoil histories. Neither kinematics nor the assigned cost proves a
+physical amplitude. A floor that exceeds the budget excludes the tested
+histories. Equality requires a justified strict budget or nonattainment
+of the infimum, and activation above the edge needs its own witness.
+
+For a postulated energy floor proportional to inverse mass the crossing is
+$\sqrt A\,m_P$. The action interpretation gives an equivalent model
+when a mandatory Schwarzschild peeling-time deadline and an independent
+action floor are imposed. General quantum dynamics admits nonzero
+transition probability for arbitrarily small rotation action. Ordinary
+Lorentz boosts exclude an absolute frame-independent photon energy cap,
+whereas invariant collision energies and relational localization
+questions remain meaningful. Finite upper limits on energy transfer can
+coexist with positive emission. No reviewed principle independently
+establishes an invariant floor that excludes all spontaneous
+mass-reducing channels of a physical subcritical black hole.
+
+[Derivations and counterexamples](research/24-creation-resource.md) · [Assessment and falsification](research/25-creation-resource-assessment.md)

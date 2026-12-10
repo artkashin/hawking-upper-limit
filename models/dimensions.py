@@ -18,5 +18,8 @@ EXPRESSIONS = {
     "planck_mass": (sp.sqrt(HBAR*C/G), KG),
     "compactness": (G*(KG*C**2)/(M*C**4), 1),
     "action_exponent": (HBAR/HBAR, 1),
+    "creation_energy": (HBAR*C**3/(G*KG), KG*C**2),
+    "planck_energy": (sp.sqrt(HBAR*C**5/G), KG*C**2),
+    "rest_energy_times_peeling_time": (KG*C**2/KAPPA, HBAR),
     "evaporation_power": (HBAR*C**6/(G**2*KG**2), KG*M**2/S**3),
 }

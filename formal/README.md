@@ -47,3 +47,14 @@ The group metadata contextualizes the results, and the binders control their
 mathematical scope. The axiom audit includes generated declarations within the
 project namespace. Standard logic dependencies include only `propext`,
 `Classical.choice`, and `Quot.sound`.
+
+## Phase 10 extensions
+
+[CreationResource.lean](SubcriticalDM/CreationResource.lean) proves conditional
+power-law crossings, the inverse-mass SI threshold, the action identity, and
+the consequences of a universally necessary floor. The budget is applied
+only after the candidate set is specified.
+[CreationCountermodels.lean](SubcriticalDM/CreationCountermodels.lean) checks
+cost ambiguity on one soft recoil space, small-action rotation, boosts and
+conditional activation and reactivation. The [research assessment](../research/25-creation-resource-assessment.md)
+describes the scope of each result.

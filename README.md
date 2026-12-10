@@ -84,3 +84,17 @@ The Lean project checks recoil, conditional activation support, subcritical
 overshoot, exact stability in abstract models, and mass-moment inference.
 The proof audit separates standard logical axioms from independently stated
 model inputs.
+
+## Phase 10 fundamental quantum creation resources
+
+[Resource definitions and derivations](research/24-creation-resource.md) · [Candidate assessment and falsification](research/25-creation-resource-assessment.md) · [Formal proofs and reproduction](formal/README.md)
+
+    python -m experiments.creation_resource
+    python -m unittest discover -s tests -v
+    cd formal
+    python3 scripts/verify.py
+
+The formal results separate support, the resource cost of a candidate history,
+and a nonzero amplitude. The calculations cover arbitrary real power-law
+exponents and the conditional inverse-mass energy and action thresholds.
+Phase 10 outputs are in [results/phase10](results/phase10/).
