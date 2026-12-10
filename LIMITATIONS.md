@@ -17,3 +17,16 @@
 - Phase 6's stochastic comparison assumes a wavelength gap and uniform sampling solely to test support. Real matrix elements, spin dynamics, microscopic capture, and a consistent horizon-bearing remnant theory are absent. Closed bands in the toy model are conditional on the included channels.
 
 - Phase 8 assumes an exact all-channel gate only for conditional dynamics. Kernel weights near the gate, relative population hazards, spatial independence and transparent response are explicit model assumptions. The finite spectral grid and merger examples give no physical lifetime or actual capture rate. Moment matching constrains a measure's observables without identifying its highest mass or the Hawking mechanism.
+
+## Phase 13 limits of the sector analysis
+
+The outgoing Vaidya example is a classical exterior with a specified
+null-dust source. The symmetry counterexamples establish permitted channels
+and matrix elements in stated EFTs, without matching such coefficients for
+black holes. Generalized invariant-mass representations do not themselves
+construct localized asymptotic states. Full quantum BMS and soft-field
+matching, anomaly-free near-Planckian dynamics, and inclusive rates remain
+open. The response and reactivation controls have finite spectra or finite
+interaction blocks and do not compute gravitational absorption or merger
+amplitudes.
+[Proof scope](formal/proof-status.md).

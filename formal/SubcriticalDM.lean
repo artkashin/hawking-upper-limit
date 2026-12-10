@@ -10,3 +10,5 @@ import SubcriticalDM.ConfigurationSpace
 import SubcriticalDM.GeometrySpectra
 import SubcriticalDM.FriedrichsThreshold
 import SubcriticalDM.SpectralProtection
+
+import SubcriticalDM.GeometricSectors

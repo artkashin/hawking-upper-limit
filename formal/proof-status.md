@@ -51,3 +51,18 @@ explicit Hilbert-space model.
 | Exponential edge integrability criteria, square-root threshold divergence, and the below-zero obstruction | Absolute ADM energy and sector-dependent edges for a gravitational quantum state, and the sharp-pole question in its infrared representation |
 | Common-channel kernels, exact dark states, perturbation and multichannel countermodels, tuned removable-node profile and its two integrals, analytic identity theorem | A complete BIC spectral theorem, and all-order general relativity coupled to matter, soft radiation and gauge-invariant dressing |
 | Directed reactivation with unchanged spontaneous edges, and on-shell example of energy and recoil | Full pulse dynamics and Hartree nonlinear stationarity are analyzed mathematically and numerically outside Lean. Actual absorption and merger dynamics are unknown. |
+
+## Phase 13 geometric protection
+
+| Verified | Open or outside the formalization |
+|---|---|
+| Product-lift reachability projects and lifts, a gauge-invariant step preserves physicality and changes radiation, and an invariant reduced subset conditionally excludes outside paths | A nonperturbative reduced and physical quantum state space for gravity. ADM constraints, Dirac observable and boundary generator results are analytical here. |
+| Real continuous paths cannot flip between the two explicit disconnected fibers; the regular and singular linear constraint fibers have exact algebraic witnesses | Rank, symplectic quotient, well-posedness and real gravitational geometry are analyzed outside Lean. No Schwarzschild gauge-rank transition is assumed. |
+| Shared-label balanced radiation at any lower daughter mass, arbitrarily soft quanta, conditional zero infimum of the available support, degenerate-charge rotation, and an orthogonal two-factor scalar tensor | Full BMS charge matching, existence of cluster states, spacetime topology, and angular-mode scattering amplitudes for gravitational configurations. Labels and support in the theorem must be justified physically. |
+| Countability of separated vectors in separable spaces and distinct unit eigenvectors on a common symmetric domain over real or complex scalars | Direct-integral scattering theory, local spectral measures, and whether a stable continuous mass subrepresentation arises in gravity. |
+| Positive static response algebra, empty subgap support for a specified singleton, reversible field-inclusive transition relation and exact energy/recoil identities | Full spectral measures and effective-action matching, plus model Hamiltonian evolution, are analytical or numerical. No gravitational absorption, emission or merger dynamics are match-derived. |
+
+Phase 12 proofs of finite all-channel null conditions and reactivation are
+reused. The new results provide no all-channel completeness theorem for
+physical gravity. The axiom audit verifies the Lean environment with the
+same allowed foundational axioms and no postulated global physical axioms.

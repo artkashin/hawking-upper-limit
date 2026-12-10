@@ -38,3 +38,21 @@
 - Exact recoil halves the available one-photon energy. A balanced radiation cluster and an individual photon have different threshold conditions.
 - Near the parent threshold, the stipulated gap forces overshoot in the jump model. The absence of further emissions in that model does not single out a universal mass.
 - A soft final photon can have a large traced-back frequency at late retarded times, but at fixed finite time its precursor can be made soft. The tracing formula does not assign a physical intermediate energy bill to the black hole.
+
+## Phase 13 geometric counterexamples
+
+- A radiative transition can preserve a constraint and be invariant under
+  changes in the redundant gauge coordinate.
+- Outgoing Vaidya null dust reduces Bondi mass in spherical symmetry with
+  fixed exterior topology and balanced total energy.
+- A rotationally invariant two-photon state can radiate while conserving
+  total angular momentum. An allowed gauge-invariant scalar EFT operator
+  gives a nonzero amplitude for an explicit polarization pair.
+- If lighter same-label daughters and their soft radiation share one full
+  sector down to zero mass, no positive available continuum edge is possible.
+- A real conservative response and exact absence of subgap absorption can
+  coexist with excitation at a gap. A reciprocal fixed-Hamiltonian control
+  transfers an incident preparation to a lighter positive daughter while
+  the isolated preparation is invariant.
+
+[Derivations and falsification ledger](research/34-geometric-protection-assessment.md).

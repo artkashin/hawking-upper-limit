@@ -152,3 +152,27 @@ outgoing sector. No event horizon occurs in the controls, and the
 conditional remnant hypothesis remains physically unverified.
 
 [Threshold derivation](research/29-friedrichs-threshold-and-gapless-spectrum.md) · [Embedded and nonlinear models](research/30-embedded-states-and-reactivation.md) · [18 acceptance answers](research/31-gravitational-dressing-assessment.md)
+
+## Phase 13 geometric sector assessment
+
+ADM constraints, gauge reduction, symmetry, asymptotic conservation,
+topology and horizon conditions provide no demonstrated all-channel
+protection for a continuous family of neutral gravitational masses.
+A lower-mass daughter and two opposed massless quanta can preserve total
+four-momentum and angular momentum. Full quantum infrared charge matching
+is a separate physical requirement. When arbitrarily light daughters with
+radiation belong to the same full sector, the infimum of available channel
+energies is zero. A strictly positive kinematical edge in that sector is
+therefore excluded. Exact dynamical decoupling within the continuum remains
+possible in mathematical models and has no derived gravitational origin.
+
+One separable Hilbert space admits at most countably many distinct
+normalizable eigenvalues of a symmetric mass operator. A direct integral can
+represent continuous invariant mass and normalized mass packets. Existence
+and invariance of a localized subrepresentation are additional physical
+questions. Nonzero conservative gravity and stable ground-state preparation
+are compatible with reciprocal absorption and reactivation in one fixed
+model. There is no derived finite activation mass or inevitable decay theorem
+for Planck-scale neutral configurations.
+
+[Phase 13 assessment and 18 answers](research/34-geometric-protection-assessment.md)

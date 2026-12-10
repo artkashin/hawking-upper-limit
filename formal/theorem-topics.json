@@ -747,5 +747,106 @@
     },
     "interpretation": "An explicit external step prepares an excited stage in fixed spontaneous dynamics, whose available transition has a lower positive daughter; energy and recoil of the selected masses are checked.",
     "limitations": "Physical absorption couplings and nonlinear gravitational reactivation are not derived."
+  },
+  "geometric_reduction": {
+    "theorems": [
+      "reduced_reach_projects",
+      "reduced_reach_lifts",
+      "gauge_invariant_decay_counterexample",
+      "reduced_invariance_excludes",
+      "continuous_constraint_cannot_flip",
+      "rank_nonzero_fiber",
+      "rank_zero_fiber_nontrivial"
+    ],
+    "phases": [
+      13
+    ],
+    "assumptions": [
+      "PROJECTION_LIFTED_STEP"
+    ],
+    "assumptionOverrides": {
+      "continuous_constraint_cannot_flip": [
+        "CONTINUOUS_COMPONENT_CONTROL"
+      ],
+      "rank_nonzero_fiber": [
+        "SINGULAR_RANK_FAMILY"
+      ],
+      "rank_zero_fiber_nontrivial": [
+        "SINGULAR_RANK_FAMILY"
+      ]
+    },
+    "interpretation": "Gauge-lifted reachability, actual admissible neighbors, conditional reduced-sector exclusion, a disconnected continuous control and singular constraint fibers.",
+    "limitations": "Schematic gauge projection and explicit finite constraints. The classical ADM algebra and reduced phase-space dimension are assessed analytically."
+  },
+  "geometric_daughter_support": {
+    "theorems": [
+      "same_label_balanced_daughter",
+      "continuous_family_soft_daughters",
+      "shared_sector_channel_infimum",
+      "equal_charge_rotation_counterexample",
+      "scalar_pair_invariant",
+      "scalar_pair_nontrivial"
+    ],
+    "phases": [
+      13
+    ],
+    "assumptions": [
+      "RELATIVISTIC_CONSERVATION"
+    ],
+    "assumptionOverrides": {
+      "shared_sector_channel_infimum": [
+        "COMMON_DAUGHTER_CHANNEL_SUPPORT"
+      ],
+      "equal_charge_rotation_counterexample": [
+        "EQUAL_CHARGE_ROTATION"
+      ],
+      "scalar_pair_invariant": [
+        "ROTATIONAL_SCALAR_CONTROL"
+      ],
+      "scalar_pair_nontrivial": [
+        "ROTATIONAL_SCALAR_CONTROL"
+      ]
+    },
+    "interpretation": "A same-label balanced daughter, arbitrarily soft continuous-family witnesses, conditional zero channel infimum, a charge-preserving transfer and a scalar two-factor representation.",
+    "limitations": "Kinematics and finite tensors. The lemmas derive neither a microscopic transition amplitude nor full BMS charge matching."
+  },
+  "normalizable_mass_family": {
+    "theorems": [
+      "countable_separated_family",
+      "countable_distinct_normalizable_eigenvalues"
+    ],
+    "phases": [
+      13
+    ],
+    "assumptions": [
+      "SEPARABLE_SYMMETRIC_SPECTRUM"
+    ],
+    "interpretation": "Countability of separated unit vectors and therefore distinct normalizable eigenvalues of one common symmetric spectral domain.",
+    "limitations": "No constraint on generalized states or multiplicity over a continuous direct integral. No spectrum for quantized gravity is constructed."
+  },
+  "geometric_response_and_reactivation": {
+    "theorems": [
+      "conservative_with_excitation",
+      "subgap_support_empty",
+      "fixed_prepared_step_reactivation",
+      "reactivation_same_total_energy"
+    ],
+    "phases": [
+      13
+    ],
+    "assumptions": [
+      "TWO_LEVEL_RESPONSE_SUPPORT"
+    ],
+    "assumptionOverrides": {
+      "fixed_prepared_step_reactivation": [
+        "FIXED_INCIDENT_FIELD_CHANNELS"
+      ],
+      "reactivation_same_total_energy": [
+        "FIXED_INCIDENT_FIELD_CHANNELS",
+        "RELATIVISTIC_CONSERVATION"
+      ]
+    },
+    "interpretation": "Positive conservative susceptibility with empty open subgap support, reciprocal excitation under a fixed field-inclusive relation, and an on-shell energy ledger.",
+    "limitations": "Responses and incident-field couplings are model data. A microscopic gravitational response and inclusive quantum amplitudes remain open."
   }
 }

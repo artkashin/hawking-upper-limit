@@ -124,3 +124,18 @@ stability bifurcation and a dressed state meeting a continuum.
 [Phase 12 results](results/phase12/) reproduce the scalar threshold and compare
 edge exponents, inclusive channel rank, nonlinear feedback, finite-volume
 survival and externally excited dynamics.
+
+## Phase 13 geometric origin of protected gravitational sectors
+
+[Gravitational constraints and physical channels](research/32-gravitational-constraints-and-channels.md) · [Continuous masses, branches and response](research/33-geometric-branches-and-response.md) · [Assessment and reproduction](research/34-geometric-protection-assessment.md) · [Primary sources](research/35-geometric-sector-references.md)
+
+    python -m experiments.geometric_sectors
+    python -m unittest discover -s tests -v
+    cd formal
+    python3 scripts/verify.py
+
+Gravity's known constraints do not derive an all-channel protected neutral
+sector. If arbitrarily light daughters and their radiation can share the
+full sector, its available channel energies have infimum zero. The
+[Phase 13 results](results/phase13/) test gravitational energy balance,
+angular flux, spectral response, and reactivation in one fixed Hamiltonian.

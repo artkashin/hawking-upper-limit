@@ -193,3 +193,10 @@ microphysics see Y4 and the scope discussion under R17.
 | N14 | M. Mirbabayi and M. Porrati, [Dressed Hard States and Black Hole Soft Hair](https://doi.org/10.1103/PhysRevLett.117.211301) (2016). | Perturbative infrared-sector organization in black-hole scattering discussion. It supplies no normalizable isolated black-hole eigenstate with stability against every hard or soft channel. |
 | N15 | D. Harlow and H. Ooguri, [Constraints on Symmetries from Holography](https://doi.org/10.1103/PhysRevLett.122.191601) (2019). | Symmetry constraints in a specified holographic setting. These do not independently classify the candidate asymptotically flat protected sectors. |
 | N16 | S. W. Hawking, [Particle Creation by Black Holes](https://doi.org/10.1007/BF02345020) (1975). D. N. Page, [Particle emission rates from a black hole: Massless particles from an uncharged, nonrotating hole](https://doi.org/10.1103/PhysRevD.13.198) (1976). Y. Aharonov, A. Casher and S. Nussinov, [The unitarity puzzle and Planck mass stable particles](https://www.sciencedirect.com/science/article/pii/0370269387913207) (1987). | Controlled semiclassical channels versus a historical proposal for stable relics. The latter does not derive the required finite interval of neutral dressed black-hole masses. |
+
+## Phase 13 geometric origin of protected sectors
+
+[Verified original sources and scope notes](research/35-geometric-sector-references.md)
+cover canonical GR, constraints and reduction, infrared asymptotic charges,
+topology and horizons, nonlinear branches, spectral representations, and
+worldline dissipative response.

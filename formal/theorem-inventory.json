@@ -1,6 +1,6 @@
 {
-  "authoredTheoremCount": 187,
-  "auditedTheoremDeclarations": 255,
+  "authoredTheoremCount": 206,
+  "auditedTheoremDeclarations": 287,
   "globalPhysicalAxioms": [],
   "theorems": {
     "SubcriticalDM.absorbed_energy_can_reactivate": {
@@ -652,6 +652,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.conservative_with_excitation": {
+      "statement": "∀ {q gap : ℝ}, q ≠ 0 → 0 < gap → 0 < 2 * q ^ 2 / gap",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometric_response_and_reactivation",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "Positive conservative susceptibility with empty open subgap support, reciprocal excitation under a fixed field-inclusive relation, and an on-shell energy ledger.",
+      "modelAssumptionIds": [
+        "TWO_LEVEL_RESPONSE_SUPPORT"
+      ],
+      "limitations": "Responses and incident-field couplings are model data. A microscopic gravitational response and inclusive quantum amplitudes remain open.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.conserved_label_sector": {
       "statement": "∀ {X : Type u_1} {Label : Type u_2} (step : X → X → Prop) (label : X → Label) (value : Label),\n  (∀ (x y : X), step x y → label x = label y) →\n    SubcriticalDM.InvariantSector step fun x => label x = value",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -704,6 +725,94 @@
         "SubcriticalDM.inverse_gap_history_gate",
         "SubcriticalDM.stable_iff_subcritical"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.continuous_constraint_cannot_flip": {
+      "statement": "∀ (q : ℝ → ℝ), ContinuousOn q (Set.Icc 0 1) → (∀ t ∈ Set.Icc 0 1, q t ^ 2 = 1) → q 0 = -1 → q 1 ≠ 1",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometric_reduction",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "Gauge-lifted reachability, actual admissible neighbors, conditional reduced-sector exclusion, a disconnected continuous control and singular constraint fibers.",
+      "modelAssumptionIds": [
+        "CONTINUOUS_COMPONENT_CONTROL"
+      ],
+      "limitations": "Schematic gauge projection and explicit finite constraints. The classical ADM algebra and reduced phase-space dimension are assessed analytically.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.continuous_family_soft_daughters": {
+      "statement": "∀ {m ε : ℝ}, 0 < m → 0 < ε → ∃ d e, 0 < d ∧ d < m ∧ 0 < e ∧ e < ε ∧ d + e + e = m",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometric_daughter_support",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "A same-label balanced daughter, arbitrarily soft continuous-family witnesses, conditional zero channel infimum, a charge-preserving transfer and a scalar two-factor representation.",
+      "modelAssumptionIds": [
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Kinematics and finite tensors. The lemmas derive neither a microscopic transition amplitude nor full BMS charge matching.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.countable_distinct_normalizable_eigenvalues": {
+      "statement": "∀ {𝕜 : Type u_1} {H : Type u_2} [inst : RCLike 𝕜] [inst_1 : NormedAddCommGroup H]\n  [inst_2 : InnerProductSpace 𝕜 H] [inst_3 : TopologicalSpace.SeparableSpace H] (v : ℝ → H) (s : Set ℝ),\n  (∀ a ∈ s, ‖v a‖ = 1) →\n    (∀ a ∈ s, ∀ b ∈ s, inner (↑a • v a) (v b) = inner (v a) (↑b • v b)) → s.Countable",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "normalizable_mass_family",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "Countability of separated unit vectors and therefore distinct normalizable eigenvalues of one common symmetric spectral domain.",
+      "modelAssumptionIds": [
+        "SEPARABLE_SYMMETRIC_SPECTRUM"
+      ],
+      "limitations": "No constraint on generalized states or multiplicity over a continuous direct integral. No spectrum for quantized gravity is constructed.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.countable_separated_family"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.countable_separated_family"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.countable_separated_family": {
+      "statement": "∀ {ι : Type u_1} {E : Type u_2} [inst : MetricSpace E] [inst_1 : TopologicalSpace.SeparableSpace E]\n  (v : ι → E) {r : ℝ}, 0 < r → (∀ (i j : ι), i ≠ j → 2 * r ≤ dist (v i) (v j)) → Set.univ.Countable",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "normalizable_mass_family",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "Countability of separated unit vectors and therefore distinct normalizable eigenvalues of one common symmetric spectral domain.",
+      "modelAssumptionIds": [
+        "SEPARABLE_SYMMETRIC_SPECTRUM"
+      ],
+      "limitations": "No constraint on generalized states or multiplicity over a continuous direct integral. No spectrum for quantized gravity is constructed.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -1052,6 +1161,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.equal_charge_rotation_counterexample": {
+      "statement": "∀ (energy : ℝ), ∃ a b, a ^ 2 + b ^ 2 = 1 ∧ a = 0 ∧ b ^ 2 = 1 ∧ energy * a ^ 2 + energy * b ^ 2 = energy",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometric_daughter_support",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "A same-label balanced daughter, arbitrarily soft continuous-family witnesses, conditional zero channel infimum, a charge-preserving transfer and a scalar two-factor representation.",
+      "modelAssumptionIds": [
+        "EQUAL_CHARGE_ROTATION"
+      ],
+      "limitations": "Kinematics and finite tensors. The lemmas derive neither a microscopic transition amplitude nor full BMS charge matching.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.eventual_crossing": {
       "statement": "∀ {s : ℕ → ℝ} {q : ℝ},\n  0 ≤ q →\n    q < 1 →\n      s 0 ≤ 1 →\n        (∀ (n : ℕ), 0 ≤ s n) → (∀ (n : ℕ), s (n + 1) ≤ q * s n) → Filter.Tendsto s Filter.atTop (nhds 0)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1348,6 +1478,40 @@
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.fixed_prepared_step_reactivation": {
+      "statement": "¬SubcriticalDM.ConfigurationReach SubcriticalDM.reversiblePreparedStep\n      SubcriticalDM.CompletePreparation.isolated SubcriticalDM.CompletePreparation.outgoing ∧\n  SubcriticalDM.ConfigurationReach SubcriticalDM.reversiblePreparedStep\n      SubcriticalDM.CompletePreparation.incoming SubcriticalDM.CompletePreparation.outgoing ∧\n    SubcriticalDM.ConfigurationReach SubcriticalDM.reversiblePreparedStep\n      SubcriticalDM.CompletePreparation.outgoing SubcriticalDM.CompletePreparation.incoming",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometric_response_and_reactivation",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "Positive conservative susceptibility with empty open subgap support, reciprocal excitation under a fixed field-inclusive relation, and an on-shell energy ledger.",
+      "modelAssumptionIds": [
+        "FIXED_INCIDENT_FIELD_CHANNELS"
+      ],
+      "limitations": "Responses and incident-field couplings are model data. A microscopic gravitational response and inclusive quantum amplitudes remain open.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.reach_preserves_sector"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.CompletePreparation",
+        "SubcriticalDM.CompletePreparation.excited",
+        "SubcriticalDM.CompletePreparation.incoming",
+        "SubcriticalDM.CompletePreparation.isolated",
+        "SubcriticalDM.CompletePreparation.noConfusion",
+        "SubcriticalDM.CompletePreparation.outgoing",
+        "SubcriticalDM.ConfigurationReach",
+        "SubcriticalDM.ConfigurationReach.next",
+        "SubcriticalDM.ConfigurationReach.start",
+        "SubcriticalDM.InvariantSector",
+        "SubcriticalDM.reach_preserves_sector",
+        "SubcriticalDM.reversiblePreparedStep"
+      ],
+      "foundationalAxioms": [
         "propext"
       ],
       "verificationStatus": "kernel-verified"
@@ -1839,6 +2003,29 @@
         "Quot.sound",
         "propext"
       ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.gauge_invariant_decay_counterexample": {
+      "statement": "let physical := fun x => x.1.2 = true;\nlet step := SubcriticalDM.LiftedReducedStep fun x y => x.1 = false ∧ y.1 = true ∧ x.2 = y.2;\nphysical ((false, true), false) ∧\n  physical ((true, true), true) ∧\n    SubcriticalDM.InvariantSector step physical ∧\n      SubcriticalDM.ConfigurationReach step ((false, true), false) ((true, true), true)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometric_reduction",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "Gauge-lifted reachability, actual admissible neighbors, conditional reduced-sector exclusion, a disconnected continuous control and singular constraint fibers.",
+      "modelAssumptionIds": [
+        "PROJECTION_LIFTED_STEP"
+      ],
+      "limitations": "Schematic gauge projection and explicit finite constraints. The classical ADM algebra and reduced phase-space dimension are assessed analytically.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.ConfigurationReach",
+        "SubcriticalDM.ConfigurationReach.next",
+        "SubcriticalDM.ConfigurationReach.start",
+        "SubcriticalDM.InvariantSector",
+        "SubcriticalDM.LiftedReducedStep"
+      ],
+      "foundationalAxioms": [],
       "verificationStatus": "kernel-verified"
     },
     "SubcriticalDM.gaussian_binding_energy_square": {
@@ -3832,6 +4019,48 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.rank_nonzero_fiber": {
+      "statement": "∀ {a p : ℝ}, a ≠ 0 → (a * p = 0 ↔ p = 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometric_reduction",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "Gauge-lifted reachability, actual admissible neighbors, conditional reduced-sector exclusion, a disconnected continuous control and singular constraint fibers.",
+      "modelAssumptionIds": [
+        "SINGULAR_RANK_FAMILY"
+      ],
+      "limitations": "Schematic gauge projection and explicit finite constraints. The classical ADM algebra and reduced phase-space dimension are assessed analytically.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.rank_zero_fiber_nontrivial": {
+      "statement": "∃ p, p ≠ 0 ∧ 0 * p = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometric_reduction",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "Gauge-lifted reachability, actual admissible neighbors, conditional reduced-sector exclusion, a disconnected continuous control and singular constraint fibers.",
+      "modelAssumptionIds": [
+        "SINGULAR_RANK_FAMILY"
+      ],
+      "limitations": "Schematic gauge projection and explicit finite constraints. The classical ADM algebra and reduced phase-space dimension are assessed analytically.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.reach_preserves_sector": {
       "statement": "∀ {X : Type u_1} {step : X → X → Prop} {sector : X → Prop},\n  SubcriticalDM.InvariantSector step sector →\n    ∀ {x y : X}, sector x → SubcriticalDM.ConfigurationReach step x y → sector y",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -3882,6 +4111,28 @@
         "SubcriticalDM.modelStageMass",
         "SubcriticalDM.modelStageMass._proof_3"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.reactivation_same_total_energy": {
+      "statement": "1 < 2 ∧\n  0 < 1 / 2 ∧\n    1 / 2 < 1 ∧\n      (5 / 4) ^ 2 - (3 / 4) ^ 2 = 1 ^ 2 ∧\n        5 / 4 + 3 / 4 = 2 ∧ (17 / 16) ^ 2 - (15 / 16) ^ 2 = (1 / 2) ^ 2 ∧ 17 / 16 + 15 / 16 = 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometric_response_and_reactivation",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "Positive conservative susceptibility with empty open subgap support, reciprocal excitation under a fixed field-inclusive relation, and an on-shell energy ledger.",
+      "modelAssumptionIds": [
+        "FIXED_INCIDENT_FIELD_CHANNELS",
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Responses and incident-field couplings are model data. A microscopic gravitational response and inclusive quantum amplitudes remain open.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -4025,6 +4276,78 @@
         "Quot.sound",
         "propext"
       ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.reduced_invariance_excludes": {
+      "statement": "∀ {X : Type u_1} {G : Type u_2} {step : X → X → Prop} {S : X → Prop},\n  SubcriticalDM.InvariantSector step S →\n    ∀ {x y : X × G},\n      S x.1 → ¬S y.1 → ¬SubcriticalDM.ConfigurationReach (SubcriticalDM.LiftedReducedStep step) x y",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometric_reduction",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "Gauge-lifted reachability, actual admissible neighbors, conditional reduced-sector exclusion, a disconnected continuous control and singular constraint fibers.",
+      "modelAssumptionIds": [
+        "PROJECTION_LIFTED_STEP"
+      ],
+      "limitations": "Schematic gauge projection and explicit finite constraints. The classical ADM algebra and reduced phase-space dimension are assessed analytically.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.reach_preserves_sector",
+        "SubcriticalDM.reduced_reach_projects"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.ConfigurationReach",
+        "SubcriticalDM.InvariantSector",
+        "SubcriticalDM.LiftedReducedStep",
+        "SubcriticalDM.reach_preserves_sector",
+        "SubcriticalDM.reduced_reach_projects"
+      ],
+      "foundationalAxioms": [],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.reduced_reach_lifts": {
+      "statement": "∀ {X : Type u_1} {G : Type u_2} {step : X → X → Prop} {x y : X},\n  SubcriticalDM.ConfigurationReach step x y →\n    ∀ (g : G), SubcriticalDM.ConfigurationReach (SubcriticalDM.LiftedReducedStep step) (x, g) (y, g)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometric_reduction",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "Gauge-lifted reachability, actual admissible neighbors, conditional reduced-sector exclusion, a disconnected continuous control and singular constraint fibers.",
+      "modelAssumptionIds": [
+        "PROJECTION_LIFTED_STEP"
+      ],
+      "limitations": "Schematic gauge projection and explicit finite constraints. The classical ADM algebra and reduced phase-space dimension are assessed analytically.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.ConfigurationReach",
+        "SubcriticalDM.ConfigurationReach.next",
+        "SubcriticalDM.ConfigurationReach.rec",
+        "SubcriticalDM.ConfigurationReach.start",
+        "SubcriticalDM.LiftedReducedStep"
+      ],
+      "foundationalAxioms": [],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.reduced_reach_projects": {
+      "statement": "∀ {X : Type u_1} {G : Type u_2} {step : X → X → Prop} {x y : X × G},\n  SubcriticalDM.ConfigurationReach (SubcriticalDM.LiftedReducedStep step) x y →\n    SubcriticalDM.ConfigurationReach step x.1 y.1",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometric_reduction",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "Gauge-lifted reachability, actual admissible neighbors, conditional reduced-sector exclusion, a disconnected continuous control and singular constraint fibers.",
+      "modelAssumptionIds": [
+        "PROJECTION_LIFTED_STEP"
+      ],
+      "limitations": "Schematic gauge projection and explicit finite constraints. The classical ADM algebra and reduced phase-space dimension are assessed analytically.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.ConfigurationReach",
+        "SubcriticalDM.ConfigurationReach.next",
+        "SubcriticalDM.ConfigurationReach.rec",
+        "SubcriticalDM.ConfigurationReach.start",
+        "SubcriticalDM.LiftedReducedStep"
+      ],
+      "foundationalAxioms": [],
       "verificationStatus": "kernel-verified"
     },
     "SubcriticalDM.removable_node_equation": {
@@ -4233,6 +4556,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.same_label_balanced_daughter": {
+      "statement": "∀ {L : Type u_1} (label : L) {m daughter : ℝ},\n  daughter < m →\n    ∃ daughterLabel e p₁ p₂,\n      daughterLabel = label ∧ 0 < e ∧ p₁ = e ∧ p₂ = -e ∧ p₁ + p₂ = 0 ∧ daughter + e + e = m",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometric_daughter_support",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "A same-label balanced daughter, arbitrarily soft continuous-family witnesses, conditional zero channel infimum, a charge-preserving transfer and a scalar two-factor representation.",
+      "modelAssumptionIds": [
+        "RELATIVISTIC_CONSERVATION"
+      ],
+      "limitations": "Kinematics and finite tensors. The lemmas derive neither a microscopic transition amplitude nor full BMS charge matching.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.same_snapshot_distinct_gates": {
       "statement": "∃ law a b,\n  law ≠ [] ∧\n    a ≠ b ∧\n      SubcriticalDM.ExactGate (fun x x_1 => SubcriticalDM.hardRate a x) a ∧\n        SubcriticalDM.ExactGate (fun x x_1 => SubcriticalDM.hardRate b x) b ∧\n          ∀ x ∈ law,\n            SubcriticalDM.Stable (fun m x => SubcriticalDM.hardRate a m) x ∧\n              SubcriticalDM.Stable (fun m x => SubcriticalDM.hardRate b m) x",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -4287,6 +4631,48 @@
         "SubcriticalDM.recoilCandidate._proof_1",
         "SubcriticalDM.recoil_output_cost_approaches_zero"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.scalar_pair_invariant": {
+      "statement": "∀ {n : ℕ} (R : Matrix (Fin n) (Fin n) ℝ),\n  R * R.transpose = 1 → ∀ (a b : Fin n), ∑ i, R a i * R b i = if a = b then 1 else 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometric_daughter_support",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "A same-label balanced daughter, arbitrarily soft continuous-family witnesses, conditional zero channel infimum, a charge-preserving transfer and a scalar two-factor representation.",
+      "modelAssumptionIds": [
+        "ROTATIONAL_SCALAR_CONTROL"
+      ],
+      "limitations": "Kinematics and finite tensors. The lemmas derive neither a microscopic transition amplitude nor full BMS charge matching.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.scalar_pair_nontrivial": {
+      "statement": "1 0 0 ≠ 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometric_daughter_support",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "A same-label balanced daughter, arbitrarily soft continuous-family witnesses, conditional zero channel infimum, a charge-preserving transfer and a scalar two-factor representation.",
+      "modelAssumptionIds": [
+        "ROTATIONAL_SCALAR_CONTROL"
+      ],
+      "limitations": "Kinematics and finite tensors. The lemmas derive neither a microscopic transition amplitude nor full BMS charge matching.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -4412,6 +4798,27 @@
         "NEWTONIAN_VARIATIONAL_BINDING"
       ],
       "limitations": "No all-field nonlinear stability or quantum stability follows from the one-dimensional and trial-family calculations.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.shared_sector_channel_infimum": {
+      "statement": "∀ {D E : Set ℝ},\n  (∀ ε > 0, ∃ d ∈ D, 0 < d ∧ d < ε) → (∀ d ∈ D, ∀ e > d, e ∈ E) → (∀ e ∈ E, 0 ≤ e) → IsGLB E 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometric_daughter_support",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "A same-label balanced daughter, arbitrarily soft continuous-family witnesses, conditional zero channel infimum, a charge-preserving transfer and a scalar two-factor representation.",
+      "modelAssumptionIds": [
+        "COMMON_DAUGHTER_CHANNEL_SUPPORT"
+      ],
+      "limitations": "Kinematics and finite tensors. The lemmas derive neither a microscopic transition amplitude nor full BMS charge matching.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [
@@ -4684,6 +5091,32 @@
       "directProjectReferences": [
         "SubcriticalDM.rootMoment",
         "SubcriticalDM.root_moment_nonneg"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.subgap_support_empty": {
+      "statement": "∀ {gap : ℝ}, {gap} ∩ Set.Ioo 0 gap = ∅",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "geometric_response_and_reactivation",
+      "phaseSources": [
+        13
+      ],
+      "physicalInterpretation": "Positive conservative susceptibility with empty open subgap support, reciprocal excitation under a fixed field-inclusive relation, and an on-shell energy ledger.",
+      "modelAssumptionIds": [
+        "TWO_LEVEL_RESPONSE_SUPPORT"
+      ],
+      "limitations": "Responses and incident-field couplings are model data. A microscopic gravitational response and inclusive quantum amplitudes remain open.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.subgap_support_empty._proof_1",
+        "SubcriticalDM.subgap_support_empty._proof_2",
+        "SubcriticalDM.subgap_support_empty._proof_3",
+        "SubcriticalDM.subgap_support_empty._proof_4"
       ],
       "foundationalAxioms": [
         "Classical.choice",

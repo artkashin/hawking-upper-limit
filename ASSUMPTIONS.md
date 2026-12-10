@@ -9,3 +9,15 @@
 - No discrete spacetime, quantized gravity, gravitons, quantized area/mass, minimum length, new species or interaction, fixed endpoint mass, or physical Planck cutoff is used as a premise. The Planck units in calculations merely express dimensionless ratios.
 
 - Phase 2 uses one conformal massless scalar and incoming affine vacuum. Out spectra use prescribed profiles with asymptotically affine ray maps. Separate energy-balanced evolution examples add an explicit E(kappa) law; the law is not derived from an Einstein equation.
+
+## Phase 13 sector and representation assumptions
+
+The common-sector edge argument needs arbitrarily light daughters and
+accessible daughter-plus-radiation support with the *full* shared labels.
+Four-momentum and rotation compatibility alone cannot establish that last
+condition for a specified quantum infrared theory. The rank and response
+controls supply their constraints or spectra explicitly. The reactivation
+control fixes its interaction and changes the complete incident-field
+preparation. No new gravitational charge, hard threshold or gravity
+quantization is assumed for the physical conclusion.
+[Formal assumption inventory](formal/assumption-inventory.json).

@@ -1,0 +1,10 @@
+Phase 13 reproducibility checks
+
+Python 3.12.16; NumPy 2.3.5; SciPy 1.17.0; SymPy 1.14.0; Matplotlib 3.10.8.
+python -m experiments.geometric_sectors: generated five deterministic CSV tables.
+python -m unittest discover -s tests -v: 80 tests passed, including six Phase 13 tests.
+
+Lean 4.19.0; Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b.
+cd formal && python3 scripts/verify.py: full build and inventory verification passed.
+206 authored theorems; 287 theorem declarations audited.
+Foundational axioms used: Classical.choice, Quot.sound, propext.

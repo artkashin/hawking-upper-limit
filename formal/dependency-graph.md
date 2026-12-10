@@ -276,3 +276,34 @@ The inventory retains the standard Lean foundational dependencies for each theor
 
 - `fixed_dynamics_reactivation_returns_lower_mass` ← `reach_preserves_sector` · Model labels `FIXED_POST_PULSE_DYNAMICS`
 - `reactivation_example_energy_and_recoil` ← no named project theorem · Model labels `FIXED_POST_PULSE_DYNAMICS`, `RELATIVISTIC_CONSERVATION`
+
+## Geometric_Reduction
+
+- `continuous_constraint_cannot_flip` ← no named project theorem · Model labels `CONTINUOUS_COMPONENT_CONTROL`
+- `gauge_invariant_decay_counterexample` ← no named project theorem · Model labels `PROJECTION_LIFTED_STEP`
+- `rank_nonzero_fiber` ← no named project theorem · Model labels `SINGULAR_RANK_FAMILY`
+- `rank_zero_fiber_nontrivial` ← no named project theorem · Model labels `SINGULAR_RANK_FAMILY`
+- `reduced_invariance_excludes` ← `reach_preserves_sector`, `reduced_reach_projects` · Model labels `PROJECTION_LIFTED_STEP`
+- `reduced_reach_lifts` ← no named project theorem · Model labels `PROJECTION_LIFTED_STEP`
+- `reduced_reach_projects` ← no named project theorem · Model labels `PROJECTION_LIFTED_STEP`
+
+## Geometric_Daughter_Support
+
+- `continuous_family_soft_daughters` ← no named project theorem · Model labels `RELATIVISTIC_CONSERVATION`
+- `equal_charge_rotation_counterexample` ← no named project theorem · Model labels `EQUAL_CHARGE_ROTATION`
+- `same_label_balanced_daughter` ← no named project theorem · Model labels `RELATIVISTIC_CONSERVATION`
+- `scalar_pair_invariant` ← no named project theorem · Model labels `ROTATIONAL_SCALAR_CONTROL`
+- `scalar_pair_nontrivial` ← no named project theorem · Model labels `ROTATIONAL_SCALAR_CONTROL`
+- `shared_sector_channel_infimum` ← no named project theorem · Model labels `COMMON_DAUGHTER_CHANNEL_SUPPORT`
+
+## Normalizable_Mass_Family
+
+- `countable_distinct_normalizable_eigenvalues` ← `countable_separated_family` · Model labels `SEPARABLE_SYMMETRIC_SPECTRUM`
+- `countable_separated_family` ← no named project theorem · Model labels `SEPARABLE_SYMMETRIC_SPECTRUM`
+
+## Geometric_Response_And_Reactivation
+
+- `conservative_with_excitation` ← no named project theorem · Model labels `TWO_LEVEL_RESPONSE_SUPPORT`
+- `fixed_prepared_step_reactivation` ← `reach_preserves_sector` · Model labels `FIXED_INCIDENT_FIELD_CHANNELS`
+- `reactivation_same_total_energy` ← no named project theorem · Model labels `FIXED_INCIDENT_FIELD_CHANNELS`, `RELATIVISTIC_CONSERVATION`
+- `subgap_support_empty` ← no named project theorem · Model labels `TWO_LEVEL_RESPONSE_SUPPORT`

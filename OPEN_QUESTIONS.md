@@ -8,3 +8,13 @@
 
 - Can a model with a specified action, a complete out Hilbert space, and regular matching dynamically enter a stationary vacuum sector from a radiating four-dimensional collapse solution?
 - Does the exact zero-flux phase in a given two-dimensional dynamical mirror model persist under small perturbations of its action or incoming state, and what observables distinguish it from a long-lived nonthermal tail?
+
+## Phase 13 open physical obstruction
+
+What gauge-compatible physical operator or dynamical invariant separates a
+neutral parent from every lower-mass daughter with compensated total charges,
+including soft dressing and multiparticle channels? A successful candidate
+must specify whether the channels are absent or their complete amplitudes
+are zero, explain what changes at finite invariant mass, and use the same
+interaction for preparations with and without incident radiation.
+[Phase 13 assessment](research/34-geometric-protection-assessment.md).

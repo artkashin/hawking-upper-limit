@@ -1,0 +1,4 @@
+time,in_to_ground,in_to_in,in_to_excited,in_to_out,ground_survival,out_to_in
+0,0,1,0,0,1,0
+11.1072073454,0,0.25,0.5,0.25,1,0.25
+22.2144146908,0,4.26838979656e-31,8.0460668515e-31,1,1,1

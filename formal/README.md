@@ -81,3 +81,13 @@ finite channel kernels, a tuned embedded profile with its norm and
 discrete equation, an analytic identity argument, and reactivation
 with fixed spontaneous dynamics. The full operator results and
 numerical controls are discussed in the [assessment](../research/31-gravitational-dressing-assessment.md).
+
+## Phase 13 extensions
+
+[GeometricSectors.lean](SubcriticalDM/GeometricSectors.lean) checks gauge
+projection and reachability, a gauge-invariant radiative counterexample,
+continuous sectors and rank fibers, same-label daughter kinematics, a
+conditional zero available-channel infimum, rotational scalar tensors,
+countability of distinct normalizable eigenvalues, and conditional
+field-inclusive reactivation. The [research assessment](../research/34-geometric-protection-assessment.md)
+records the analytical GR and numerical claims separately from the Lean proofs.

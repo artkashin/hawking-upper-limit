@@ -141,6 +141,42 @@
     "FIXED_POST_PULSE_DYNAMICS": {
       "kind": "conditional mathematical model",
       "statement": "An external step maps the prepared stable stage into an excited stage. The autonomous post-pulse transition relation remains fixed and allows return to a different positive daughter."
+    },
+    "PROJECTION_LIFTED_STEP": {
+      "kind": "finite or abstract mathematical control",
+      "statement": "The lifted relation is pulled back from a physical step under projection to the first coordinate. A separate invariant predicate is required for exclusion."
+    },
+    "CONTINUOUS_COMPONENT_CONTROL": {
+      "kind": "classical mathematical control",
+      "statement": "A continuous real trajectory on a closed time interval satisfies q² = 1 for the entire path."
+    },
+    "SINGULAR_RANK_FAMILY": {
+      "kind": "finite constrained model",
+      "statement": "The externally parameterized constraint is a p = 0, with rank zero exactly at a = 0. No GR rank change is assumed."
+    },
+    "COMMON_DAUGHTER_CHANNEL_SUPPORT": {
+      "kind": "conditional physical channel support",
+      "statement": "There are arbitrarily light daughters of the given sector, daughter-plus-radiation channel support contains all total rest-frame energies above each daughter, and this support is nonnegative. It does not assert nonzero matrix elements."
+    },
+    "ROTATIONAL_SCALAR_CONTROL": {
+      "kind": "finite representation control",
+      "statement": "A real orthogonal representation in the stated basis acts on the two slots of the scalar tensor."
+    },
+    "SEPARABLE_SYMMETRIC_SPECTRUM": {
+      "kind": "mathematical spectral hypothesis",
+      "statement": "Uniform metric separation in a separable space implies countability. For the spectral application, vectors are unit normalizable and satisfy the inner-product symmetry identity on a common real-eigenvalue domain."
+    },
+    "TWO_LEVEL_RESPONSE_SUPPORT": {
+      "kind": "finite spectral control",
+      "statement": "One admissible positive gap determines the postulated support. No other spectral channels are included in this response example."
+    },
+    "FIXED_INCIDENT_FIELD_CHANNELS": {
+      "kind": "finite reversible dynamics control",
+      "statement": "The full preparation records isolated, incoming, excited and outgoing states. Reciprocal in–excited and excited–out edges are specified once for all preparations."
+    },
+    "EQUAL_CHARGE_ROTATION": {
+      "kind": "finite dynamics countermodel",
+      "statement": "A degenerate scalar charge acts as the same energy on two orthogonal states, and a rotation of these states is allowed."
     }
   }
 }
