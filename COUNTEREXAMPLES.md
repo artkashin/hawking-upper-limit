@@ -92,3 +92,17 @@
   large radius while remaining individually localized in the model.
 
 [Phase 15 results](research/42-self-gravitating-assessment.md).
+
+## Phase 16 scale and effective theory counterexamples
+
+- Treating two first-order cubic metric coefficients as exact creates
+  lapse roots that are not common radial zeros.
+- Common Newton running and horizon normalization permit different
+  improved threshold masses, including no positive minimum horizon mass.
+- Positive spectral responses with matching low-energy coefficients
+  need not share short-distance poles or residues.
+- A quantum spectral edge can arise from a matched scale without a
+  derived transition selection rule.
+- A discrete geometry spectrum can have continuous mass in each fiber.
+
+[Phase 16 assessment](research/47-quantum-scaling-assessment.md).

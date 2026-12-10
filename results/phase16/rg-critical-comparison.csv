@@ -1,0 +1,10 @@
+prescription,distance_gamma,p_extremal,radius_in_rg_units
+areal,,2,1
+curvature,,2.59807621135,1.73205080757
+saturating,,none,
+distance,0,2,1
+distance,0.5,2.16684881065,1.22728390148
+distance,1,2.25638158999,1.33819297603
+distance,4.5,2.4557039227,1.57188691457
+distance,10,2.52339833309,1.64856623883
+distance,100,2.58955313913,1.72257446906

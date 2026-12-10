@@ -1,6 +1,6 @@
 {
-  "authoredTheoremCount": 234,
-  "auditedTheoremDeclarations": 319,
+  "authoredTheoremCount": 249,
+  "auditedTheoremDeclarations": 339,
   "globalPhysicalAxioms": [],
   "theorems": {
     "SubcriticalDM.absorbed_energy_can_reactivate": {
@@ -202,6 +202,27 @@
       "directProjectReferences": [
         "SubcriticalDM.square_threshold"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.areal_improvement_root_iff": {
+      "statement": "∀ {p : ℝ}, (∃ x > 0, x ^ 2 - p * x + 1 = 0) ↔ 2 ≤ p",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "rg_schemes_and_uv_counterexamples",
+      "phaseSources": [
+        16
+      ],
+      "physicalInterpretation": "Different core scale prescriptions give different positive-root criteria for the same running. Positive response measures can share low-energy data and differ.",
+      "modelAssumptionIds": [
+        "RG_SCALE_SETTING_MODEL"
+      ],
+      "limitations": "The models are counterexamples, not a reconstruction of gravitational UV dynamics or the physical metric from an RG trajectory.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -600,6 +621,52 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.close_metric_horizon_persists": {
+      "statement": "∀ (δ : ℝ → ℝ),\n  ContinuousOn (fun x => 1 - 1 / x + δ x) (Set.Icc (3 / 4) (5 / 4)) →\n    |δ (3 / 4)| < 1 / 5 → |δ (5 / 4)| < 1 / 5 → ∃ x ∈ Set.Ioo (3 / 4) (5 / 4), 1 - 1 / x + δ x = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "perturbative_metric_and_truncation",
+      "phaseSources": [
+        16
+      ],
+      "physicalInterpretation": "Root persistence and slope control on an explicit bracket, exact mismatch when first-order coefficients are extrapolated, and the pole sign of a resummed toy denominator.",
+      "modelAssumptionIds": [
+        "EFT_HORIZON_C1_CONTROL"
+      ],
+      "limitations": "A zero of a coefficient need not define a regular full metric or event horizon. The metric and propagator are prescribed and their domains of control are established separately.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.continuous_sign_bracket_has_root"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.continuous_sign_bracket_has_root"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.close_metric_strictMono": {
+      "statement": "∀ (δ : ℝ → ℝ),\n  (∀ a ∈ Set.Icc (3 / 4) (5 / 4), ∀ b ∈ Set.Icc (3 / 4) (5 / 4), a < b → δ a - δ b < 16 / 25 * (b - a)) →\n    StrictMonoOn (fun x => 1 - 1 / x + δ x) (Set.Icc (3 / 4) (5 / 4))",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "perturbative_metric_and_truncation",
+      "phaseSources": [
+        16
+      ],
+      "physicalInterpretation": "Root persistence and slope control on an explicit bracket, exact mismatch when first-order coefficients are extrapolated, and the pole sign of a resummed toy denominator.",
+      "modelAssumptionIds": [
+        "EFT_HORIZON_C1_CONTROL"
+      ],
+      "limitations": "A zero of a coefficient need not define a regular full metric or event horizon. The metric and propagator are prescribed and their domains of control are established separately.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.cm_remnant_invariant": {
       "statement": "∀ {E Q p : ℝ}, 0 ≤ (E - Q) ^ 2 - p ^ 2 → SubcriticalDM.CMRemnant E Q p ^ 2 = (E - Q) ^ 2 - p ^ 2",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -886,6 +953,48 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.continuous_sign_bracket_has_root": {
+      "statement": "∀ {a b : ℝ} (f : ℝ → ℝ),\n  a ≤ b → ContinuousOn f (Set.Icc a b) → f a < 0 → 0 < f b → ∃ x ∈ Set.Ioo a b, f x = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "perturbative_metric_and_truncation",
+      "phaseSources": [
+        16
+      ],
+      "physicalInterpretation": "Root persistence and slope control on an explicit bracket, exact mismatch when first-order coefficients are extrapolated, and the pole sign of a resummed toy denominator.",
+      "modelAssumptionIds": [
+        "EFT_HORIZON_C1_CONTROL"
+      ],
+      "limitations": "A zero of a coefficient need not define a regular full metric or event horizon. The metric and propagator are prescribed and their domains of control are established separately.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.controlled_perturbation_preserves_nonzero_amplitude": {
+      "statement": "∀ {A δ : ℂ}, ‖δ‖ < ‖A‖ → A + δ ≠ 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "quantum_spectral_and_amplitude_controls",
+      "phaseSources": [
+        16
+      ],
+      "physicalInterpretation": "A conditional defect criterion for the odd spectral edge, discrete geometry labels with atomless mass, and a sufficient bound excluding an exact zero in a controlled channel.",
+      "modelAssumptionIds": [
+        "UNIFORM_AMPLITUDE_REMAINDER_BOUND"
+      ],
+      "limitations": "Bessel identities, operator domain and scattering are treated analytically. Neither the mass operator in gravity nor the needed complete gravitational amplitude bound has been constructed.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.countable_distinct_normalizable_eigenvalues": {
       "statement": "∀ {𝕜 : Type u_1} {H : Type u_2} [inst : RCLike 𝕜] [inst_1 : NormedAddCommGroup H]\n  [inst_2 : InnerProductSpace 𝕜 H] [inst_3 : TopologicalSpace.SeparableSpace H] (v : ℝ → H) (s : Set ℝ),\n  (∀ a ∈ s, ‖v a‖ = 1) →\n    (∀ a ∈ s, ∀ b ∈ s, inner (↑a • v a) (v b) = inner (v a) (↑b • v b)) → s.Countable",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1006,6 +1115,81 @@
       "directProjectReferences": [
         "SubcriticalDM.terminalCDF"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.cubic_exact_roots_cannot_coincide": {
+      "statement": "∀ {x e : ℝ}, x ≠ 0 → e ≠ 0 → ¬(SubcriticalDM.cubicLapse x e = 0 ∧ SubcriticalDM.cubicRadial x e = 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "perturbative_metric_and_truncation",
+      "phaseSources": [
+        16
+      ],
+      "physicalInterpretation": "Root persistence and slope control on an explicit bracket, exact mismatch when first-order coefficients are extrapolated, and the pole sign of a resummed toy denominator.",
+      "modelAssumptionIds": [
+        "LOCAL_CUBIC_METRIC_COEFFICIENTS"
+      ],
+      "limitations": "A zero of a coefficient need not define a regular full metric or event horizon. The metric and propagator are prescribed and their domains of control are established separately.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.cubicLapse",
+        "SubcriticalDM.cubicRadial",
+        "SubcriticalDM.cubicRadial._proof_1",
+        "SubcriticalDM.cubicRadial._proof_2",
+        "SubcriticalDM.cubicRadial._proof_3"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.cubic_formal_double_root_mismatch": {
+      "statement": "let x := 6 / 7;\nlet e := (6 / 7) ^ 6 / 7;\nSubcriticalDM.cubicLapse x e = 0 ∧\n  1 / x ^ 2 - 7 * e / x ^ 8 = 0 ∧ SubcriticalDM.cubicRadial x e = -9 / 35",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "perturbative_metric_and_truncation",
+      "phaseSources": [
+        16
+      ],
+      "physicalInterpretation": "Root persistence and slope control on an explicit bracket, exact mismatch when first-order coefficients are extrapolated, and the pole sign of a resummed toy denominator.",
+      "modelAssumptionIds": [
+        "LOCAL_CUBIC_METRIC_COEFFICIENTS"
+      ],
+      "limitations": "A zero of a coefficient need not define a regular full metric or event horizon. The metric and propagator are prescribed and their domains of control are established separately.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.cubicLapse",
+        "SubcriticalDM.cubicRadial",
+        "SubcriticalDM.cubicRadial._proof_1",
+        "SubcriticalDM.cubicRadial._proof_2",
+        "SubcriticalDM.cubicRadial._proof_3"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.cubic_relative_dilation": {
+      "statement": "∀ (c m s : ℝ), c / (s * m) ^ 4 = c / m ^ 4 / s ^ 4",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "quantum_action_scaling_and_matching",
+      "phaseSources": [
+        16
+      ],
+      "physicalInterpretation": "Four-dimensional monomial scaling, relative cubic suppression and cancellation of subtraction-scale dependence for a matched form factor.",
+      "modelAssumptionIds": [
+        "CLASSICAL_ACTION_WEIGHT_INPUT"
+      ],
+      "limitations": "Actual EFT variations, loop coefficients and curvature regimes are literature-based or analytical.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -1745,6 +1929,27 @@
         "MASS_AND_CHARGE_FOLD_CONTROL"
       ],
       "limitations": "PDE background, gauge, constraints, full spectral flow, nonlinear stability and quantum transitions are outside the kernel scope.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.four_dimensional_action_weights": {
+      "statement": "∀ {s : ℝ},\n  0 < s → s ^ 4 * (1 / s ^ 2) = s ^ 2 ∧ s ^ 4 * (1 / s ^ 2) ^ 2 = 1 ∧ s ^ 4 * (1 / s ^ 2) ^ 3 = 1 / s ^ 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "quantum_action_scaling_and_matching",
+      "phaseSources": [
+        16
+      ],
+      "physicalInterpretation": "Four-dimensional monomial scaling, relative cubic suppression and cancellation of subtraction-scale dependence for a matched form factor.",
+      "modelAssumptionIds": [
+        "CLASSICAL_ACTION_WEIGHT_INPUT"
+      ],
+      "limitations": "Actual EFT variations, loop coefficients and curvature regimes are literature-based or analytical.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [
@@ -2656,6 +2861,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.higher_derivative_extra_pole_identity": {
+      "statement": "∀ {z : ℝ}, z ≠ 0 → z + 1 ≠ 0 → 1 / (z * (z + 1)) = 1 / z - 1 / (z + 1)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "perturbative_metric_and_truncation",
+      "phaseSources": [
+        16
+      ],
+      "physicalInterpretation": "Root persistence and slope control on an explicit bracket, exact mismatch when first-order coefficients are extrapolated, and the pole sign of a resummed toy denominator.",
+      "modelAssumptionIds": [
+        "TRUNCATED_PROPAGATOR_RESUMMATION"
+      ],
+      "limitations": "A zero of a coefficient need not define a regular full metric or event horizon. The metric and propagator are prescribed and their domains of control are established separately.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.holtsmark_rescale": {
       "statement": "∀ {A G I a : ℝ},\n  0 ≤ I →\n    0 ≤ a → SubcriticalDM.holtsmarkScale A G (a * I) = a ^ (2 / 3) * SubcriticalDM.holtsmarkScale A G I",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -3022,6 +3248,27 @@
       "directProjectReferences": [
         "SubcriticalDM.terminalDensity"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.matched_log_independent_of_subtraction_scale": {
+      "statement": "∀ {q μ μ₀ : ℝ},\n  0 < q →\n    0 < μ →\n      0 < μ₀ →\n        ∀ (c β : ℝ),\n          c + 2 * β * Real.log (μ / μ₀) + 2 * β * Real.log (q / μ) = c + 2 * β * Real.log (q / μ₀)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "quantum_action_scaling_and_matching",
+      "phaseSources": [
+        16
+      ],
+      "physicalInterpretation": "Four-dimensional monomial scaling, relative cubic suppression and cancellation of subtraction-scale dependence for a matched form factor.",
+      "modelAssumptionIds": [
+        "MATCHED_NONLOCAL_LOG"
+      ],
+      "limitations": "Actual EFT variations, loop coefficients and curvature regimes are literature-based or analytical.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -3463,6 +3710,31 @@
       "directTheoremDependencies": [],
       "directProjectReferences": [
         "SubcriticalDM.pitchforkVelocity"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.odd_contact_root_iff": {
+      "statement": "∀ {b : ℝ} (f : ℝ → ℝ),\n  0 < b →\n    ContinuousOn f (Set.Icc 0 b) →\n      StrictMonoOn f (Set.Icc 0 b) → 0 < f b → ((∃ x ∈ Set.Ioo 0 b, f x = 0) ↔ f 0 < 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "quantum_spectral_and_amplitude_controls",
+      "phaseSources": [
+        16
+      ],
+      "physicalInterpretation": "A conditional defect criterion for the odd spectral edge, discrete geometry labels with atomless mass, and a sufficient bound excluding an exact zero in a controlled channel.",
+      "modelAssumptionIds": [
+        "CONTACT_BOUND_MODE_DEFECT"
+      ],
+      "limitations": "Bessel identities, operator domain and scattering are treated analytically. Neither the mass operator in gravity nor the needed complete gravitational amplitude bound has been constructed.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.continuous_sign_bracket_has_root"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.continuous_sign_bracket_has_root"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -3989,6 +4261,27 @@
       "directProjectReferences": [
         "SubcriticalDM.CavityEmission"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.positive_pole_responses_match_then_differ": {
+      "statement": "2 / 2 = 1 / 4 + 9 / 4 / 3 ∧ 2 / 2 ^ 2 = 1 / 4 + 9 / 4 / 3 ^ 2 ∧ 2 / 3 < 1 / 4 / 2 + 9 / 4 / 4",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "rg_schemes_and_uv_counterexamples",
+      "phaseSources": [
+        16
+      ],
+      "physicalInterpretation": "Different core scale prescriptions give different positive-root criteria for the same running. Positive response measures can share low-energy data and differ.",
+      "modelAssumptionIds": [
+        "POSITIVE_MOMENT_MATCH_COUNTERMODEL"
+      ],
+      "limitations": "The models are counterexamples, not a reconstruction of gravitational UV dynamics or the physical metric from an RG trajectory.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -5009,6 +5302,31 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.saturating_improvement_always_root": {
+      "statement": "∀ {p : ℝ},\n  0 < p → ∃ x ∈ Set.Ioo 0 p, x * ((x ^ 2 + p ^ 2) ^ 2 + x ^ 2 + 3 * p ^ 2) - p * (x ^ 2 + p ^ 2) ^ 2 = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "rg_schemes_and_uv_counterexamples",
+      "phaseSources": [
+        16
+      ],
+      "physicalInterpretation": "Different core scale prescriptions give different positive-root criteria for the same running. Positive response measures can share low-energy data and differ.",
+      "modelAssumptionIds": [
+        "RG_SCALE_SETTING_MODEL"
+      ],
+      "limitations": "The models are counterexamples, not a reconstruction of gravitational UV dynamics or the physical metric from an RG trajectory.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.continuous_sign_bracket_has_root"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.continuous_sign_bracket_has_root"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.scalar_pair_invariant": {
       "statement": "∀ {n : ℕ} (R : Matrix (Fin n) (Fin n) ℝ),\n  R * R.transpose = 1 → ∀ (a b : Fin n), ∑ i, R a i * R b i = if a = b then 1 else 0",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -5924,6 +6242,31 @@
       "directTheoremDependencies": [],
       "directProjectReferences": [
         "SubcriticalDM.positiveEnergyMeasure"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.two_geometry_fibers_no_sharp_mass": {
+      "statement": "∀ (μ : MeasureTheory.Measure ℝ) [inst : MeasureTheory.NoAtoms μ] (a : ℝ) (ψ χ : ℝ → ℂ),\n  (∀ᵐ (m : ℝ) ∂μ, ↑(m - a) * ψ m = 0 ∧ ↑(m - a) * χ m = 0) → ∀ᵐ (m : ℝ) ∂μ, ψ m = 0 ∧ χ m = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "quantum_spectral_and_amplitude_controls",
+      "phaseSources": [
+        16
+      ],
+      "physicalInterpretation": "A conditional defect criterion for the odd spectral edge, discrete geometry labels with atomless mass, and a sufficient bound excluding an exact zero in a controlled channel.",
+      "modelAssumptionIds": [
+        "PRODUCT_GEOMETRY_MASS_SPECTRA"
+      ],
+      "limitations": "Bessel identities, operator domain and scattering are treated analytically. Neither the mass operator in gravity nor the needed complete gravitational amplitude bound has been constructed.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.atomless_mass_eigenprofile_zero"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.atomless_mass_eigenprofile_zero"
       ],
       "foundationalAxioms": [
         "Classical.choice",

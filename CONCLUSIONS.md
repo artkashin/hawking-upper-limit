@@ -221,3 +221,25 @@ exact quantum-stable black-hole band, a cutoff in Hawking emission, or an
 inclusive amplitude for a smaller gravitational daughter.
 
 [Phase 15 assessment and obstruction ledger](research/42-self-gravitating-assessment.md)
+
+## Phase 16 quantum scaling and gravitational threshold assessment
+
+Classical vacuum solution dilation changes the Einstein action's size,
+and quantum observables can depend on physical ratios involving the
+Planck scale and matched couplings. Natural quantum scales do not supply
+a threshold theorem. Four-dimensional local curvature-squared terms do
+not give perturbative Schwarzschild shifts in pure Ricci-flat vacuum.
+The local Riemann-cubic contribution gives corrections under its stated
+EFT matching and control. Its lapse-only extrapolated double root is not
+a common zero of the metric coefficients.
+
+One running Newton parameter with matched reference-horizon values gives
+different improved critical masses or a positive root at every positive
+mass under different scale prescriptions. A quantum-generated binding
+length yields a genuine finite spectral boundary in the contact analogue,
+with separation as its control parameter. Discrete geometry and atomless
+mass can coexist in one representation. No investigated construction
+establishes a neutral all-channel stable band terminating at an invariant
+gravitational rest mass.
+
+[Phase 16 assessment and obstruction ledger](research/47-quantum-scaling-assessment.md)

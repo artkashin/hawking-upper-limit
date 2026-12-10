@@ -46,3 +46,14 @@ plus free scalar charge carriers uses the asymptotic rest-energy cost of
 those carriers. The radiation and nonlinear width controls use explicitly
 specified dynamics. Neither introduces a mass-dependent radiation gate.
 [Formal assumptions](formal/assumption-inventory.json).
+
+## Phase 16 curvature order, matching and comparison inputs
+
+The local cubic metric uses the stated effective action contribution and
+a fixed matched coefficient. Its displayed curvature corrections do not
+bound the complete nonlocal or ultraviolet remainder. RG metric comparisons
+use one specified running and independent invariant scale prescriptions.
+The spectral, residue and metric counterexamples are prescribed controls
+with explicitly different dynamics or UV behavior. No mass-dependent
+radiation rule is assumed.
+[Formal assumptions](formal/assumption-inventory.json).

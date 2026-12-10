@@ -108,3 +108,11 @@ linear growth, and a coupled negative-mode model's separation from the
 radiation edge. It also checks reduced width curvature and spreading
 counterexamples. The [research assessment](../research/42-self-gravitating-assessment.md)
 records the classical EKG numerics and literature results separately.
+
+## Phase 16 extensions
+
+[QuantumScaling.lean](SubcriticalDM/QuantumScaling.lean) checks bulk
+scaling powers, matching logarithms, local metric root bounds, exact
+cubic truncation tests, scale-setting countermodels, and spectral
+implications using Phase 14's atomless proof. The [research assessment](../research/47-quantum-scaling-assessment.md)
+keeps gravitational EFT results, UV hypotheses and formal controls separate.

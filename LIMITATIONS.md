@@ -57,3 +57,15 @@ or migration. The coupled model's outgoing flux is a separate field test
 and does not compute black-hole emission. None of the numerical tolerances
 or exact model zeros determines a quantum gravity transition rate.
 [Proof scope](formal/proof-status.md).
+
+## Phase 16 domain of quantum claims
+
+The horizon bracket theorem is local and conditional on uniform error
+control for the chosen coefficient. A physical metric needs compatible
+coefficients and regularity. Neither a formal lapse double root nor an
+RG-improved metric root establishes a complete solution or decay
+amplitude. The two-center spectrum describes a renormalized particle
+with external centers, rather than a gravitationally localized object.
+The framework review supplies no microscopic state or all-channel
+calculation for neutral four-dimensional quantum gravity.
+[Proof scope](formal/proof-status.md).

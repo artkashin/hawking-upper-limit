@@ -168,3 +168,17 @@ The spherical Einstein–Klein–Gordon solve reproduces the first maximum of
 the nodeless mini-boson star branch and locates matched masses on opposite
 sides of the radial stability change. [Numerical data and diagrams](results/phase15/)
 separate that classical instability from a radiation threshold.
+
+## Phase 16 quantum breaking of gravitational scale invariance
+
+[Effective action and corrected geometry](research/44-quantum-gravitational-scaling-and-effective-geometry.md) · [Running and spectra](research/45-running-scales-and-quantum-spectral-controls.md) · [Physical consistency](research/46-quantum-gravity-approaches-and-consistency.md) · [Assessment and all 24 answers](research/47-quantum-scaling-assessment.md) · [Primary sources](research/48-quantum-scaling-references.md)
+
+    OPENBLAS_NUM_THREADS=1 python -m experiments.quantum_scaling
+    OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
+    cd formal
+    python3 scripts/verify.py
+
+Quantum scale dependence does not establish a finite invariant mass
+threshold. The [Phase 16 data and diagram](results/phase16/) compare a
+controlled local curvature contribution, changes under RG scale setting,
+and a quantum spectral boundary in a specified contact interaction.

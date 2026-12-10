@@ -39,3 +39,14 @@ mass scale changes the exact accessible channels? Classical branch changes
 permit a common underlying action, while the spectral sign, physical
 radiative spectrum, and location of any horizon require separate tests.
 [Phase 15 assessment](research/42-self-gravitating-assessment.md).
+
+## Phase 16 invariant dynamics beyond the effective expansion
+
+Can a controlled Lorentzian theory derive both the matched gravitational
+response and the complete dressed localized state space near a proposed
+mass boundary? A viable mechanism needs a derived scale, a physical
+change in the relevant spectra or interactions, and inclusive exclusion
+of every reducing transition below the boundary. An infrared fit,
+kinematical area spectrum, or state-dependent temperature cannot supply
+that information on its own.
+[Phase 16 assessment](research/47-quantum-scaling-assessment.md).

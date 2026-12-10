@@ -92,3 +92,15 @@ introduces no physical axioms for any of the claims.
 
 No mass threshold or quantum conservation law is asserted as a physical
 axiom. The new proofs check implications and controlled counterexamples.
+
+## Phase 16 quantum scaling and effective geometry
+
+| Verified | Open or outside the formalization |
+|---|---|
+| Four-dimensional action powers, relative cubic dilation and the matched logarithm identity | Differential geometry, quantum gravitational loop derivations, nonlocal operator prescriptions and the values of physical Wilson coefficients. |
+| Local existence and monotonicity on a controlled horizon bracket, the extrapolated cubic coefficient mismatch, and sign of an extra rational pole | Existence of a corrected causal spacetime, its regular common horizon and interior, dynamical gravitational stability, and the quantum meaning of the effective fields. |
+| Positive-root criteria for the areal and saturating RG metrics and equal low-energy moments in a positive-pole response counterexample | An invariant RG-scale identification and Lorentzian quantum-gravitational flow with physically admissible states and interactions. |
+| A sign criterion for a continuous increasing defect, atomless mass in two geometric fibers, and an amplitude noncancellation bound | Renormalized contact-domain construction and Bessel asymptotics are analytical. Complete constrained mass and geometry spectra and inclusive nonlinear or quantum channel bounds are unresolved in gravitation. |
+
+The formal statements include their mathematical premises. No quantum
+gravity conjecture or mass-dependent transition gate is imported as an axiom.

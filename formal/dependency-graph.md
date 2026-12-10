@@ -359,3 +359,30 @@ The inventory retains the standard Lean foundational dependencies for each theor
 
 - `spread_below_window_fraction` ← no named project theorem · Model labels `FIXED_NORM_SPREADING`
 - `width_stationary_curvature_signs` ← no named project theorem · Model labels `CONSERVATIVE_GAUSSIAN_WIDTH`
+
+## Quantum_Action_Scaling_And_Matching
+
+- `cubic_relative_dilation` ← no named project theorem · Model labels `CLASSICAL_ACTION_WEIGHT_INPUT`
+- `four_dimensional_action_weights` ← no named project theorem · Model labels `CLASSICAL_ACTION_WEIGHT_INPUT`
+- `matched_log_independent_of_subtraction_scale` ← no named project theorem · Model labels `MATCHED_NONLOCAL_LOG`
+
+## Perturbative_Metric_And_Truncation
+
+- `close_metric_horizon_persists` ← `continuous_sign_bracket_has_root` · Model labels `EFT_HORIZON_C1_CONTROL`
+- `close_metric_strictMono` ← no named project theorem · Model labels `EFT_HORIZON_C1_CONTROL`
+- `continuous_sign_bracket_has_root` ← no named project theorem · Model labels `EFT_HORIZON_C1_CONTROL`
+- `cubic_exact_roots_cannot_coincide` ← no named project theorem · Model labels `LOCAL_CUBIC_METRIC_COEFFICIENTS`
+- `cubic_formal_double_root_mismatch` ← no named project theorem · Model labels `LOCAL_CUBIC_METRIC_COEFFICIENTS`
+- `higher_derivative_extra_pole_identity` ← no named project theorem · Model labels `TRUNCATED_PROPAGATOR_RESUMMATION`
+
+## Rg_Schemes_And_Uv_Counterexamples
+
+- `areal_improvement_root_iff` ← no named project theorem · Model labels `RG_SCALE_SETTING_MODEL`
+- `positive_pole_responses_match_then_differ` ← no named project theorem · Model labels `POSITIVE_MOMENT_MATCH_COUNTERMODEL`
+- `saturating_improvement_always_root` ← `continuous_sign_bracket_has_root` · Model labels `RG_SCALE_SETTING_MODEL`
+
+## Quantum_Spectral_And_Amplitude_Controls
+
+- `controlled_perturbation_preserves_nonzero_amplitude` ← no named project theorem · Model labels `UNIFORM_AMPLITUDE_REMAINDER_BOUND`
+- `odd_contact_root_iff` ← `continuous_sign_bracket_has_root` · Model labels `CONTACT_BOUND_MODE_DEFECT`
+- `two_geometry_fibers_no_sharp_mass` ← `atomless_mass_eigenprofile_zero` · Model labels `PRODUCT_GEOMETRY_MASS_SPECTRA`

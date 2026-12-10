@@ -212,3 +212,9 @@ localization, phase-space compactness, crossing, and infrared gravity.
 [Original publications with assumptions and scope](research/43-self-gravitation-references.md)
 cover gravitational geons and vacuum rigidity, self-gravitating matter,
 radial perturbation and turning tests, and nonlinear or quantum leakage.
+
+## Phase 16 quantum gravitational scaling and effective theory
+
+[Primary sources with regimes and limitations](research/48-quantum-scaling-references.md)
+cover perturbative effective gravity, local and nonlocal curvature
+operators, fixed-point flows, and quantum spectral or geometric models.

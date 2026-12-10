@@ -1015,5 +1015,97 @@
     },
     "interpretation": "Opposite curvature of two reduced equilibria, and loss of local weight at fixed normalization.",
     "limitations": "Reduced width evolution and full stress-energy are not proven by these algebraic statements."
+  },
+  "quantum_action_scaling_and_matching": {
+    "theorems": [
+      "four_dimensional_action_weights",
+      "cubic_relative_dilation",
+      "matched_log_independent_of_subtraction_scale"
+    ],
+    "phases": [
+      16
+    ],
+    "assumptions": [
+      "CLASSICAL_ACTION_WEIGHT_INPUT"
+    ],
+    "assumptionOverrides": {
+      "matched_log_independent_of_subtraction_scale": [
+        "MATCHED_NONLOCAL_LOG"
+      ]
+    },
+    "interpretation": "Four-dimensional monomial scaling, relative cubic suppression and cancellation of subtraction-scale dependence for a matched form factor.",
+    "limitations": "Actual EFT variations, loop coefficients and curvature regimes are literature-based or analytical."
+  },
+  "perturbative_metric_and_truncation": {
+    "theorems": [
+      "continuous_sign_bracket_has_root",
+      "close_metric_horizon_persists",
+      "close_metric_strictMono",
+      "cubic_exact_roots_cannot_coincide",
+      "cubic_formal_double_root_mismatch",
+      "higher_derivative_extra_pole_identity"
+    ],
+    "phases": [
+      16
+    ],
+    "assumptions": [
+      "EFT_HORIZON_C1_CONTROL"
+    ],
+    "assumptionOverrides": {
+      "cubic_exact_roots_cannot_coincide": [
+        "LOCAL_CUBIC_METRIC_COEFFICIENTS"
+      ],
+      "cubic_formal_double_root_mismatch": [
+        "LOCAL_CUBIC_METRIC_COEFFICIENTS"
+      ],
+      "higher_derivative_extra_pole_identity": [
+        "TRUNCATED_PROPAGATOR_RESUMMATION"
+      ]
+    },
+    "interpretation": "Root persistence and slope control on an explicit bracket, exact mismatch when first-order coefficients are extrapolated, and the pole sign of a resummed toy denominator.",
+    "limitations": "A zero of a coefficient need not define a regular full metric or event horizon. The metric and propagator are prescribed and their domains of control are established separately."
+  },
+  "rg_schemes_and_uv_counterexamples": {
+    "theorems": [
+      "areal_improvement_root_iff",
+      "saturating_improvement_always_root",
+      "positive_pole_responses_match_then_differ"
+    ],
+    "phases": [
+      16
+    ],
+    "assumptions": [
+      "RG_SCALE_SETTING_MODEL"
+    ],
+    "assumptionOverrides": {
+      "positive_pole_responses_match_then_differ": [
+        "POSITIVE_MOMENT_MATCH_COUNTERMODEL"
+      ]
+    },
+    "interpretation": "Different core scale prescriptions give different positive-root criteria for the same running. Positive response measures can share low-energy data and differ.",
+    "limitations": "The models are counterexamples, not a reconstruction of gravitational UV dynamics or the physical metric from an RG trajectory."
+  },
+  "quantum_spectral_and_amplitude_controls": {
+    "theorems": [
+      "odd_contact_root_iff",
+      "two_geometry_fibers_no_sharp_mass",
+      "controlled_perturbation_preserves_nonzero_amplitude"
+    ],
+    "phases": [
+      16
+    ],
+    "assumptions": [
+      "CONTACT_BOUND_MODE_DEFECT"
+    ],
+    "assumptionOverrides": {
+      "two_geometry_fibers_no_sharp_mass": [
+        "PRODUCT_GEOMETRY_MASS_SPECTRA"
+      ],
+      "controlled_perturbation_preserves_nonzero_amplitude": [
+        "UNIFORM_AMPLITUDE_REMAINDER_BOUND"
+      ]
+    },
+    "interpretation": "A conditional defect criterion for the odd spectral edge, discrete geometry labels with atomless mass, and a sufficient bound excluding an exact zero in a controlled channel.",
+    "limitations": "Bessel identities, operator domain and scattering are treated analytically. Neither the mass operator in gravity nor the needed complete gravitational amplitude bound has been constructed."
   }
 }

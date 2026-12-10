@@ -245,6 +245,46 @@
     "FREE_CHARGE_CARRIER_BUDGET": {
       "kind": "conditional kinematic model",
       "statement": "A branch-to-branch transition loses positive charge and energy equal to mean branch frequency times the lost charge. Free escaping charge carriers cost at least their positive rest energy per unit charge."
+    },
+    "CLASSICAL_ACTION_WEIGHT_INPUT": {
+      "kind": "dimensional/model input",
+      "statement": "Four-dimensional volume supplies s^4 and each curvature supplies s^-2 under the defined dilation. Physical metric applicability and variation are considered separately."
+    },
+    "MATCHED_NONLOCAL_LOG": {
+      "kind": "conditional matching model",
+      "statement": "The explicit beta times log of the physical momentum over subtraction scale is combined with the given running of the matched local coefficient."
+    },
+    "EFT_HORIZON_C1_CONTROL": {
+      "kind": "conditional local metric comparison",
+      "statement": "A continuous real areal-coordinate metric coefficient on a fixed GR horizon bracket has controlled endpoint signs and a correction with strictly small negative slope difference. A physical horizon additionally needs regular common metric behavior."
+    },
+    "LOCAL_CUBIC_METRIC_COEFFICIENTS": {
+      "kind": "truncated gravitational calculation",
+      "statement": "Use the two displayed first-order metric coefficient polynomials at fixed matching and compare perturbative horizon behavior with treating them as exact functions."
+    },
+    "TRUNCATED_PROPAGATOR_RESUMMATION": {
+      "kind": "spectral countermodel",
+      "statement": "A specific rational higher-derivative spin-two kinetic factor represents the extrapolated propagator. A negative residue follows in its exact rational interpretation."
+    },
+    "RG_SCALE_SETTING_MODEL": {
+      "kind": "phenomenological running and scale setting",
+      "statement": "Use the specified rational Newton running and separately insert an areal or core-saturating scale. The positive-root algebra is conditional on those ansatz choices."
+    },
+    "POSITIVE_MOMENT_MATCH_COUNTERMODEL": {
+      "kind": "spectral response countermodel",
+      "statement": "The two indicated positive-residue spectral responses need match only through the specified Taylor order."
+    },
+    "CONTACT_BOUND_MODE_DEFECT": {
+      "kind": "conditional spectral model",
+      "statement": "After solving the two-center contact operator problem, the odd bound mode is equivalent to an interior zero of the stated continuous strictly increasing defect. The threshold limit and reconstruction require separate analysis."
+    },
+    "PRODUCT_GEOMETRY_MASS_SPECTRA": {
+      "kind": "spectral representation countermodel",
+      "statement": "Two geometric eigensectors each carry the same atomless multiplication representation of the mass observable. No exact functional identification between mass and geometry is assumed."
+    },
+    "UNIFORM_AMPLITUDE_REMAINDER_BOUND": {
+      "kind": "conditional control of full channel",
+      "statement": "One fixed nonzero baseline complex amplitude is perturbed by a correction with norm strictly below its baseline norm. A truncated expansion alone need not supply this bound."
     }
   }
 }
