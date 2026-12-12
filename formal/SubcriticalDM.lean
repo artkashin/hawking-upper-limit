@@ -18,3 +18,5 @@ import SubcriticalDM.QuantumScaling
 import SubcriticalDM.CollectiveGravity
 import SubcriticalDM.PairSupport
 import SubcriticalDM.Recollapse
+import SubcriticalDM.PeriodicLeakage
+import SubcriticalDM.EvaporatingRays

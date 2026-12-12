@@ -123,3 +123,7 @@ states which inputs are stipulated and which outcomes follow.
 - A switched subcritical spatial field can supply timelike Fourier support. A conformally coupled massless scalar can have zero production in curved expanding spacetime. See [QED](research/54-critical-schwinger.md) and [gravity](research/55-gravitational-channels.md).
 - [Equal-mass expanding shells](research/56-pair-recollapse.md) have different fates at the same initial radius. Counting pairs does not decide the outcome.
 - [Open recurrence](research/57-open-recurrence.md) survives on two sub-band states. A short lead instead produces a spurious revival of a resonance. Summable losses can leave half the energy while violating exact recurrence every cycle.
+
+## Phases 20–21
+
+A [bound linear pulsation](research/59-gravitational-oscillations.md) has nonzero nonlinear outgoing flux in the tested matter model. In [RST collapse](research/60-self-gravitating-hawking-rays.md) a large local outward flux and positive asymptotic luminosity coexist with an outward-expanding ray that cannot be retrapped after the pulses. Neither a linear spectral gap nor strong local emission establishes permanent confinement.

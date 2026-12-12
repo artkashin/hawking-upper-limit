@@ -90,3 +90,7 @@ conclusion about all physically admissible subcritical configurations.
 ## Phases 18 and 19
 
 The external-field threshold is a stationary channel result. No independent neutral gravitational voltage, state-independent production current or universal limiting power was derived. The discharge, shell, self-similar scalar patch and two-site conversion are separate systems. None computes a renormalized four-dimensional quantum collapse cycle. The finite-band lead lacks the full massless and fragmentation continua of gravity. Convergence of the finite sections is measured on a fixed time interval. Infinite-time claims use the spectral measure or conditional inequalities.
+
+## Phases 20–21
+
+The small-amplitude current is a forced perturbative coefficient. Its numerical precision and sensitivity to a nearby radial mode are reported. The short nonlinear run checks motion and conservation without resolving a decay lifetime. The exact dilaton inequalities exclude repeated trapping only after infall and before the critical line in that model. A 4D quantum stress tensor with self-consistent metric, angular modes and a regular microscopic continuation is absent.

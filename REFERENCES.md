@@ -229,3 +229,7 @@ and radiation continua, including independently tested limitations.
 ## Phases 18 and 19
 
 [Annotated primary sources and regimes](research/58-pair-production-references.md) cover exact stationary QED, assistance, the curvature-production dispute, causal response, self-consistent discharge, classical focusing and open spectral models.
+
+## Phases 20–21
+
+[Primary sources and applicability](research/61-oscillation-and-evaporation-references.md) cover asymptotic stationarity, massive scalar modes, oscillatons, geons, mass loss, RST collapse and the quantum flux balance.

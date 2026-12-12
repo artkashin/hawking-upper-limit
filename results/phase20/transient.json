@@ -1,0 +1,42 @@
+[
+  {
+    "radius": 240,
+    "dt": 0.1,
+    "eps": 0.005,
+    "stop": 275.8,
+    "max_difference_from_linear": 5.5707540209226636e-05,
+    "max_norm_error": 3.752553823233029e-13,
+    "max_energy_error": 1.53948272463289e-08,
+    "max_difference_from_first": 0.0
+  },
+  {
+    "radius": 360,
+    "dt": 0.1,
+    "eps": 0.005,
+    "stop": 275.8,
+    "max_difference_from_linear": 5.5707540549621015e-05,
+    "max_norm_error": 1.7619239400801234e-13,
+    "max_energy_error": 1.5394901423104734e-08,
+    "max_difference_from_first": 4.031425970829616e-09
+  },
+  {
+    "radius": 240,
+    "dt": 0.05,
+    "eps": 0.005,
+    "stop": 275.8,
+    "max_difference_from_linear": 3.766531472693124e-05,
+    "max_norm_error": 7.618350394977824e-13,
+    "max_energy_error": 3.832788003643728e-09,
+    "max_difference_from_first": null
+  },
+  {
+    "radius": 240,
+    "dt": 0.05,
+    "eps": 0.0025,
+    "stop": 275.8,
+    "max_difference_from_linear": 1.398585242640138e-05,
+    "max_norm_error": 7.640554855470327e-13,
+    "max_energy_error": 1.918413927715079e-09,
+    "max_difference_from_first": null
+  }
+]

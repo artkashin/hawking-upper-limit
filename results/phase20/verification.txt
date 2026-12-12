@@ -1,0 +1,13 @@
+Phase 20 verification, from the project root
+Python 3.12.16 with requirements.txt
+OPENBLAS_NUM_THREADS=1 python -W error -m experiments.radiating_modes
+Generated checks.json, transient.json and harmonics.png.
+OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
+139 tests passed, including 6 Phase 20 and 8 Phase 21 tests.
+
+Lean 4.19.0 with the existing Mathlib revision in formal/lake-manifest.json
+cd formal && python3 scripts/verify.py
+302 authored theorems and 396 theorem declarations verified.
+7 new Phase 20 and 9 new Phase 21 authored theorems.
+Foundational axioms used only Classical.choice, Quot.sound and propext.
+The existing Phase 17 style warning is nonfatal. No new physical axioms.

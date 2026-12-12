@@ -14,3 +14,7 @@
 - [Static external-field QED](research/54-critical-schwinger.md) distinguishes a voltage support condition from the exponential suppression of uniform-field production.
 - [Spherical gravity](research/56-pair-recollapse.md) requires time-oriented expansion signs to diagnose future trapping. The conserved total mass need not stay within a fixed radius.
 - [Conditional mathematics](research/57-open-recurrence.md) separates recurrence of a bound superposition, survival of one eigenstate, and irreversible fractional losses.
+
+## Phases 20–21
+
+Under monotone energy loss an exactly periodic energy is constant. A continuous positive frequency spacing eventually crosses any finite spectral edge. A transition also requires nonzero coupling. In a regular spherical congruence, exactly parallel null dust has zero contraction with the outgoing null tangent twice. See [the oscillation test](research/59-gravitational-oscillations.md) and [the focusing test](research/60-self-gravitating-hawking-rays.md) for precise assumptions.

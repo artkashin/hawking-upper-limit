@@ -75,3 +75,7 @@ and the [physical assessment](research/52-collective-gravity-assessment.md).
 - Stationary external-field calculations use stable scattering continua, time and planar translations, a prescribed source, vacuum incidence and open boundaries. Temporal pulses, a static gravitational ground state and an evolving cosmological in-state are distinct preparations.
 - The discharge benchmark uses a driven free boson equivalent to massless QED in 1+1 dimensions. The classical shell and scalar data are prepared independently. Their connection to an evaporating object is unproved.
 - The lead spectrum, two-site configurations and links are specified. The leakage ledger requires nonnegative irreversible fractions without replenishment. See the [formal labels](formal/assumption-inventory.json).
+
+## Phases 20–21
+
+The Schrödinger–Poisson calculation assumes a massive nonrelativistic complex field, conserved norm, a weak Newtonian potential and small radial perturbations. The discrete outgoing boundary approximates a Coulomb exterior. The RST calculation fixes conformal matter, a specific dilaton counterterm, an incoming vacuum apart from the forming pulses, and a regular branch before terminal matching. The 4D exterior luminosity is prescribed separately. No equivalence between these theories is assumed.

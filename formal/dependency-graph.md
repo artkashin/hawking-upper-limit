@@ -459,3 +459,40 @@ The inventory retains the standard Lean foundational dependencies for each theor
 - `finite_cycle_bounds` ← no named project theorem · Model labels `CYCLE_ESCAPE`
 - `one_escape_strict_loss` ← no named project theorem · Model labels `CYCLE_ESCAPE`
 - `telescoping_retention` ← no named project theorem · Model labels `CYCLE_ESCAPE`
+
+## Phase20_Periodic_Budget
+
+- `cycle_excludes_each_loss` ← no named project theorem · Model labels `PERIODIC_BUDGET`
+- `periodic_budget_constant` ← no named project theorem · Model labels `PERIODIC_BUDGET`
+
+## Phase20_Sharp_Rest_Energy
+
+- `beats_require_rest_energy_variance` ← no named project theorem · Model labels `SHARP_REST_ENERGY`
+
+## Phase20_Harmonic_Support
+
+- `harmonic_support_scale_invariant` ← no named project theorem · Model labels `HARMONIC_SUPPORT`
+- `open_harmonic_flux_needs_drive` ← `dispersion_propagating_iff`, `driven_flux_positive_iff` · Model labels `HARMONIC_SUPPORT`
+- `some_harmonic_crosses` ← no named project theorem · Model labels `HARMONIC_SUPPORT`
+
+## Phase20_Cycle_Escape
+
+- `current_balance_no_period` ← `one_escape_strict_loss` · Model labels `CYCLE_ESCAPE`
+
+## Phase21_Crossing_Ledger
+
+- `crossing_fraction` ← no named project theorem · Model labels `CROSSING_LEDGER`
+- `no_double_counted_horizon` ← no named project theorem · Model labels `CROSSING_LEDGER`
+- `recoil_radiation_compactness` ← no named project theorem · Model labels `CROSSING_LEDGER`
+
+## Phase21_Rst_Branch
+
+- `rst_no_retrapping` ← no named project theorem · Model labels `RST_BRANCH`
+- `rst_postpulse_marginal` ← no named project theorem · Model labels `RST_BRANCH`
+- `rst_regular_horizon_shrinks` ← no named project theorem · Model labels `RST_BRANCH`
+- `rst_trapped_signs` ← no named project theorem · Model labels `RST_BRANCH`
+
+## Phase21_Rst_Flux
+
+- `rst_flux_positive` ← no named project theorem · Model labels `RST_FLUX`
+- `rst_terminal_balance` ← no named project theorem · Model labels `RST_FLUX`

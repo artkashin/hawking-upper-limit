@@ -63,3 +63,7 @@ from the same dynamics. See the [Phase 17 assessment](research/52-collective-gra
 ## Phases 18 and 19
 
 Can a causal, renormalized production stress tensor in a specified isolated collapse state prepare bound returning products? Which observable would distinguish recurring trapping from a stationary dressed state? Does any microscopic neutral theory preserve localization against all dressed daughter and fragmentation channels and independently change that property at a finite invariant mass?
+
+## Phases 20–21
+
+Can an open relativistic branch suppress every nonlinear overlap, including nonspherical and quantum channels? Can a regular collapse state generate sufficient counterstreaming stress or shear for renewed future trapping before any irreversible escape in four dimensions? A proposed bounce must give a causal continuation, an observable cycle and an independently derived activation mass.

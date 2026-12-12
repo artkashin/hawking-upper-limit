@@ -273,3 +273,9 @@ on-shell coupling within a physically admissible dressed channel space.
 2. [Return after production](research/57-open-recurrence.md) requires more than efficient reabsorption. At fixed energy the number of pairs does not determine compactness. Bound shells can return, while outward null shells can escape. An open Hamiltonian admits persistent oscillations on two localized levels. A resonance or a single dark vector does not by itself give those oscillations. Even a positive limiting energy need not imply exact recurrence.
 
 The common missing result is a dynamically accessible localized sector of one neutral gravitational theory with demonstrably zero inclusive escape, and an independently derived upper edge. Neither route currently explains that edge. Sub-Planckian behavior remains open.
+
+## Phases 20–21 · Can continuous internal motion replace a decay prohibition?
+
+[Phase 20](research/59-gravitational-oscillations.md) derives two localized linear modes in a self-gravitating Newtonian scalar model. The first opens an outgoing channel at the third harmonic, the second at the second harmonic. Both have nonzero numerical overlap. The mass scaling of this family preserves the harmonic signs. No persistent, isolated, radiatively protected branch is established.
+
+[Phase 21](research/60-self-gravitating-hawking-rays.md) disproves recurrent outward-ray trapping in the post-infall regular branch of the soluble RST evaporation model. The marginal dilaton shrinks and the asymptotic flux stays positive. In a separate four-dimensional comparison the original power equality at 0.00644 Planck masses is inconsistent with a fixed source over one crossing time. The exterior radial null-dust control supplies no self-focusing of parallel rays. These results rule out the proposed inference from luminosity alone. They do not determine the microscopic four-dimensional endpoint.

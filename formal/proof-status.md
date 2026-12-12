@@ -131,3 +131,16 @@ is postulated globally.
 The formal audit covers all declarations under the project namespace.
 No physical axioms are added. The new groups and their limitations are in
 [theorem topics](theorem-topics.json) and the [dependency graph](dependency-graph.md).
+
+## Phases 20 and 21
+
+| Kernel-verified implications | Inputs outside Lean |
+|---|---|
+| A monotone periodic real energy is constant. Two nonnegative integrated losses vanish on exact return. A positive fractional loss forbids return in that cycle. | The actual energy, positivity and meaning of each cut or return are physical inputs. |
+| Positive two-level variance, existence of a harmonic above a finite edge, invariance of harmonic signs under positive rescaling and a driven flux criterion | No numerical eigenvalue, radiation coefficient or full spectral classification is proved. The driven-wave criterion reuses Phase 11 and differs from the computed Schrödinger current. |
+| Dimensionless crossing identity, recoil-limited compactness estimate and the separate total-energy exterior bound | Hawking coefficients, individual recoil hypothesis and enclosed-energy assumption. |
+| RST marginal zero, trapped signs, outward sign persistence, decreasing horizon excess, positive flux and terminal energy identity | The model equations, state, coordinate map, anomaly and proposed terminal matching are analytical inputs. The sign result assumes the regular branch after the last infall. |
+
+No new physical axiom or placeholder was introduced. The audit regenerates
+the [inventory](theorem-inventory.json), [graph](dependency-graph.md) and
+[axiom report](proof-axioms.txt).

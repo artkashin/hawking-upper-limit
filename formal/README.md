@@ -135,3 +135,11 @@ adds twelve on energy, trapping, escape rows and cumulative leakage.
 The [scope table](proof-status.md) separates these results from field and
 gravity calculations. The current inventory contains 286 authored theorems
 and 379 audited theorem declarations.
+
+## Phases 20 and 21
+
+[PeriodicLeakage](SubcriticalDM/PeriodicLeakage.lean) adds seven theorems.
+[EvaporatingRays](SubcriticalDM/EvaporatingRays.lean) adds nine.
+The full inventory now contains 302 authored theorems and 396 audited
+declarations. See [proof status](proof-status.md) for the analytical and
+numerical inputs outside the kernel.

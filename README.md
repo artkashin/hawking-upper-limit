@@ -220,3 +220,24 @@ From the repository root with the pinned Python dependencies and the
     OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
     cd formal
     python3 scripts/verify.py
+
+## Phases 20 and 21 · Persistent motion and repeated trapping
+
+| Investigation | Main test | Results |
+|---|---|---|
+| [Phase 20](research/59-gravitational-oscillations.md) · [#3](https://github.com/artkashin/hawking-upper-limit/issues/3) | Compute the self-consistent radial modes and solve for their first outgoing harmonics | [Harmonics](results/phase20/harmonics.png) · [Checks](results/phase20/checks.json) · [Verification](results/phase20/verification.txt) |
+| [Phase 21](research/60-self-gravitating-hawking-rays.md) · [#4](https://github.com/artkashin/hawking-upper-limit/issues/4) | Test repeated trapping in coupled semiclassical dilaton gravity and audit the separate 4D energy argument | [Rays](results/phase21/rays.png) · [4D control](results/phase21/exterior.png) · [Verification](results/phase21/verification.txt) |
+
+The two perturbed soliton modes have outgoing nonlinear harmonics.
+In the soluble evaporation model an outward-expanding ray cannot become
+future trapped again after the last infall. The microscopic 4D question
+remains open. [Primary literature](research/61-oscillation-and-evaporation-references.md)
+and [Lean scope](formal/proof-status.md) separate the different levels of evidence.
+
+Reproduce from the root with the pinned environment and checked-in Phase 4 table.
+
+    OPENBLAS_NUM_THREADS=1 python -m experiments.radiating_modes
+    OPENBLAS_NUM_THREADS=1 python -m experiments.evaporating_rays
+    OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
+    cd formal
+    python3 scripts/verify.py

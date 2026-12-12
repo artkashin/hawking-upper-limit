@@ -1303,5 +1303,105 @@
     ],
     "interpretation": "Strict loss, exponential bound, divergent loss sum and positive telescoping retention.",
     "limitations": "Provides no microscopic cycle, rate or time parametrization."
+  },
+  "phase20_periodic_budget": {
+    "theorems": [
+      "periodic_budget_constant",
+      "cycle_excludes_each_loss"
+    ],
+    "phases": [
+      20
+    ],
+    "assumptions": [
+      "PERIODIC_BUDGET"
+    ],
+    "interpretation": "A periodic monotone function is constant. Each nonnegative integrated loss vanishes on a returning cycle.",
+    "limitations": "No positivity theorem for local quantum stress."
+  },
+  "phase20_sharp_rest_energy": {
+    "theorems": [
+      "beats_require_rest_energy_variance"
+    ],
+    "phases": [
+      20
+    ],
+    "assumptions": [
+      "SHARP_REST_ENERGY"
+    ],
+    "interpretation": "Positive energy variance for a two-level beat.",
+    "limitations": "No superselection or full gravitational mass operator."
+  },
+  "phase20_harmonic_support": {
+    "theorems": [
+      "some_harmonic_crosses",
+      "harmonic_support_scale_invariant",
+      "open_harmonic_flux_needs_drive"
+    ],
+    "phases": [
+      20
+    ],
+    "assumptions": [
+      "HARMONIC_SUPPORT"
+    ],
+    "interpretation": "Support eventually opens, scaling preserves signs and one driven channel needs a nonzero coupling.",
+    "limitations": "No computed overlap or PDE solution in Lean."
+  },
+  "phase20_cycle_escape": {
+    "theorems": [
+      "current_balance_no_period"
+    ],
+    "phases": [
+      20
+    ],
+    "assumptions": [
+      "CYCLE_ESCAPE"
+    ],
+    "interpretation": "One positive leak prevents exact return in that cycle.",
+    "limitations": "No sign assertion on signed finite-radius currents."
+  },
+  "phase21_crossing_ledger": {
+    "theorems": [
+      "crossing_fraction",
+      "recoil_radiation_compactness",
+      "no_double_counted_horizon"
+    ],
+    "phases": [
+      21
+    ],
+    "assumptions": [
+      "CROSSING_LEDGER"
+    ],
+    "interpretation": "Crossing ratio and separate single-photon and total-budget compactness bounds.",
+    "limitations": "No local production density or quantum trapping criterion."
+  },
+  "phase21_rst_branch": {
+    "theorems": [
+      "rst_postpulse_marginal",
+      "rst_no_retrapping",
+      "rst_trapped_signs",
+      "rst_regular_horizon_shrinks"
+    ],
+    "phases": [
+      21
+    ],
+    "assumptions": [
+      "RST_BRANCH"
+    ],
+    "interpretation": "Marginal sign, no outward-to-trapped sign reversal, trapped strip and decreasing marginal field function.",
+    "limitations": "No global causal extension or four-dimensional lift."
+  },
+  "phase21_rst_flux": {
+    "theorems": [
+      "rst_flux_positive",
+      "rst_terminal_balance"
+    ],
+    "phases": [
+      21
+    ],
+    "assumptions": [
+      "RST_FLUX"
+    ],
+    "interpretation": "Strict outgoing flux before endpoint and the conditional terminal energy identity.",
+    "limitations": "No derivation of the state or terminal matching in Lean."
   }
 }

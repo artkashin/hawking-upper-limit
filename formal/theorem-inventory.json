@@ -1,6 +1,6 @@
 {
-  "authoredTheoremCount": 286,
-  "auditedTheoremDeclarations": 379,
+  "authoredTheoremCount": 302,
+  "auditedTheoremDeclarations": 396,
   "globalPhysicalAxioms": [],
   "theorems": {
     "SubcriticalDM.absorbed_energy_can_reactivate": {
@@ -391,6 +391,27 @@
       "directProjectReferences": [
         "SubcriticalDM.balancedSupport"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.beats_require_rest_energy_variance": {
+      "statement": "∀ {p a b : ℝ}, 0 < p → p < 1 → a ≠ b → 0 < p * a ^ 2 + (1 - p) * b ^ 2 - (p * a + (1 - p) * b) ^ 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase20_sharp_rest_energy",
+      "phaseSources": [
+        20
+      ],
+      "physicalInterpretation": "Positive energy variance for a two-level beat.",
+      "modelAssumptionIds": [
+        "SHARP_REST_ENERGY"
+      ],
+      "limitations": "No superselection or full gravitational mass operator.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -1276,6 +1297,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.crossing_fraction": {
+      "statement": "∀ {x : ℝ}, 0 < x → 1 / (15360 * Real.pi * x ^ 2) * (2 * x) / x = 1 / (7680 * Real.pi * x ^ 2)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase21_crossing_ledger",
+      "phaseSources": [
+        21
+      ],
+      "physicalInterpretation": "Crossing ratio and separate single-photon and total-budget compactness bounds.",
+      "modelAssumptionIds": [
+        "CROSSING_LEDGER"
+      ],
+      "limitations": "No local production density or quantum trapping criterion.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.cubic_exact_roots_cannot_coincide": {
       "statement": "∀ {x e : ℝ}, x ≠ 0 → e ≠ 0 → ¬(SubcriticalDM.cubicLapse x e = 0 ∧ SubcriticalDM.cubicRadial x e = 0)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1351,6 +1393,31 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.current_balance_no_period": {
+      "statement": "∀ {E f : ℝ}, 0 < E → 0 < f → E * (1 - f) ≠ E",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase20_cycle_escape",
+      "phaseSources": [
+        20
+      ],
+      "physicalInterpretation": "One positive leak prevents exact return in that cycle.",
+      "modelAssumptionIds": [
+        "CYCLE_ESCAPE"
+      ],
+      "limitations": "No sign assertion on signed finite-radius currents.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.one_escape_strict_loss"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.one_escape_strict_loss"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.curvature_boundary_iff": {
       "statement": "∀ {x : ℝ}, 0 < x → (1 ≤ (x ^ 4)⁻¹ ↔ x ≤ 1)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1364,6 +1431,27 @@
       "physicalInterpretation": "Special-relativistic boost and invariant collision examples, the normalized Schwarzschild curvature crossing, and positive rates or collective energy compatible with finite caps.",
       "modelAssumptionIds": [],
       "limitations": "No maximum collision energy, trapped-surface solution, collective amplitude, or curvature-to-coupling law is derived. The collective energy ledger is kinematic.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.cycle_excludes_each_loss": {
+      "statement": "∀ {E news matter : ℝ}, 0 ≤ news → 0 ≤ matter → E = E - news - matter → news = 0 ∧ matter = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase20_periodic_budget",
+      "phaseSources": [
+        20
+      ],
+      "physicalInterpretation": "A periodic monotone function is constant. Each nonnegative integrated loss vanishes on a returning cycle.",
+      "modelAssumptionIds": [
+        "PERIODIC_BUDGET"
+      ],
+      "limitations": "No positivity theorem for local quantum stress.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [
@@ -3116,6 +3204,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.harmonic_support_scale_invariant": {
+      "statement": "∀ {s : ℝ}, 0 < s → ∀ (e ω : ℝ) (n : ℕ), 0 < s ^ 2 * e + ↑n * (s ^ 2 * ω) ↔ 0 < e + ↑n * ω",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase20_harmonic_support",
+      "phaseSources": [
+        20
+      ],
+      "physicalInterpretation": "Support eventually opens, scaling preserves signs and one driven channel needs a nonzero coupling.",
+      "modelAssumptionIds": [
+        "HARMONIC_SUPPORT"
+      ],
+      "limitations": "No computed overlap or PDE solution in Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.hawking_action_identity": {
       "statement": "∀ {G M c : ℝ}, c ≠ 0 → SubcriticalDM.restEnergy M c * SubcriticalDM.hawkingTime G M c = 4 * G * M ^ 2 / c",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -4113,6 +4222,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.no_double_counted_horizon": {
+      "statement": "∀ {M R shell core : ℝ}, 0 < M → 2 * M < R → core + shell ≤ M → 2 * (core + shell) / R < 1",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase21_crossing_ledger",
+      "phaseSources": [
+        21
+      ],
+      "physicalInterpretation": "Crossing ratio and separate single-photon and total-budget compactness bounds.",
+      "modelAssumptionIds": [
+        "CROSSING_LEDGER"
+      ],
+      "limitations": "No local production density or quantum trapping criterion.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.no_flux_mode_at_massive_threshold": {
       "statement": "∀ {μ : ℝ}, 0 < μ → ¬SubcriticalDM.PropagatingMode μ μ",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -4364,6 +4494,36 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.open_harmonic_flux_needs_drive": {
+      "statement": "∀ {A μ ω : ℝ}, 0 ≤ μ → μ < ω → (0 < SubcriticalDM.drivenFlux A μ ω ↔ A ≠ 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase20_harmonic_support",
+      "phaseSources": [
+        20
+      ],
+      "physicalInterpretation": "Support eventually opens, scaling preserves signs and one driven channel needs a nonzero coupling.",
+      "modelAssumptionIds": [
+        "HARMONIC_SUPPORT"
+      ],
+      "limitations": "No computed overlap or PDE solution in Lean.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.dispersion_propagating_iff",
+        "SubcriticalDM.driven_flux_positive_iff"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.PropagatingMode",
+        "SubcriticalDM.dispersion_propagating_iff",
+        "SubcriticalDM.drivenFlux",
+        "SubcriticalDM.drivenFlux._proof_1",
+        "SubcriticalDM.driven_flux_positive_iff"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.opening_after_frequency_change": {
       "statement": "∀ {μ before after : ℝ},\n  0 ≤ μ →\n    0 < before →\n      before ≤ μ →\n        μ < after →\n          ¬SubcriticalDM.ConfigurationReach (SubcriticalDM.WaveguideStep μ before) false true ∧\n            SubcriticalDM.ConfigurationReach (SubcriticalDM.WaveguideStep μ after) false true",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -4517,6 +4677,27 @@
         "SubcriticalDM.extraChannelRate",
         "SubcriticalDM.pairOnlyRate"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.periodic_budget_constant": {
+      "statement": "∀ {E : ℝ → ℝ} {T : ℝ}, 0 < T → Function.Periodic E T → Antitone E → ∀ {x y : ℝ}, x ≤ y → E x = E y",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase20_periodic_budget",
+      "phaseSources": [
+        20
+      ],
+      "physicalInterpretation": "A periodic monotone function is constant. Each nonnegative integrated loss vanishes on a returning cycle.",
+      "modelAssumptionIds": [
+        "PERIODIC_BUDGET"
+      ],
+      "limitations": "No positivity theorem for local quantum stress.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -5600,6 +5781,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.recoil_radiation_compactness": {
+      "statement": "∀ {M R e : ℝ}, 0 < M → 2 * M ≤ R → 2 * e ≤ M → 2 * e / R ≤ 1 / 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase21_crossing_ledger",
+      "phaseSources": [
+        21
+      ],
+      "physicalInterpretation": "Crossing ratio and separate single-photon and total-budget compactness bounds.",
+      "modelAssumptionIds": [
+        "CROSSING_LEDGER"
+      ],
+      "limitations": "No local production density or quantum trapping criterion.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.recoil_zero_daughter": {
       "statement": "∀ {M c e p : ℝ},\n  0 < M →\n    0 < c → SubcriticalDM.OnShellDaughter M 0 c e p → p * c = e → e = SubcriticalDM.restEnergy M c / 2",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -5891,6 +6093,132 @@
       "directProjectReferences": [
         "SubcriticalDM.rootMoment"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.rst_flux_positive": {
+      "statement": "∀ {a q : ℝ}, 0 < a → 0 < q → q < 1 → 0 < a * (1 - q ^ 2)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase21_rst_flux",
+      "phaseSources": [
+        21
+      ],
+      "physicalInterpretation": "Strict outgoing flux before endpoint and the conditional terminal energy identity.",
+      "modelAssumptionIds": [
+        "RST_FLUX"
+      ],
+      "limitations": "No derivation of the state or terminal matching in Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.rst_no_retrapping": {
+      "statement": "∀ {a X Y k : ℝ}, 0 < a → 0 < X → X < Y → 0 ≤ X * k - a → 0 < Y * k - a",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase21_rst_branch",
+      "phaseSources": [
+        21
+      ],
+      "physicalInterpretation": "Marginal sign, no outward-to-trapped sign reversal, trapped strip and decreasing marginal field function.",
+      "modelAssumptionIds": [
+        "RST_BRANCH"
+      ],
+      "limitations": "No global causal extension or four-dimensional lift.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.rst_postpulse_marginal": {
+      "statement": "∀ {B a A : ℝ}, a < A → ((B - a) / (A - a) = 0 ↔ B = a)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase21_rst_branch",
+      "phaseSources": [
+        21
+      ],
+      "physicalInterpretation": "Marginal sign, no outward-to-trapped sign reversal, trapped strip and decreasing marginal field function.",
+      "modelAssumptionIds": [
+        "RST_BRANCH"
+      ],
+      "limitations": "No global causal extension or four-dimensional lift.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.rst_regular_horizon_shrinks": {
+      "statement": "∀ {a x y m : ℝ}, 0 < a → x < y → m - a * y < m - a * x",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase21_rst_branch",
+      "phaseSources": [
+        21
+      ],
+      "physicalInterpretation": "Marginal sign, no outward-to-trapped sign reversal, trapped strip and decreasing marginal field function.",
+      "modelAssumptionIds": [
+        "RST_BRANCH"
+      ],
+      "limitations": "No global causal extension or four-dimensional lift.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.rst_terminal_balance": {
+      "statement": "∀ {a q m : ℝ}, 0 < a → q < 1 → m < a * (m / a + 1 - q) ∧ a * (m / a + 1 - q) - a * (1 - q) = m",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase21_rst_flux",
+      "phaseSources": [
+        21
+      ],
+      "physicalInterpretation": "Strict outgoing flux before endpoint and the conditional terminal energy identity.",
+      "modelAssumptionIds": [
+        "RST_FLUX"
+      ],
+      "limitations": "No derivation of the state or terminal matching in Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.rst_trapped_signs": {
+      "statement": "∀ {B a A q : ℝ}, a < A → B < a → a * q < B → (B - a) / (A - a) < 0 ∧ (-B + a * q) / (A - a) < 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase21_rst_branch",
+      "phaseSources": [
+        21
+      ],
+      "physicalInterpretation": "Marginal sign, no outward-to-trapped sign reversal, trapped strip and decreasing marginal field function.",
+      "modelAssumptionIds": [
+        "RST_BRANCH"
+      ],
+      "limitations": "No global causal extension or four-dimensional lift.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -6480,6 +6808,27 @@
         "LEADING_SOFT_FACTORIZATION"
       ],
       "limitations": "The full Cayley unitary derivation and physical soft theorem are analytical or literature results. The scattering input does not establish a microscopic Hamiltonian, crossing or an inclusive gravitational rate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.some_harmonic_crosses": {
+      "statement": "∀ {gap ω : ℝ}, 0 ≤ gap → 0 < ω → ∃ n, 0 < n ∧ gap < ↑n * ω",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase20_harmonic_support",
+      "phaseSources": [
+        20
+      ],
+      "physicalInterpretation": "Support eventually opens, scaling preserves signs and one driven channel needs a nonzero coupling.",
+      "modelAssumptionIds": [
+        "HARMONIC_SUPPORT"
+      ],
+      "limitations": "No computed overlap or PDE solution in Lean.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [

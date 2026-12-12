@@ -337,6 +337,30 @@
     "CYCLE_ESCAPE": {
       "kind": "irreversible loss ledger",
       "statement": "Cycle fractions count only irreversible nonnegative escape with no replenishment."
+    },
+    "PERIODIC_BUDGET": {
+      "kind": "conditional model",
+      "statement": "Monotone remaining energy on the full real line, or nonnegative integrated losses with a periodic budget."
+    },
+    "SHARP_REST_ENERGY": {
+      "kind": "conditional model",
+      "statement": "Two sharp rest energies have distinct values and both probabilities are strictly positive."
+    },
+    "HARMONIC_SUPPORT": {
+      "kind": "conditional model",
+      "statement": "Equally spaced harmonics, quadratic scaling of the energies and a separate massive driven-wave flux law."
+    },
+    "CROSSING_LEDGER": {
+      "kind": "conditional model",
+      "statement": "Dimensionless stationary blackbody power or specified spherical budget and individual recoil inequality."
+    },
+    "RST_BRANCH": {
+      "kind": "conditional model",
+      "statement": "Post-pulse dilaton variables in the regular weak branch, fixed positive anomaly coefficient, no new incoming momentum."
+    },
+    "RST_FLUX": {
+      "kind": "conditional model",
+      "statement": "Specified asymptotic vacuum flux and terminal formulas with positive anomaly coefficient."
     }
   }
 }
