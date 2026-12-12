@@ -1,0 +1,51 @@
+Phase 3 scalar endpoint controls; uncalibrated Wilson coefficients.
+     M/m_Pl=0.918934222; m_R/m_Pl=0.35; m_R=7.617520 micrograms.
+PRODUCTION  leading widths in E_Pl; physical four-momentum thresholds
+     M/m_Pl     Gamma(RR)     Gamma(RR chi chi)     Gamma(chi chi)     B_R
+      0.650000   0.00000e+00           0.00000e+00       2.20368e-04  0.000000
+      0.700000   0.00000e+00           0.00000e+00       2.04628e-04  0.000000
+      0.700100   6.14751e-06           3.26065e-26       2.04599e-04  0.029170
+      0.710000   5.99837e-05           3.15731e-17       2.01746e-04  0.229182
+      0.800000   1.54101e-04           7.60786e-13       1.79049e-04  0.462557
+      0.918934   1.79532e-04           1.89434e-11       1.55876e-04  0.535266
+      1.100000   1.78575e-04           1.91830e-10       1.30218e-04  0.578301
+      1.400000   1.57523e-04           1.41539e-09       1.02314e-04  0.606239
+     two-body R: E/E_Pl=0.459467111  p/(m_Pl c)=0.297674363  p/(m_R c)=0.850498179
+     four-body mean individual R energy/E_Pl=0.384873025
+       0.3500000 – 0.3591223: 0.099128194
+       0.3591223 – 0.3682445: 0.153615185
+       0.3682445 – 0.3773668: 0.163198107
+       0.3773668 – 0.3864890: 0.153973017
+       0.3864890 – 0.3956113: 0.134213372
+       0.3956113 – 0.4047336: 0.108786565
+       0.4047336 – 0.4138558: 0.081328249
+       0.4138558 – 0.4229781: 0.054845712
+       0.4229781 – 0.4321003: 0.031889991
+       0.4321003 – 0.4412226: 0.014553772
+       0.4412226 – 0.4503449: 0.004132891
+       0.4503449 – 0.4594671: 0.000334943
+     removing both production vertices gives B_R=0 above the threshold
+PHASE SPACE  labelled invariant volume; numerical and analytic controls
+     massless Phi_4(1)=1.3296564303e-07; analytic=1.3296564303e-07
+     benchmark Phi_4=5.5704877791e-10; 32/96 relative difference=2.22e-15
+     near-threshold slope of Phi_4 vs excess energy=4.4999277
+SURVIVAL  same light-channel vertex; explicit parity-breaking mixing
+     width at 90% survival after 13.8 Gyr = 1.592430919e-34 eV
+     mixing magnitude at this boundary = 5.645399899e-30 radians
+     corresponding off-diagonal mass squared = 4.075640595e-30 E_Pl^2
+     B_R >= 0.5 at theta=0 requires |y| <= 0.128784474 E_Pl
+     theta           Gamma_R[eV]      t_proper[s]    B_R at birth   expected R after age
+      0.00000e+00    0.000000e+00            inf    0.53526561          1.07053121
+      5.64540e-31    1.592431e-36   4.133378e+20    0.53526561          1.06940389
+      5.64540e-30    1.592431e-34   4.133378e+18    0.53526561         0.963478089
+      5.64540e-29    1.592431e-32   4.133378e+16    0.53526561      2.84348065e-05
+      1.00000e-12    4.996561e+00   1.317330e-16    0.53526561             <1e-300
+      1.00000e-02    4.996394e+20   1.317374e-36    0.53511633             <1e-300
+PARITY CONTROL  adding a lighter odd state keeps the symmetry intact
+     m_Q=0.30 m_Pl: Gamma(R -> Q chi)=6.032111546e-06 E_Pl
+     m_Q=0.40 m_Pl: the same channel is kinematically closed
+QTPEP  bright channel stays positive with either postulated clock
+     tau/t_Pl=1   whole energy P/P_Pl=0.91893422  pair excess P/P_Pl=0.21893422  whole-event veto=True
+     tau/t_Pl=10  whole energy P/P_Pl=0.09189342  pair excess P/P_Pl=0.02189342  whole-event veto=False
+     neither clock is a necessary duration in this EFT
+All Phase 3 numerical checks passed.
