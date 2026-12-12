@@ -1,0 +1,42 @@
+GEOMETRY  flat FLRW pulse with a_in=1, a_out=2, conformal scalar coupling
+     pulse units E0=1e-3 E_Pl; decay couplings reduced by 1e-3 in E0 units
+     B_R=0.53526561; total parent width/E0=3.35407987e-10
+     tau E0     log10(n_B/E0^3)  log10(n_R/E0^3)  sec/direct R       <E_R> direct, secondary/E0   K^1/4/E_Pl
+       0.25          -3.5156067       -4.3444856    7.2190e+00      0.610748   0.619778      3.2718e-03
+       0.40          -3.9600317       -4.4980925    3.6954e+00      0.534830   0.562548      2.0449e-03
+       1.00          -5.8058762       -5.1599854    2.4194e-01      0.432389   0.498478      8.1796e-04
+       3.00         -11.5455636       -7.4972710    9.5787e-05      0.375565   0.470671      2.7265e-04
+      10.00         -29.9141634      -14.9959827    1.2925e-15      0.356563   0.462565      8.1796e-05
+      40.00        -106.0540446      -44.5779507    3.5769e-62      0.351529   0.460220      2.0449e-05
+     secondary means 2 B_R n_B in the weak-coupling, late-decay limit
+CHECKS  independent mode integration and negative controls
+     mass=0.350000 tau=0.40 k=0.0  occupancy=1.08481735e-01  ODE relative error=5.71e-11
+     mass=0.350000 tau=1.00 k=0.6  occupancy=3.36722055e-03  ODE relative error=1.84e-11
+     mass=0.350000 tau=0.70 k=1.2  occupancy=2.86776808e-04  ODE relative error=3.19e-10
+     mass=0.918934 tau=0.40 k=0.0  occupancy=5.22306038e-02  ODE relative error=8.86e-12
+     mass=0.918934 tau=1.00 k=0.6  occupancy=8.71897557e-04  ODE relative error=1.72e-10
+     mass=0.918934 tau=0.70 k=1.2  occupancy=7.85280961e-04  ODE relative error=1.26e-10
+     constant scale and massless conformal controls are exactly zero
+HAWKING  cumulative number above cutoff M0, using A=1e-6
+     columns are log10 counts per black hole in Planck units
+     species   M0/m_Pl  finite l<=0 cap   finite l<=30 cap     ray estimate    conditional angular cap
+     R             10         -34.34036           -31.35763        -32.01916              -31.76849
+     R             30        -110.27158          -107.28885       -107.01529             -106.78739
+     R            100        -377.16761          -374.18489       -372.87240             -372.64579
+     B             10         -96.86184           -93.87911        -93.71997              -93.49136
+     B             30        -296.98951          -294.00678       -292.90083             -292.67426
+     B            100        -998.57945          -995.59673       -993.44764             -993.22072
+     B at M0=10 would need at least order 10^96.86 saturated angular weight to reach a finite-sector cap of one
+     rescaling m_B by 1e-3 changes the s-wave cap at M0=10 to log10=7.75013
+WAVE SCATTERING  Schwarzschild M=10 m_Pl, omega=m+T_H
+     species   lcrit(ray)   l      Gamma_l       change on refinement
+     R          14.31326   0  1.000000e+00      1.99e-10
+     R          14.31326  13  9.990096e-01      9.78e-08
+     R          14.31326  14  1.627184e-01      7.63e-07
+     R          14.31326  16  4.106802e-09      1.03e-06
+     B          37.07367   0  1.000000e+00      1.21e-09
+     B          37.07367  36  9.933801e-01         2e-08
+     B          37.07367  37  2.278717e-02      1.18e-06
+     B          37.07367  39  4.406800e-10      1.46e-06
+     the selected wave transmissions are a check on the ray comparison, not an all-mode sum
+All Phase 4 numerical checks passed.
