@@ -1,0 +1,45 @@
+ENERGY-CONSERVING SCATTERING  all energies in E_Pl
+     Schur certificates at E=0: 0.918253220 0.918934222 0.918253220
+     B reference=0.918934222248; RR threshold=0.700
+     matched B widths to RR, chi chi: 1.795323400e-04 1.558756278e-04
+     E                     full RR      direct RR      no B->chi chi RR
+     0.690000000000     0.00000e+00    0.00000e+00          0.00000e+00
+     0.700000000000     0.00000e+00    0.00000e+00          0.00000e+00
+     0.700100000000     2.58716e-08    2.61184e-08          2.58716e-08
+     0.850000000000     3.42722e-04    3.52797e-04          3.42727e-04
+     0.915000000000     2.63624e-02    4.02533e-02          2.64180e-02
+     0.917861948369     1.12133e-03    7.66273e-02          1.77019e-28
+     0.918934222248     2.17591e-01    1.01804e-01          2.44242e-01
+     0.921000000000     2.26816e-01    1.85736e-01          2.29688e-01
+     0.924000000000     4.26053e-01    3.32612e-01          4.28884e-01
+     0.940000000000     1.66131e-02    1.46956e-02          1.66131e-02
+     largest tested unitarity error: 1.11e-15
+     analytic isolated zero in the no-loss control at 0.917861948369
+     with radiation restored, its imaginary numerator part becomes 1.904068306e-06
+     nonzero probabilities at nearby energies prevent a finite packet from vanishing
+     at B mass: C-path square=0.00529453, B-path square=0.21796407, interference=-0.00566796
+     at zero bare mixing, the B-path square is still 0.03105437
+PACKETS  exact compact support and energy match per open channel
+     packet                 support                P(RR), full/direct/no loss       mean individual p_R
+     below threshold      [0.64000000, 0.69000000]  0.0000e+00  0.0000e+00  0.0000e+00   closed
+     crosses threshold    [0.69600000, 0.70500000]  6.2991e-08  6.3597e-08  6.2991e-08   0.02537216
+     around dip           [0.91783695, 0.91788695]  1.1369e-03  7.6628e-02  1.7136e-05   0.29684635
+     around B mass        [0.91843422, 0.91943422]  2.1734e-01  1.0196e-01  2.4904e-01   0.29766798
+     around C mass        [0.92200000, 0.92500000]  3.9425e-01  3.1827e-01  3.9709e-01   0.30121898
+     spans both lines     [0.91600000, 0.92500000]  2.2412e-01  1.7369e-01  2.3412e-01   0.29932721
+     conditional mean remnant multiplicity is 2 P(RR) per incoming packet
+     form-factor cutoff=0.10 E_Pl gives P(RR)=0.21465154 in the B-mass packet
+     form-factor cutoff=0.16 E_Pl gives P(RR)=0.21733936 in the B-mass packet
+     form-factor cutoff=0.24 E_Pl gives P(RR)=0.22088617 in the B-mass packet
+     entrance Wigner-Smith delay at E=0.917861948: 1551.2505636 t_Pl
+     entrance Wigner-Smith delay at E=0.918934222: 1221.2575529 t_Pl
+     entrance Wigner-Smith delay at E=0.924000000: 538.6515281 t_Pl
+GR SHELL  exterior launch at R=3 in Planck units, fixed residual mass 0.1
+     M_total         E_shell         escape     turning R        proper time to turn
+     0.9189342222    0.8189342222    False      5.15023358     13.27611173
+     0.9389342222    0.8389342222    False      6.43548435     20.40244306
+     1.0089342222    0.9089342222    False      51.42030040    543.95324938
+     1.0189342222    0.9189342222    True       unbounded      not applicable
+     1.0389342222    0.9389342222    True       unbounded      not applicable
+     near marginal escape: travel time grows as (1-E_shell^2/m_shell^2)^(-3/2)
+All Phase 5 numerical checks passed.
