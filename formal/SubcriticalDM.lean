@@ -16,3 +16,5 @@ import SubcriticalDM.ContinuousMass
 import SubcriticalDM.SelfGravitating
 import SubcriticalDM.QuantumScaling
 import SubcriticalDM.CollectiveGravity
+import SubcriticalDM.PairSupport
+import SubcriticalDM.Recollapse

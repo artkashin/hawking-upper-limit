@@ -416,3 +416,46 @@ The inventory retains the standard Lean foundational dependencies for each theor
 - `binding_against_free_not_fragmentation_stability` ← no named project theorem · Model labels `FRAGMENT_REST_ENERGY_LEDGER`
 - `finite_count_rate_difference` ← no named project theorem · Model labels `LARGE_N_COUPLING_PAIR`
 - `pair_shutdown_not_fixed_by_large_count` ← no named project theorem · Model labels `LARGE_N_COUPLING_PAIR`
+
+## Klein_Support
+
+- `klein_open_iff` ← no named project theorem · Model labels `KLEIN_SUPPORT`
+- `klein_touching_only_zero` ← no named project theorem · Model labels `KLEIN_SUPPORT`
+- `klein_transverse_window` ← `klein_open_iff` · Model labels `KLEIN_SUPPORT`
+- `massive_closure_gapless_survives` ← `klein_open_iff` · Model labels `KLEIN_SUPPORT`
+
+## Drop_Scale
+
+- `inverse_drop_orientation` ← `klein_open_iff` · Model labels `DROP_SCALE`
+- `linear_drop_orientation` ← `klein_open_iff` · Model labels `DROP_SCALE`
+- `schwinger_force_times_c` ← no named project theorem · Model labels `DROP_SCALE`
+- `schwinger_planck_substitution` ← no named project theorem · Model labels `DROP_SCALE`
+
+## Neutral_Ends
+
+- `closed_pair_with_soft_daughters` ← `continuous_family_soft_daughters`, `klein_open_iff` · Model labels `NEUTRAL_ENDS`
+- `positive_lapse_no_klein` ← no named project theorem · Model labels `NEUTRAL_ENDS`
+
+## Pair_Ledger
+
+- `finite_pair_rest_budget` ← no named project theorem · Model labels `PAIR_LEDGER`
+- `massive_balanced_pair_energy` ← no named project theorem · Model labels `PAIR_LEDGER`
+- `split_preserves_compactness` ← no named project theorem · Model labels `PAIR_LEDGER`
+
+## Trap_Signs
+
+- `ingoing_trapped_outgoing_untrapped` ← no named project theorem · Model labels `TRAP_SIGNS`
+- `roberts_trapped_region` ← no named project theorem · Model labels `TRAP_SIGNS`
+- `shell_turning_radius` ← no named project theorem · Model labels `TRAP_SIGNS`
+
+## Escape_Rows
+
+- `equal_lead_dark_state` ← no named project theorem · Model labels `ESCAPE_ROWS`
+- `independent_escape_row` ← `independent_channels_kill_common_dark_state` · Model labels `ESCAPE_ROWS`
+
+## Cycle_Escape
+
+- `divergent_leakage_zero_retention` ← `finite_cycle_bounds` · Model labels `CYCLE_ESCAPE`
+- `finite_cycle_bounds` ← no named project theorem · Model labels `CYCLE_ESCAPE`
+- `one_escape_strict_loss` ← no named project theorem · Model labels `CYCLE_ESCAPE`
+- `telescoping_retention` ← no named project theorem · Model labels `CYCLE_ESCAPE`

@@ -8,3 +8,9 @@
 - Mathematical deduction in spherical GR: compactness fixes the sign of the product of null expansions. The signs of the individual future-directed expansions distinguish future trapping from past trapping. See [R12](REFERENCES.md).
 
 - Within the incoming vacuum of the 1+1 conformal model, the Schwarzian gives exact signed outgoing flux. Integrated flux energy is nonnegative for smooth maps with vanishing peeling on both affine tails. A flux-free Möbius interval is compatible with a nonzero global spectrum.
+
+## Phases 18 and 19
+
+- [Static external-field QED](research/54-critical-schwinger.md) distinguishes a voltage support condition from the exponential suppression of uniform-field production.
+- [Spherical gravity](research/56-pair-recollapse.md) requires time-oriented expansion signs to diagnose future trapping. The conserved total mass need not stay within a fixed radius.
+- [Conditional mathematics](research/57-open-recurrence.md) separates recurrence of a bound superposition, survival of one eigenstate, and irreversible fractional losses.

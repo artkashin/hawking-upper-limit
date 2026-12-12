@@ -225,3 +225,7 @@ The [Phase 17 primary-source bibliography](research/53-collective-gravity-refere
 covers graviton amplitudes, relativistic binding forms, vacuum geons,
 gravitational dressing, the corpuscular portrait, finite-size criticality,
 and radiation continua, including independently tested limitations.
+
+## Phases 18 and 19
+
+[Annotated primary sources and regimes](research/58-pair-production-references.md) cover exact stationary QED, assistance, the curvature-production dispute, causal response, self-consistent discharge, classical focusing and open spectral models.

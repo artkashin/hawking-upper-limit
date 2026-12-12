@@ -1,6 +1,6 @@
 {
-  "authoredTheoremCount": 264,
-  "auditedTheoremDeclarations": 356,
+  "authoredTheoremCount": 286,
+  "auditedTheoremDeclarations": 379,
   "globalPhysicalAxioms": [],
   "theorems": {
     "SubcriticalDM.absorbed_energy_can_reactivate": {
@@ -751,6 +751,34 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.closed_pair_with_soft_daughters": {
+      "statement": "∀ {a m M : ℝ},\n  a ≤ m →\n    0 < M →\n      ∀ {ε : ℝ},\n        0 < ε → ¬SubcriticalDM.KleinOpen a m ∧ ∃ d e, 0 < d ∧ d < M ∧ 0 < e ∧ e < ε ∧ d + e + e = M",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "neutral_ends",
+      "phaseSources": [
+        18
+      ],
+      "physicalInterpretation": "No neutral lapse overlap and a massive cut compatible with lighter daughters.",
+      "modelAssumptionIds": [
+        "NEUTRAL_ENDS"
+      ],
+      "limitations": "No transition matrix element follows.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.continuous_family_soft_daughters",
+        "SubcriticalDM.klein_open_iff"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.KleinOpen",
+        "SubcriticalDM.continuous_family_soft_daughters",
+        "SubcriticalDM.klein_open_iff"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.cm_remnant_invariant": {
       "statement": "∀ {E Q p : ℝ}, 0 ≤ (E - Q) ^ 2 - p ^ 2 → SubcriticalDM.CMRemnant E Q p ^ 2 = (E - Q) ^ 2 - p ^ 2",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1458,6 +1486,32 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.divergent_leakage_zero_retention": {
+      "statement": "∀ (f : ℕ → ℝ),\n  (∀ (i : ℕ), f i ∈ Set.Icc 0 1) →\n    Filter.Tendsto (fun n => ∑ i ∈ Finset.range n, f i) Filter.atTop Filter.atTop →\n      Filter.Tendsto (SubcriticalDM.retainedFraction f) Filter.atTop (nhds 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "cycle_escape",
+      "phaseSources": [
+        19
+      ],
+      "physicalInterpretation": "Strict loss, exponential bound, divergent loss sum and positive telescoping retention.",
+      "modelAssumptionIds": [
+        "CYCLE_ESCAPE"
+      ],
+      "limitations": "Provides no microscopic cycle, rate or time parametrization.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.finite_cycle_bounds"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.finite_cycle_bounds",
+        "SubcriticalDM.retainedFraction"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.driven_flux_continuous": {
       "statement": "∀ (A μ : ℝ), Continuous (SubcriticalDM.drivenFlux A μ)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1667,6 +1721,30 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.equal_lead_dark_state": {
+      "statement": "∀ (d t g : ℝ),\n  SubcriticalDM.channelRow (g, g) (1, -1) = 0 ∧\n    SubcriticalDM.twoLevelAction d d t (1, -1) = (d - t, -(d - t))",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "escape_rows",
+      "phaseSources": [
+        19
+      ],
+      "physicalInterpretation": "An internal eigenvector cancels the link. An extra row destroys this common kernel.",
+      "modelAssumptionIds": [
+        "ESCAPE_ROWS"
+      ],
+      "limitations": "No physical symmetry enforces these rows.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.channelRow",
+        "SubcriticalDM.twoLevelAction"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.eventual_crossing": {
       "statement": "∀ {s : ℕ → ℝ} {q : ℝ},\n  0 ≤ q →\n    q < 1 →\n      s 0 ≤ 1 →\n        (∀ (n : ℕ), 0 ≤ s n) → (∀ (n : ℕ), s (n + 1) ≤ q * s n) → Filter.Tendsto s Filter.atTop (nhds 0)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1829,6 +1907,50 @@
         "SubcriticalDM.extraChannelRate",
         "SubcriticalDM.pairOnlyRate"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.finite_cycle_bounds": {
+      "statement": "∀ (f : ℕ → ℝ),\n  (∀ (i : ℕ), f i ∈ Set.Icc 0 1) →\n    ∀ (n : ℕ),\n      0 ≤ SubcriticalDM.retainedFraction f n ∧\n        SubcriticalDM.retainedFraction f n ≤ Real.exp (-∑ i ∈ Finset.range n, f i)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "cycle_escape",
+      "phaseSources": [
+        19
+      ],
+      "physicalInterpretation": "Strict loss, exponential bound, divergent loss sum and positive telescoping retention.",
+      "modelAssumptionIds": [
+        "CYCLE_ESCAPE"
+      ],
+      "limitations": "Provides no microscopic cycle, rate or time parametrization.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.retainedFraction"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.finite_pair_rest_budget": {
+      "statement": "∀ {E m kinetic field binding : ℝ} (n : ℕ),\n  0 ≤ kinetic → 0 ≤ field → E = 2 * ↑n * m + kinetic + field - binding → 2 * ↑n * m ≤ E + binding",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "pair_ledger",
+      "phaseSources": [
+        19
+      ],
+      "physicalInterpretation": "Rest budget, unchanged compactness and pair invariant.",
+      "modelAssumptionIds": [
+        "PAIR_LEDGER"
+      ],
+      "limitations": "No binding law or local gravitational energy assigned.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -3231,6 +3353,53 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.independent_escape_row": {
+      "statement": "∀ {g h : ℝ},\n  g ≠ 0 →\n    h ≠ 0 →\n      ∀ {s : ℝ × ℝ},\n        SubcriticalDM.channelRow (g, g) s = 0 → SubcriticalDM.channelRow (0, h) s = 0 → s = (0, 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "escape_rows",
+      "phaseSources": [
+        19
+      ],
+      "physicalInterpretation": "An internal eigenvector cancels the link. An extra row destroys this common kernel.",
+      "modelAssumptionIds": [
+        "ESCAPE_ROWS"
+      ],
+      "limitations": "No physical symmetry enforces these rows.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.independent_channels_kill_common_dark_state"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.channelRow",
+        "SubcriticalDM.independent_channels_kill_common_dark_state"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.ingoing_trapped_outgoing_untrapped": {
+      "statement": "∀ {C : ℝ}, 1 < C → (1 - C) / 2 < 0 ∧ -1 < 0 ∧ 0 < 1 ∧ 0 < -(1 - C) / 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "trap_signs",
+      "phaseSources": [
+        19
+      ],
+      "physicalInterpretation": "Trapped versus anti-trapped signs, turning identity and critical strip.",
+      "modelAssumptionIds": [
+        "TRAP_SIGNS"
+      ],
+      "limitations": "No derivation of Einstein evolution or global horizon.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.integral_product_cauchy": {
       "statement": "∀ {X : Type u_1} [inst : MeasurableSpace X] (μ : MeasureTheory.Measure X) (f g : X → ℝ),\n  MeasureTheory.Integrable (fun x => f x ^ 2) μ →\n    MeasureTheory.Integrable (fun x => g x ^ 2) μ →\n      MeasureTheory.Integrable (fun x => f x * g x) μ →\n        0 < ∫ (x : X), f x ^ 2 ∂μ →\n          (∫ (x : X), f x * g x ∂μ) ^ 2 ≤ (∫ (x : X), f x ^ 2 ∂μ) * ∫ (x : X), g x ^ 2 ∂μ",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -3311,6 +3480,32 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.inverse_drop_orientation": {
+      "statement": "∀ {C m M : ℝ}, 0 < m → 0 < M → (SubcriticalDM.KleinOpen (C / M) m ↔ M < C / m)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "drop_scale",
+      "phaseSources": [
+        18
+      ],
+      "physicalInterpretation": "Opposite threshold orientations and force times speed at Planck mass.",
+      "modelAssumptionIds": [
+        "DROP_SCALE"
+      ],
+      "limitations": "No universal power or rate restriction.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.klein_open_iff"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.KleinOpen",
+        "SubcriticalDM.klein_open_iff"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.inverse_gap_consistent_gate": {
       "statement": "SubcriticalDM.ExactGate SubcriticalDM.supportRate 1",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -3367,6 +3562,102 @@
         "SubcriticalDM.singleSupport",
         "SubcriticalDM.singleSupport._proof_1",
         "SubcriticalDM.single_support_iff"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.klein_open_iff": {
+      "statement": "∀ (a m : ℝ), SubcriticalDM.KleinOpen a m ↔ m < a",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "klein_support",
+      "phaseSources": [
+        18
+      ],
+      "physicalInterpretation": "Strict overlap, touching, transverse support and a gapless counterexample.",
+      "modelAssumptionIds": [
+        "KLEIN_SUPPORT"
+      ],
+      "limitations": "No magnitude or gravitational voltage follows.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.KleinOpen"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.klein_touching_only_zero": {
+      "statement": "∀ (m w : ℝ), m ≤ w + m → w - m ≤ -m → w = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "klein_support",
+      "phaseSources": [
+        18
+      ],
+      "physicalInterpretation": "Strict overlap, touching, transverse support and a gapless counterexample.",
+      "modelAssumptionIds": [
+        "KLEIN_SUPPORT"
+      ],
+      "limitations": "No magnitude or gravitational voltage follows.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.klein_transverse_window": {
+      "statement": "∀ {a m : ℝ}, 0 < a → ∀ (p : ℝ), SubcriticalDM.KleinOpen a √(m ^ 2 + p ^ 2) ↔ p ^ 2 < a ^ 2 - m ^ 2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "klein_support",
+      "phaseSources": [
+        18
+      ],
+      "physicalInterpretation": "Strict overlap, touching, transverse support and a gapless counterexample.",
+      "modelAssumptionIds": [
+        "KLEIN_SUPPORT"
+      ],
+      "limitations": "No magnitude or gravitational voltage follows.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.klein_open_iff"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.KleinOpen",
+        "SubcriticalDM.klein_open_iff"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.linear_drop_orientation": {
+      "statement": "∀ {C m M : ℝ}, 0 < C → (SubcriticalDM.KleinOpen (C * M) m ↔ m / C < M)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "drop_scale",
+      "phaseSources": [
+        18
+      ],
+      "physicalInterpretation": "Opposite threshold orientations and force times speed at Planck mass.",
+      "modelAssumptionIds": [
+        "DROP_SCALE"
+      ],
+      "limitations": "No universal power or rate restriction.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.klein_open_iff"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.KleinOpen",
+        "SubcriticalDM.klein_open_iff"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -3466,6 +3757,53 @@
       "directTheoremDependencies": [],
       "directProjectReferences": [
         "SubcriticalDM.terminalDensity"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.massive_balanced_pair_energy": {
+      "statement": "∀ {E m p : ℝ}, E ^ 2 = m ^ 2 + p ^ 2 → (E + E) ^ 2 - (p + -p) ^ 2 = 4 * (m ^ 2 + p ^ 2)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "pair_ledger",
+      "phaseSources": [
+        19
+      ],
+      "physicalInterpretation": "Rest budget, unchanged compactness and pair invariant.",
+      "modelAssumptionIds": [
+        "PAIR_LEDGER"
+      ],
+      "limitations": "No binding law or local gravitational energy assigned.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.massive_closure_gapless_survives": {
+      "statement": "∀ {a m : ℝ}, 0 < a → a ≤ m → ¬SubcriticalDM.KleinOpen a m ∧ SubcriticalDM.KleinOpen a 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "klein_support",
+      "phaseSources": [
+        18
+      ],
+      "physicalInterpretation": "Strict overlap, touching, transverse support and a gapless counterexample.",
+      "modelAssumptionIds": [
+        "KLEIN_SUPPORT"
+      ],
+      "limitations": "No magnitude or gravitational voltage follows.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.klein_open_iff"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.KleinOpen",
+        "SubcriticalDM.klein_open_iff"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -4005,6 +4343,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.one_escape_strict_loss": {
+      "statement": "∀ {energy f : ℝ}, 0 < energy → 0 < f → energy * (1 - f) < energy",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "cycle_escape",
+      "phaseSources": [
+        19
+      ],
+      "physicalInterpretation": "Strict loss, exponential bound, divergent loss sum and positive telescoping retention.",
+      "modelAssumptionIds": [
+        "CYCLE_ESCAPE"
+      ],
+      "limitations": "Provides no microscopic cycle, rate or time parametrization.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.opening_after_frequency_change": {
       "statement": "∀ {μ before after : ℝ},\n  0 ≤ μ →\n    0 < before →\n      before ≤ μ →\n        μ < after →\n          ¬SubcriticalDM.ConfigurationReach (SubcriticalDM.WaveguideStep μ before) false true ∧\n            SubcriticalDM.ConfigurationReach (SubcriticalDM.WaveguideStep μ after) false true",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -4499,6 +4858,27 @@
         "SubcriticalDM.PropagatingMode",
         "SubcriticalDM.dispersion_propagating_iff"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.positive_lapse_no_klein": {
+      "statement": "∀ {left right m : ℝ}, 0 ≤ left → 0 ≤ right → 0 ≤ m → ¬∃ w, left * m < w ∧ w < -(right * m)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "neutral_ends",
+      "phaseSources": [
+        18
+      ],
+      "physicalInterpretation": "No neutral lapse overlap and a massive cut compatible with lighter daughters.",
+      "modelAssumptionIds": [
+        "NEUTRAL_ENDS"
+      ],
+      "limitations": "No transition matrix element follows.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -5400,6 +5780,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.roberts_trapped_region": {
+      "statement": "∀ {p v : ℝ}, 0 < p → 0 < v → ((∃ u, (1 - p ^ 2) * v < u ∧ u < (1 - p) * v) ↔ 1 < p)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "trap_signs",
+      "phaseSources": [
+        19
+      ],
+      "physicalInterpretation": "Trapped versus anti-trapped signs, turning identity and critical strip.",
+      "modelAssumptionIds": [
+        "TRAP_SIGNS"
+      ],
+      "limitations": "No derivation of Einstein evolution or global horizon.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.robin_bound_mode_iff": {
       "statement": "∀ {boundary eigenvalue : ℝ},\n  SubcriticalDM.RobinBoundMode boundary eigenvalue ↔ boundary < 0 ∧ eigenvalue = -boundary ^ 2",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -5860,6 +6261,48 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.schwinger_force_times_c": {
+      "statement": "∀ (m c h : ℝ), m ^ 2 * c ^ 3 / h * c = m ^ 2 * c ^ 4 / h",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "drop_scale",
+      "phaseSources": [
+        18
+      ],
+      "physicalInterpretation": "Opposite threshold orientations and force times speed at Planck mass.",
+      "modelAssumptionIds": [
+        "DROP_SCALE"
+      ],
+      "limitations": "No universal power or rate restriction.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.schwinger_planck_substitution": {
+      "statement": "∀ {m c h G : ℝ}, G ≠ 0 → h ≠ 0 → m ^ 2 = h * c / G → m ^ 2 * c ^ 4 / h = c ^ 5 / G",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "drop_scale",
+      "phaseSources": [
+        18
+      ],
+      "physicalInterpretation": "Opposite threshold orientations and force times speed at Planck mass.",
+      "modelAssumptionIds": [
+        "DROP_SCALE"
+      ],
+      "limitations": "No universal power or rate restriction.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.self_gravity_dilation_virial": {
       "statement": "∀ {T W : ℝ},\n  0 < T →\n    W < 0 →\n      let scale := -W / (2 * T);\n      0 < scale ∧ 2 * (scale ^ 2 * T) + scale * W = 0",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -5893,6 +6336,27 @@
         "COMMON_DAUGHTER_CHANNEL_SUPPORT"
       ],
       "limitations": "Kinematics and finite tensors. The lemmas derive neither a microscopic transition amplitude nor full BMS charge matching.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.shell_turning_radius": {
+      "statement": "∀ {μ M : ℝ}, M < μ → 0 < μ → 0 < μ ^ 2 / (2 * (μ - M)) ∧ M + μ ^ 2 / (2 * (μ ^ 2 / (2 * (μ - M)))) = μ",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "trap_signs",
+      "phaseSources": [
+        19
+      ],
+      "physicalInterpretation": "Trapped versus anti-trapped signs, turning identity and critical strip.",
+      "modelAssumptionIds": [
+        "TRAP_SIGNS"
+      ],
+      "limitations": "No derivation of Einstein evolution or global horizon.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [
@@ -6016,6 +6480,27 @@
         "LEADING_SOFT_FACTORIZATION"
       ],
       "limitations": "The full Cayley unitary derivation and physical soft theorem are analytical or literature results. The scattering input does not establish a microscopic Hamiltonian, crossing or an inclusive gravitational rate.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.split_preserves_compactness": {
+      "statement": "∀ {E m k b f R : ℝ} (n : ℕ), E = 2 * ↑n * m + k + f - b → 2 * (2 * ↑n * m + k + f - b) / R = 2 * E / R",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "pair_ledger",
+      "phaseSources": [
+        19
+      ],
+      "physicalInterpretation": "Rest budget, unchanged compactness and pair invariant.",
+      "modelAssumptionIds": [
+        "PAIR_LEDGER"
+      ],
+      "limitations": "No binding law or local gravitational energy assigned.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [
@@ -6345,6 +6830,29 @@
       "limitations": "The lattice spectral problem is solved analytically and tested numerically. Crystal momentum and relative localization give no result for Lorentz-invariant gravitational mass sectors.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.telescoping_retention": {
+      "statement": "∀ (n : ℕ), SubcriticalDM.retainedFraction (fun i => 1 / (↑i + 2) ^ 2) n = (↑n + 2) / (2 * (↑n + 1))",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "cycle_escape",
+      "phaseSources": [
+        19
+      ],
+      "physicalInterpretation": "Strict loss, exponential bound, divergent loss sum and positive telescoping retention.",
+      "modelAssumptionIds": [
+        "CYCLE_ESCAPE"
+      ],
+      "limitations": "Provides no microscopic cycle, rate or time parametrization.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.retainedFraction"
+      ],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",

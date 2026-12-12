@@ -86,3 +86,7 @@ Perturbative graviton EFT and controlled semiclassical radiation do not
 reach the strongly quantum endpoint. A full nonperturbative theory and
 a uniform spectral or inclusive channel analysis would be needed for a
 conclusion about all physically admissible subcritical configurations.
+
+## Phases 18 and 19
+
+The external-field threshold is a stationary channel result. No independent neutral gravitational voltage, state-independent production current or universal limiting power was derived. The discharge, shell, self-similar scalar patch and two-site conversion are separate systems. None computes a renormalized four-dimensional quantum collapse cycle. The finite-band lead lacks the full massless and fragmentation continua of gravity. Convergence of the finite sections is measured on a fixed time interval. Infinite-time claims use the spectral measure or conditional inequalities.

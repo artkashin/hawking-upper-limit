@@ -117,3 +117,17 @@ gravity conjecture or mass-dependent transition gate is imported as an axiom.
 The audit admits only the project's foundational axioms. No conserved
 graviton number, collective gravity dynamics, or physical mass threshold
 is postulated globally.
+
+## Phases 18–19 · Pair support and recurrence
+
+| Checked in Lean | Analytical, numerical or missing input |
+|---|---|
+| Strict Klein overlap, equality witness restriction, transverse window, massive versus gapless support | The asymptotic dispersion relations and the Sauter occupations come from scattering theory |
+| Linear and inverse test orientations, dimensional substitution, nonnegative lapse inequality, soft daughter witness via Phase 13 | No identification of gravitational work, no universal voltage or amplitude |
+| Rest and momentum ledgers, compactness identity, time-oriented signs, turning identity and scalar strip existence | Israel and Einstein equations, solution validity and global causal structure remain analytical. The retarded signs at compactness above one are past trapped |
+| Equal-row cancellation and loss of the common kernel with a second independent row via Phase 12 | Infinite operator spectrum, pole search, current, preparation and gravitational applicability are outside the kernel |
+| Strict loss, finite exponential bound, convergence to zero for a divergent sum and exact finite telescoping counterexample | Positive product for general summable losses is an analytical log estimate. The cycle clock and irreversible escape fractions are external inputs |
+
+The formal audit covers all declarations under the project namespace.
+No physical axioms are added. The new groups and their limitations are in
+[theorem topics](theorem-topics.json) and the [dependency graph](dependency-graph.md).

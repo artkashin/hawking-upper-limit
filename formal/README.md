@@ -126,3 +126,12 @@ controls, fragmentation budgets and an exact large-count
 underdetermination counterexample. It reuses Phase 14's atomless proof
 for the independent mass representation. See [proof status](proof-status.md)
 and the [research assessment](../research/52-collective-gravity-assessment.md).
+
+## Phases 18 and 19
+
+[PairSupport](SubcriticalDM/PairSupport.lean) adds ten theorems about
+overlap, scales and remaining channels. [Recollapse](SubcriticalDM/Recollapse.lean)
+adds twelve on energy, trapping, escape rows and cumulative leakage.
+The [scope table](proof-status.md) separates these results from field and
+gravity calculations. The current inventory contains 286 authored theorems
+and 379 audited theorem declarations.

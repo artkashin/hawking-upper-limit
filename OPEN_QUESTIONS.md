@@ -59,3 +59,7 @@ inclusive spectral response? The calculation should distinguish a stable
 localized state, a resonance and an outgoing scattering continuum,
 include all gapless daughter channels, and explain any finite endpoint
 from the same dynamics. See the [Phase 17 assessment](research/52-collective-gravity-assessment.md).
+
+## Phases 18 and 19
+
+Can a causal, renormalized production stress tensor in a specified isolated collapse state prepare bound returning products? Which observable would distinguish recurring trapping from a stationary dressed state? Does any microscopic neutral theory preserve localization against all dressed daughter and fragmentation channels and independently change that property at a finite invariant mass?

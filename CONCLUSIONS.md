@@ -266,3 +266,10 @@ An exact selection rule requires demonstrating the absence of all
 on-shell coupling within a physically admissible dressed channel space.
 
 [Phase 17 assessment and obstruction ledger](research/52-collective-gravity-assessment.md)
+
+## Phases 18–19 · Two routes to zero escape
+
+1. [Channel closure](research/55-gravitational-channels.md) follows exactly for a stationary localized voltage when the opposite asymptotic continua cannot overlap. Time dependence can restore support. Positive neutral lapse, a curvature scale and a finite particle rest budget provide no corresponding all-channel gate. Reproducing the proposed curvature-based count still leaves its connection to causal outgoing flux unproved.
+2. [Return after production](research/57-open-recurrence.md) requires more than efficient reabsorption. At fixed energy the number of pairs does not determine compactness. Bound shells can return, while outward null shells can escape. An open Hamiltonian admits persistent oscillations on two localized levels. A resonance or a single dark vector does not by itself give those oscillations. Even a positive limiting energy need not imply exact recurrence.
+
+The common missing result is a dynamically accessible localized sector of one neutral gravitational theory with demonstrably zero inclusive escape, and an independently derived upper edge. Neither route currently explains that edge. Sub-Planckian behavior remains open.

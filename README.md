@@ -198,3 +198,25 @@ large-count corpuscular relations, a finite interacting dimer, and an
 explicit infinite escape channel. Agreement with selected large-mass
 Hawking powers does not determine the microscopic endpoint. No controlled
 pure-gravity construction of a stable mass interval was found.
+
+## Phases 18 and 19 · Pair production, recollapse and open systems
+
+| Issue | Research | Reproduce and inspect |
+|---|---|---|
+| [#1](https://github.com/artkashin/hawking-upper-limit/issues/1) | [Stationary Schwinger threshold](research/54-critical-schwinger.md) and [gravitational channel ledger](research/55-gravitational-channels.md) | [Rates and flux estimate](results/phase18/thresholds.png) · [Verification](results/phase18/verification.txt) |
+| [#2](https://github.com/artkashin/hawking-upper-limit/issues/2) | [Self-consistent discharge and recollapse](research/56-pair-recollapse.md) and [recurrence in open space](research/57-open-recurrence.md) | [Survival and currents](results/phase19/recurrence.png) · [Verification](results/phase19/verification.txt) |
+
+The static voltage threshold is exact in its scattering problem. An open
+system can sustain internal oscillations with localized spectral support.
+Neither result derives a finite stable mass interval for neutral gravity.
+See the [source review](research/58-pair-production-references.md) and
+[formal scope](formal/proof-status.md).
+
+From the repository root with the pinned Python dependencies and the
+[Lean environment](formal/README.md) installed, run
+
+    OPENBLAS_NUM_THREADS=1 python -m experiments.critical_schwinger
+    OPENBLAS_NUM_THREADS=1 python -m experiments.recollapse
+    OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
+    cd formal
+    python3 scripts/verify.py

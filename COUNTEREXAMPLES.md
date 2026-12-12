@@ -117,3 +117,9 @@ two-fragment channel open. Two lead couplings that agree through
 first relative order in inverse count predict different final channels
 at one constituent. The [mathematical and numerical analysis](research/51-escape-fragmentation-and-channel-space.md)
 states which inputs are stipulated and which outcomes follow.
+
+## Phases 18 and 19
+
+- A switched subcritical spatial field can supply timelike Fourier support. A conformally coupled massless scalar can have zero production in curved expanding spacetime. See [QED](research/54-critical-schwinger.md) and [gravity](research/55-gravitational-channels.md).
+- [Equal-mass expanding shells](research/56-pair-recollapse.md) have different fates at the same initial radius. Counting pairs does not decide the outcome.
+- [Open recurrence](research/57-open-recurrence.md) survives on two sub-band states. A short lead instead produces a spurious revival of a resonance. Summable losses can leave half the energy while violating exact recurrence every cycle.

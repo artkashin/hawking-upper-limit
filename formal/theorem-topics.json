@@ -1197,5 +1197,111 @@
         "LARGE_N_COUPLING_PAIR"
       ]
     }
+  },
+  "klein_support": {
+    "theorems": [
+      "klein_open_iff",
+      "klein_touching_only_zero",
+      "klein_transverse_window",
+      "massive_closure_gapless_survives"
+    ],
+    "phases": [
+      18
+    ],
+    "assumptions": [
+      "KLEIN_SUPPORT"
+    ],
+    "interpretation": "Strict overlap, touching, transverse support and a gapless counterexample.",
+    "limitations": "No magnitude or gravitational voltage follows."
+  },
+  "drop_scale": {
+    "theorems": [
+      "inverse_drop_orientation",
+      "linear_drop_orientation",
+      "schwinger_force_times_c",
+      "schwinger_planck_substitution"
+    ],
+    "phases": [
+      18
+    ],
+    "assumptions": [
+      "DROP_SCALE"
+    ],
+    "interpretation": "Opposite threshold orientations and force times speed at Planck mass.",
+    "limitations": "No universal power or rate restriction."
+  },
+  "neutral_ends": {
+    "theorems": [
+      "positive_lapse_no_klein",
+      "closed_pair_with_soft_daughters"
+    ],
+    "phases": [
+      18
+    ],
+    "assumptions": [
+      "NEUTRAL_ENDS"
+    ],
+    "interpretation": "No neutral lapse overlap and a massive cut compatible with lighter daughters.",
+    "limitations": "No transition matrix element follows."
+  },
+  "pair_ledger": {
+    "theorems": [
+      "finite_pair_rest_budget",
+      "split_preserves_compactness",
+      "massive_balanced_pair_energy"
+    ],
+    "phases": [
+      19
+    ],
+    "assumptions": [
+      "PAIR_LEDGER"
+    ],
+    "interpretation": "Rest budget, unchanged compactness and pair invariant.",
+    "limitations": "No binding law or local gravitational energy assigned."
+  },
+  "trap_signs": {
+    "theorems": [
+      "ingoing_trapped_outgoing_untrapped",
+      "shell_turning_radius",
+      "roberts_trapped_region"
+    ],
+    "phases": [
+      19
+    ],
+    "assumptions": [
+      "TRAP_SIGNS"
+    ],
+    "interpretation": "Trapped versus anti-trapped signs, turning identity and critical strip.",
+    "limitations": "No derivation of Einstein evolution or global horizon."
+  },
+  "escape_rows": {
+    "theorems": [
+      "equal_lead_dark_state",
+      "independent_escape_row"
+    ],
+    "phases": [
+      19
+    ],
+    "assumptions": [
+      "ESCAPE_ROWS"
+    ],
+    "interpretation": "An internal eigenvector cancels the link. An extra row destroys this common kernel.",
+    "limitations": "No physical symmetry enforces these rows."
+  },
+  "cycle_escape": {
+    "theorems": [
+      "one_escape_strict_loss",
+      "finite_cycle_bounds",
+      "divergent_leakage_zero_retention",
+      "telescoping_retention"
+    ],
+    "phases": [
+      19
+    ],
+    "assumptions": [
+      "CYCLE_ESCAPE"
+    ],
+    "interpretation": "Strict loss, exponential bound, divergent loss sum and positive telescoping retention.",
+    "limitations": "Provides no microscopic cycle, rate or time parametrization."
   }
 }

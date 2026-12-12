@@ -309,6 +309,34 @@
     "LARGE_N_COUPLING_PAIR": {
       "kind": "ultraviolet underdetermination control",
       "statement": "The displayed pair and extra channel squared couplings agree through order 1/N and differ at N equal to one. Neither operator is derived from gravity."
+    },
+    "KLEIN_SUPPORT": {
+      "kind": "stationary scattering kinematics",
+      "statement": "Asymptotic branches share a conserved energy with opposite voltage shifts and a fixed transverse gap."
+    },
+    "DROP_SCALE": {
+      "kind": "dimensional controls",
+      "statement": "Positive parameters where divided, inverse and linear drop ansatzes tested separately, conventional Planck mass squared."
+    },
+    "NEUTRAL_ENDS": {
+      "kind": "conditional comparisons",
+      "statement": "Neutral static branches use nonnegative lapse. Soft daughters use the continuous rest-mass kinematics of Phase 13 separately."
+    },
+    "PAIR_LEDGER": {
+      "kind": "rest-frame kinematics",
+      "statement": "Additive energy budget with explicit binding and fixed radius. Opposed momenta use relativistic dispersion."
+    },
+    "TRAP_SIGNS": {
+      "kind": "classical model reductions",
+      "statement": "Given radial signs in advanced and retarded charts, dust-shell turning equation and regular scalar patch inequalities."
+    },
+    "ESCAPE_ROWS": {
+      "kind": "spectral control",
+      "statement": "Two equivalent sites with identical links to one lead, or another independent link."
+    },
+    "CYCLE_ESCAPE": {
+      "kind": "irreversible loss ledger",
+      "statement": "Cycle fractions count only irreversible nonnegative escape with no replenishment."
     }
   }
 }

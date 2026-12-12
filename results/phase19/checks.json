@@ -1,0 +1,286 @@
+{
+  "discharge": {
+    "L=40 dx=0.125": {
+      "initial": 1.7724538509055159,
+      "max_energy_error": 1.1102230246251565e-15,
+      "center_error_before_t25": 1.3322676295501878e-15,
+      "center_error": 0.08368862911946175,
+      "field_min_fraction": 0.0014482674254333444,
+      "interior_fraction_final": 0.3743545293930479,
+      "integrated_current_residual": -5.72165816290493e-05
+    },
+    "L=160 dx=0.25": {
+      "initial": 1.772453850905516,
+      "max_energy_error": 6.661338147750939e-16,
+      "center_error_before_t25": 8.049116928532385e-16,
+      "center_error": 1.762479051592436e-15,
+      "field_min_fraction": 0.001448267425433339,
+      "interior_fraction_final": 0.310567479863288,
+      "integrated_current_residual": -4.890165834292581e-05
+    },
+    "L=160 dx=0.125": {
+      "initial": 1.7724538509055159,
+      "max_energy_error": 1.1102230246251565e-15,
+      "center_error_before_t25": 8.049116928532385e-16,
+      "center_error": 1.762479051592436e-15,
+      "field_min_fraction": 0.00144826742543334,
+      "interior_fraction_final": 0.31058872948730776,
+      "integrated_current_residual": -1.222592928806776e-05
+    },
+    "L=160 dx=0.0625": {
+      "initial": 1.7724538509055159,
+      "max_energy_error": 1.3322676295501878e-15,
+      "center_error_before_t25": 8.049116928532385e-16,
+      "center_error": 1.762479051592436e-15,
+      "field_min_fraction": 0.0014482674254333383,
+      "interior_fraction_final": 0.3105940426310988,
+      "integrated_current_residual": -3.057486640312135e-06
+    },
+    "L=240 dx=0.125": {
+      "initial": 1.7724538509055159,
+      "max_energy_error": 4.440892098500626e-16,
+      "center_error_before_t25": 7.771561172376096e-16,
+      "center_error": 1.1379786002407855e-15,
+      "field_min_fraction": 0.0014482674254333366,
+      "interior_fraction_final": 0.3105887294873073,
+      "integrated_current_residual": -1.2225929289400028e-05
+    }
+  },
+  "conversion": {
+    "closed": {
+      "atoms_E_and_G_weight": [
+        [
+          2.65,
+          0.5
+        ],
+        [
+          3.35,
+          0.5
+        ]
+      ],
+      "escaped_weight": 0.0,
+      "final_local": 0.9999999999999996,
+      "final_survival": 0.9988694906955642,
+      "largest_recovery_local": 8.881784197001252e-16,
+      "16": {
+        "max_amplitude_difference": 1.4204781885462441e-14,
+        "max_norm_error": 1.2212453270876722e-15,
+        "max_energy_error": 3.1086244689504383e-15,
+        "energy_outside": 0.0,
+        "current_residual": 0.0
+      },
+      "96": {
+        "max_amplitude_difference": 1.2767836302237568e-14,
+        "max_norm_error": 1.5543122344752192e-15,
+        "max_energy_error": 4.884981308350689e-15,
+        "energy_outside": 0.0,
+        "current_residual": 0.0
+      },
+      "192": {
+        "max_amplitude_difference": 1.4204781885462441e-14,
+        "max_norm_error": 1.2212453270876722e-15,
+        "max_energy_error": 3.1086244689504383e-15,
+        "energy_outside": 0.0,
+        "current_residual": 0.0
+      }
+    },
+    "serial": {
+      "atoms_E_and_G_weight": [],
+      "escaped_weight": 1,
+      "final_local": 2.0947772237387456e-06,
+      "final_survival": 1.5698468811587275e-06,
+      "largest_recovery_local": 9.004864491918285e-05,
+      "16": {
+        "max_amplitude_difference": 0.9482059310033265,
+        "max_norm_error": 5.551115123125783e-15,
+        "max_energy_error": 1.7763568394002505e-14,
+        "energy_outside": 2.443345258751399,
+        "current_residual": -5.951372727963644e-11
+      },
+      "96": {
+        "max_amplitude_difference": 2.165001964614629e-15,
+        "max_norm_error": 2.886579864025407e-15,
+        "max_energy_error": 7.993605777301127e-15,
+        "energy_outside": 2.999747625097358,
+        "current_residual": 2.1898927116126288e-11
+      },
+      "192": {
+        "max_amplitude_difference": 2.851218769674944e-15,
+        "max_norm_error": 1.9984014443252818e-15,
+        "max_energy_error": 6.217248937900877e-15,
+        "energy_outside": 2.9997476250973643,
+        "current_residual": 2.1895374402447487e-11
+      },
+      "second_sheet_Re_Im": [
+        3.3392236763975576,
+        -0.17777784083847786
+      ]
+    },
+    "two atoms": {
+      "atoms_E_and_G_weight": [
+        [
+          0.2762192867095932,
+          0.4323896994553542
+        ],
+        [
+          0.6339885835024476,
+          0.5667233803709977
+        ]
+      ],
+      "escaped_weight": 0.0008869201736481092,
+      "final_local": 0.9974199644154372,
+      "final_survival": 0.9742766562127713,
+      "largest_recovery_local": 0.030855508888664618,
+      "16": {
+        "max_amplitude_difference": 0.0021693742928253555,
+        "max_norm_error": 5.042632977847461e-13,
+        "max_energy_error": 1.8157697567744435e-13,
+        "energy_outside": 0.0007735938871537866,
+        "current_residual": 2.6103133326724204e-12
+      },
+      "96": {
+        "max_amplitude_difference": 1.375594253054843e-12,
+        "max_norm_error": 2.65898414397725e-12,
+        "max_energy_error": 1.0028089469926726e-12,
+        "energy_outside": 0.001162188925074816,
+        "current_residual": 6.3378644780259785e-12
+      },
+      "192": {
+        "max_amplitude_difference": 2.960909024415575e-13,
+        "max_norm_error": 3.164135620181696e-13,
+        "max_energy_error": 1.322830733840874e-13,
+        "energy_outside": 0.0011621889250753156,
+        "current_residual": 6.337854069685123e-12
+      },
+      "normalized_bound_projection": {
+        "period": 17.562114366726952,
+        "G_max": 0.9991130798263519,
+        "G_min": 0.018061556987605715
+      }
+    },
+    "embedded": {
+      "atoms_E_and_G_weight": [
+        [
+          2.65,
+          0.5
+        ]
+      ],
+      "escaped_weight": 0.5,
+      "final_local": 0.5000000204291901,
+      "final_survival": 0.2500888793712785,
+      "largest_recovery_local": 3.543355595603259e-07,
+      "16": {
+        "max_amplitude_difference": 0.42255180405685683,
+        "max_norm_error": 9.103828801926284e-15,
+        "max_energy_error": 3.108624468950438e-14,
+        "energy_outside": 1.3999803867859866,
+        "current_residual": 6.5224421419429746e-09
+      },
+      "96": {
+        "max_amplitude_difference": 1.0604818498850648e-13,
+        "max_norm_error": 3.552713678800501e-15,
+        "max_energy_error": 1.0658141036401503e-14,
+        "energy_outside": 1.6735919017926568,
+        "current_residual": -6.210243430615492e-10
+      },
+      "192": {
+        "max_amplitude_difference": 1.0805821287915838e-13,
+        "max_norm_error": 4.884981308350689e-15,
+        "max_energy_error": 1.4210854715202004e-14,
+        "energy_outside": 1.6735919017926615,
+        "current_residual": -6.210261194183886e-10
+      }
+    }
+  },
+  "retention": {
+    "1%": 2.248774849786119e-44,
+    "harmonic": 9.999000099989867e-05,
+    "summable": 0.5000499950004978
+  },
+  "homogeneous_quarters": {
+    "electric": [
+      1.0,
+      6.123233995736766e-17,
+      -1.0,
+      -1.8369701987210297e-16,
+      1.0
+    ],
+    "pairs": [
+      0.0,
+      0.28209479177387814,
+      3.4546648380201897e-17,
+      0.28209479177387814,
+      6.909329676040379e-17
+    ],
+    "current": [
+      0.0,
+      0.9999999999999999,
+      1.2246467991473532e-16,
+      -0.9999999999999999,
+      -2.4492935982947064e-16
+    ],
+    "matter": [
+      0.0,
+      0.49999999999999994,
+      7.498798913309288e-33,
+      0.49999999999999994,
+      2.999519565323715e-32
+    ]
+  },
+  "gravity": {
+    "dust_speed_and_turn": {
+      "0.9": [
+        0.7683757118544944,
+        null
+      ],
+      "1.15": [
+        0.3552648473198989,
+        4.408333333333335
+      ]
+    },
+    "balanced_pair_momentum": [
+      2.9342801502242417,
+      1.1842719282327012,
+      0.26034165586355523,
+      null
+    ],
+    "null_expansions": {
+      "ingoing 0.5": [
+        0.25,
+        -1.0
+      ],
+      "ingoing 1.2": [
+        -0.09999999999999998,
+        -1.0
+      ],
+      "outgoing 0.5": [
+        1.0,
+        -0.25
+      ],
+      "outgoing 1.2": [
+        1.0,
+        0.09999999999999998
+      ]
+    },
+    "scalar_radius_mass_expansions": {
+      "p=0.8 u=-0.32 v=1": [
+        0.5249761899362675,
+        0.048764116336605406,
+        1.2336719883889693,
+        -2.39477503628447
+      ],
+      "p=1.2 u=-0.6 v=1": [
+        0.5291502622129182,
+        0.20410081542498268,
+        0.28571428571428575,
+        -2.857142857142857
+      ],
+      "p=1.2 u=-0.32 v=1": [
+        0.27495454169735045,
+        0.20948917462655264,
+        -0.7936507936507929,
+        -8.730158730158728
+      ]
+    }
+  }
+}

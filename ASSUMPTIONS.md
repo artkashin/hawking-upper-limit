@@ -69,3 +69,9 @@ escape probability. These inputs imply no conserved graviton number and
 no physical mass gate. The finite bosonic and lead controls supply
 their interactions and channel data explicitly. See the [formal inventory](formal/assumption-inventory.json)
 and the [physical assessment](research/52-collective-gravity-assessment.md).
+
+## Phases 18 and 19
+
+- Stationary external-field calculations use stable scattering continua, time and planar translations, a prescribed source, vacuum incidence and open boundaries. Temporal pulses, a static gravitational ground state and an evolving cosmological in-state are distinct preparations.
+- The discharge benchmark uses a driven free boson equivalent to massless QED in 1+1 dimensions. The classical shell and scalar data are prepared independently. Their connection to an evaporating object is unproved.
+- The lead spectrum, two-site configurations and links are specified. The leakage ledger requires nonnegative irreversible fractions without replenishment. See the [formal labels](formal/assumption-inventory.json).
