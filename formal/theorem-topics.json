@@ -1477,5 +1477,83 @@
     ],
     "interpretation": "Eventually the ingoing component is negative.",
     "limitations": "The state and stationary conservation assumptions giving the two limits lie outside Lean."
+  },
+  "phase23_finite_noise": {
+    "theorems": [
+      "finite_noise_tail",
+      "same_noise_moments",
+      "no_tail_and_positive_tail",
+      "correlated_pair_moment",
+      "equal_marginals_opposite_sums"
+    ],
+    "phases": [
+      23
+    ],
+    "assumptions": [
+      "FINITE_NOISE"
+    ],
+    "interpretation": "One-sided moment bound and counterexamples for tails and correlations.",
+    "limitations": "No operator joint law or gravitational probability supplied."
+  },
+  "phase23_noise_response": {
+    "theorems": [
+      "response_crossing_criterion",
+      "adverse_slope_can_still_escape",
+      "small_response_excludes_flip",
+      "weighted_drop_needs_a_drop",
+      "regular_first_crossing",
+      "optical_noise_needed"
+    ],
+    "phases": [
+      23
+    ],
+    "assumptions": [
+      "NOISE_RESPONSE"
+    ],
+    "interpretation": "A drop requires a source. The margin controls whether a perturbation reverses the sign.",
+    "limitations": "No stochastic equations or continuation are assumed as axioms."
+  },
+  "phase23_chiral_sample": {
+    "theorems": [
+      "rst_gaussian_shift",
+      "rst_slope_tail",
+      "rst_variance_ratio"
+    ],
+    "phases": [
+      23
+    ],
+    "assumptions": [
+      "CHIRAL_SAMPLE"
+    ],
+    "interpretation": "Completion of the square, shifted draw threshold and relative variance.",
+    "limitations": "The conformal field law and its interpretation are analytical inputs."
+  },
+  "phase23_noise_smearing": {
+    "theorems": [
+      "conformal_phase_weight",
+      "noise_kernel_beam_scale"
+    ],
+    "phases": [
+      23
+    ],
+    "assumptions": [
+      "NOISE_SMEARING"
+    ],
+    "interpretation": "Quadrupole decomposition and dimensional rescaling.",
+    "limitations": "No proof of the stress two-point function or quadrature in Lean."
+  },
+  "phase23_flux_storage": {
+    "theorems": [
+      "horizon_flux_difference",
+      "photon_noise_survives"
+    ],
+    "phases": [
+      23
+    ],
+    "assumptions": [
+      "FLUX_STORAGE"
+    ],
+    "interpretation": "Flux matching requires zero storage change and a populated thermal mode has positive variance.",
+    "limitations": "Occupation law and energy ledger are inputs. No horizon flux inferred."
   }
 }

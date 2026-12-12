@@ -22,3 +22,7 @@ Under monotone energy loss an exactly periodic energy is constant. A continuous 
 ## Phase 22
 
 The real Schwarzschild Maxwell potential supports reflection and transmission. For stationary conserved spherical stress the difference of the two null components equals the outward Killing luminosity per area. Future regularity makes the outgoing component vanish at the horizon in the specified double-null chart. [Derivation and scope](research/62-hawking-counterstreams.md).
+
+## Phase 23
+
+One Gaussian-smeared chiral stress in the two-dimensional conformal vacuum has an exact shifted Gamma law. The symmetrized noise kernel fixes second moments. Assigning classical Gaussian histories requires another assumption. In four dimensions the null-surface limit can have divergent variance. [Sources and regimes](research/66-stress-noise-references.md).

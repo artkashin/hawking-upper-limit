@@ -525,3 +525,36 @@ The inventory retains the standard Lean foundational dependencies for each theor
 ## Phase22_Regular_Luminosity
 
 - `regular_positive_luminosity_defocus` ← no named project theorem · Model labels `REGULAR_LUMINOSITY`
+
+## Phase23_Finite_Noise
+
+- `correlated_pair_moment` ← no named project theorem · Model labels `FINITE_NOISE`
+- `equal_marginals_opposite_sums` ← no named project theorem · Model labels `FINITE_NOISE`
+- `finite_noise_tail` ← no named project theorem · Model labels `FINITE_NOISE`
+- `no_tail_and_positive_tail` ← no named project theorem · Model labels `FINITE_NOISE`
+- `same_noise_moments` ← no named project theorem · Model labels `FINITE_NOISE`
+
+## Phase23_Noise_Response
+
+- `adverse_slope_can_still_escape` ← no named project theorem · Model labels `NOISE_RESPONSE`
+- `optical_noise_needed` ← `defocusing_budget` · Model labels `NOISE_RESPONSE`
+- `regular_first_crossing` ← no named project theorem · Model labels `NOISE_RESPONSE`
+- `response_crossing_criterion` ← no named project theorem · Model labels `NOISE_RESPONSE`
+- `small_response_excludes_flip` ← no named project theorem · Model labels `NOISE_RESPONSE`
+- `weighted_drop_needs_a_drop` ← no named project theorem · Model labels `NOISE_RESPONSE`
+
+## Phase23_Chiral_Sample
+
+- `rst_gaussian_shift` ← no named project theorem · Model labels `CHIRAL_SAMPLE`
+- `rst_slope_tail` ← no named project theorem · Model labels `CHIRAL_SAMPLE`
+- `rst_variance_ratio` ← no named project theorem · Model labels `CHIRAL_SAMPLE`
+
+## Phase23_Noise_Smearing
+
+- `conformal_phase_weight` ← no named project theorem · Model labels `NOISE_SMEARING`
+- `noise_kernel_beam_scale` ← no named project theorem · Model labels `NOISE_SMEARING`
+
+## Phase23_Flux_Storage
+
+- `horizon_flux_difference` ← no named project theorem · Model labels `FLUX_STORAGE`
+- `photon_noise_survives` ← no named project theorem · Model labels `FLUX_STORAGE`

@@ -237,3 +237,7 @@ and radiation continua, including independently tested limitations.
 ## Phase 22
 
 [Primary sources and inputs](research/63-counterstream-references.md) cover electromagnetic transmission, renormalized Unruh stress, pressure fits, crossing shells, Vaidya horizons and alternative scattering mechanisms.
+
+## Phase 23
+
+[Sources and applicability](research/66-stress-noise-references.md) cover stress distributions, horizon smearing, stochastic gravity, focusing, vacuum nucleation estimates, crossing counts and mode statistics.

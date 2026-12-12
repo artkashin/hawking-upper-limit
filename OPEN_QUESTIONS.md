@@ -71,3 +71,7 @@ Can an open relativistic branch suppress every nonlinear overlap, including nons
 ## Phase 22
 
 Can a nonstationary collapse state with no incoming bath develop enough positive integrated null stress to reverse an outgoing expansion while the other expansion is negative? Can fluctuations achieve this even when the mean defocuses? Track simultaneous inclusive escape and future release in the same solution. [Decision tests](research/62-hawking-counterstreams.md).
+
+## Phase 23
+
+Does the joint state of escaping wave packets and finite-resolution near-zone stress show an excess focusing signal correlated with reflection, beyond the incoming vacuum background? Can one reconstruct enough causal higher correlations and metric response to distinguish a connected horizon fluctuation from a new trapped component? [Discriminating test](research/64-stochastic-trapping.md).

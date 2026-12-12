@@ -254,3 +254,18 @@ From the project root with the Phase 4 table present
     OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
     cd formal
     python3 scripts/verify.py
+
+## Phase 23 · Stress fluctuations and stochastic trapping
+
+[Trapping and counterexamples](research/64-stochastic-trapping.md) · [4D resolution and escape](research/65-noise-and-escape.md) · [Sources](research/66-stress-noise-references.md)
+
+An outgoing dilaton derivative can reverse in a specified two-dimensional stochastic model. Two sources with identical full covariance disagree about whether reversal is possible. The four-dimensional flat-space measurement depends on resolution. For the stationary photon barrier any finite reflected count leaves a positive chance of escape in an open thermal mode. No physical probability for black-hole reformation follows.
+
+[Fluctuations](results/phase23/fluctuations.png) · [Resolution](results/phase23/resolution.png) · [Data](results/phase23/checks.json) · [Verification](results/phase23/verification.txt)
+
+From the repository root with the pinned packages and the Phase 4 table
+
+    OPENBLAS_NUM_THREADS=1 python -W error -m experiments.stress_noise
+    OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
+    cd formal
+    python3 scripts/verify.py

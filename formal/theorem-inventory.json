@@ -1,6 +1,6 @@
 {
-  "authoredTheoremCount": 316,
-  "auditedTheoremDeclarations": 418,
+  "authoredTheoremCount": 334,
+  "auditedTheoremDeclarations": 436,
   "globalPhysicalAxioms": [],
   "theorems": {
     "SubcriticalDM.absorbed_energy_can_reactivate": {
@@ -88,6 +88,27 @@
         "SubcriticalDM.reach_preserves_sector"
       ],
       "foundationalAxioms": [],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.adverse_slope_can_still_escape": {
+      "statement": "∀ {m g kick scale : ℝ}, 0 < scale → kick < g + m / scale → 0 < m + scale * (g - kick)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_noise_response",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "A drop requires a source. The margin controls whether a perturbation reverses the sign.",
+      "modelAssumptionIds": [
+        "NOISE_RESPONSE"
+      ],
+      "limitations": "No stochastic equations or continuation are assumed as axioms.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
       "verificationStatus": "kernel-verified"
     },
     "SubcriticalDM.ae_positive_energy": {
@@ -982,6 +1003,27 @@
       "foundationalAxioms": [],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.conformal_phase_weight": {
+      "statement": "∀ (μ q : ℝ),\n  (μ - q) ^ 2 - (1 - q ^ 2) * (1 - μ ^ 2) / 2 =\n    4 * q ^ 2 / 3 - 2 * q * μ + (1 - q ^ 2 / 3) * ((3 * μ ^ 2 - 1) / 2)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_noise_smearing",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "Quadrupole decomposition and dimensional rescaling.",
+      "modelAssumptionIds": [
+        "NOISE_SMEARING"
+      ],
+      "limitations": "No proof of the stress two-point function or quadrature in Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.conservation_allows_soft_photon": {
       "statement": "∀ {M c ε : ℝ},\n  0 < M →\n    0 < c →\n      0 < ε →\n        ∃ d e p, 0 < d ∧ d < M ∧ 0 < e ∧ e < ε ∧ SubcriticalDM.OnShellDaughter M d c e p ∧ p * c = e",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -1209,6 +1251,27 @@
         "UNIFORM_AMPLITUDE_REMAINDER_BOUND"
       ],
       "limitations": "Bessel identities, operator domain and scattering are treated analytically. Neither the mass operator in gravity nor the needed complete gravitational amplitude bound has been constructed.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.correlated_pair_moment": {
+      "statement": "∀ (a b : ℝ), ((a + b) / 2) ^ 2 = (a ^ 2 + 2 * a * b + b ^ 2) / 4",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_finite_noise",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "One-sided moment bound and counterexamples for tails and correlations.",
+      "modelAssumptionIds": [
+        "FINITE_NOISE"
+      ],
+      "limitations": "No operator joint law or gravitational probability supplied.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [
@@ -1923,6 +1986,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.equal_marginals_opposite_sums": {
+      "statement": "∀ (a : ℝ), 0 < a → (a + -a) / 2 = 0 ∧ 0 < (a + a) / 2 ∧ (-a + -a) / 2 < 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_finite_noise",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "One-sided moment bound and counterexamples for tails and correlations.",
+      "modelAssumptionIds": [
+        "FINITE_NOISE"
+      ],
+      "limitations": "No operator joint law or gravitational probability supplied.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.eventual_crossing": {
       "statement": "∀ {s : ℕ → ℝ} {q : ℝ},\n  0 ≤ q →\n    q < 1 →\n      s 0 ≤ 1 →\n        (∀ (n : ℕ), 0 ≤ s n) → (∀ (n : ℕ), s (n + 1) ≤ q * s n) → Filter.Tendsto s Filter.atTop (nhds 0)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -2108,6 +2192,27 @@
       "directProjectReferences": [
         "SubcriticalDM.retainedFraction"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.finite_noise_tail": {
+      "statement": "∀ {ι : Type u_1} (s : Finset ι) (p x : ι → ℝ),\n  (∀ i ∈ s, 0 ≤ p i) →\n    ∑ i ∈ s, p i = 1 →\n      ∑ i ∈ s, p i * x i = 0 →\n        ∀ {d V : ℝ},\n          0 < d →\n            0 ≤ V → ∑ i ∈ s, p i * x i ^ 2 = V → (∑ i ∈ s, if d ≤ x i then p i else 0) ≤ V / (V + d ^ 2)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_finite_noise",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "One-sided moment bound and counterexamples for tails and correlations.",
+      "modelAssumptionIds": [
+        "FINITE_NOISE"
+      ],
+      "limitations": "No operator joint law or gravitational probability supplied.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -3448,6 +3553,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.horizon_flux_difference": {
+      "statement": "∀ {outward inward stored : ℝ}, outward + inward + stored = 0 → (inward = -outward ↔ stored = 0)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_flux_storage",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "Flux matching requires zero storage change and a populated thermal mode has positive variance.",
+      "modelAssumptionIds": [
+        "FLUX_STORAGE"
+      ],
+      "limitations": "Occupation law and energy ledger are inputs. No horizon flux inferred.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.horizon_sign_on_radial_null_equation": {
       "statement": "∀ {rH r : ℝ},\n  0 < r →\n    (0 < SubcriticalDM.schwarzschildLapse rH r / 2 ↔ rH < r) ∧\n      (SubcriticalDM.schwarzschildLapse rH r / 2 = 0 ↔ r = rH)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -4558,6 +4684,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.no_tail_and_positive_tail": {
+      "statement": "((1 / 2 * if 2 ≤ -1 then 1 else 0) + 1 / 2 * if 2 ≤ 1 then 1 else 0) = 0 ∧\n  ((4 / 5 * if 2 ≤ -1 / 2 then 1 else 0) + 1 / 5 * if 2 ≤ 2 then 1 else 0) = 1 / 5",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_finite_noise",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "One-sided moment bound and counterexamples for tails and correlations.",
+      "modelAssumptionIds": [
+        "FINITE_NOISE"
+      ],
+      "limitations": "No operator joint law or gravitational probability supplied.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.node_alone_does_not_match_discrete_equation": {
       "statement": "∃ node g wrongBare,\n  0 < node ∧\n    0 < g ∧ g * (node - node) * Real.exp (-node / 2) = 0 ∧ wrongBare ≠ SubcriticalDM.embeddedBare g node",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -4577,6 +4724,27 @@
       "directProjectReferences": [
         "SubcriticalDM.embeddedBare"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.noise_kernel_beam_scale": {
+      "statement": "∀ {a b w L J : ℝ}, J / (L * a * (L * b) ^ 5 * (L * w) ^ 2) = J / (a * b ^ 5 * w ^ 2) / L ^ 8",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_noise_smearing",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "Quadrupole decomposition and dimensional rescaling.",
+      "modelAssumptionIds": [
+        "NOISE_SMEARING"
+      ],
+      "limitations": "No proof of the stress two-point function or quadrature in Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -4816,6 +4984,31 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.optical_noise_needed": {
+      "statement": "∀ {initial mean δ : ℝ},\n  0 < initial →\n    mean ≤ 0 → initial - (mean + δ) < 0 → initial - mean < δ ∧ initial ≤ initial - mean ∧ 0 < δ",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_noise_response",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "A drop requires a source. The margin controls whether a perturbation reverses the sign.",
+      "modelAssumptionIds": [
+        "NOISE_RESPONSE"
+      ],
+      "limitations": "No stochastic equations or continuation are assumed as axioms.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.defocusing_budget"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.defocusing_budget"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.outside_projection_unreachable": {
       "statement": "∀ {V : Type u_1} {p f : V → V},\n  Function.Commute p f → ∀ {v w : V}, p v = v → p w ≠ w → ∀ (n : ℕ), f^[n] v ≠ w",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -4993,6 +5186,27 @@
       "directProjectReferences": [
         "SubcriticalDM.photonEnergy"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.photon_noise_survives": {
+      "statement": "∀ {n : ℝ}, 0 < n → 0 < n * (1 + n) ∧ 0 < 1 / (1 + n) ∧ 1 / (1 + n) < 1",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_flux_storage",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "Flux matching requires zero storage change and a populated thermal mode has positive variance.",
+      "modelAssumptionIds": [
+        "FLUX_STORAGE"
+      ],
+      "limitations": "Occupation law and energy ledger are inputs. No horizon flux inferred.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -6142,6 +6356,27 @@
       "foundationalAxioms": [],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.regular_first_crossing": {
+      "statement": "∀ {H H₀ critical a q B S : ℝ},\n  critical < H₀ → H₀ ≤ H → a * q < B → S < 0 → critical < H ∧ -B + a * q < 0 ∧ S < 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_noise_response",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "A drop requires a source. The margin controls whether a perturbation reverses the sign.",
+      "modelAssumptionIds": [
+        "NOISE_RESPONSE"
+      ],
+      "limitations": "No stochastic equations or continuation are assumed as axioms.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.regular_positive_luminosity_defocus": {
       "statement": "∀ {α : Type u_1} {l : Filter α} {outgoing ingoing flux : α → ℝ} {limit : ℝ},\n  0 < limit →\n    Filter.Tendsto outgoing l (nhds 0) →\n      Filter.Tendsto flux l (nhds limit) →\n        (∀ (x : α), ingoing x = outgoing x - flux x) → ∀ᶠ (x : α) in l, ingoing x < 0",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -6209,6 +6444,27 @@
         "SubcriticalDM.History.required",
         "SubcriticalDM.ReducesMass"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.response_crossing_criterion": {
+      "statement": "∀ {m g kick scale : ℝ}, 0 < scale → (m + scale * (g - kick) < 0 ↔ g + m / scale < kick)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_noise_response",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "A drop requires a source. The margin controls whether a perturbation reverses the sign.",
+      "modelAssumptionIds": [
+        "NOISE_RESPONSE"
+      ],
+      "limitations": "No stochastic equations or continuation are assumed as axioms.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -6422,6 +6678,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.rst_gaussian_shift": {
+      "statement": "∀ (v v₀ width : ℝ),\n  0 < width →\n    -(v - v₀) ^ 2 / width ^ 2 - v = -(v - (v₀ - width ^ 2 / 2)) ^ 2 / width ^ 2 - v₀ + width ^ 2 / 4",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_chiral_sample",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "Completion of the square, shifted draw threshold and relative variance.",
+      "modelAssumptionIds": [
+        "CHIRAL_SAMPLE"
+      ],
+      "limitations": "The conformal field law and its interpretation are analytical inputs.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.rst_no_retrapping": {
       "statement": "∀ {a X Y k : ℝ}, 0 < a → 0 < X → X < Y → 0 ≤ X * k - a → 0 < Y * k - a",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -6485,6 +6762,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.rst_slope_tail": {
+      "statement": "∀ {a α width draw : ℝ}, 0 < width → (a - (draw - α) / width ^ 2 < 0 ↔ α + a * width ^ 2 < draw)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_chiral_sample",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "Completion of the square, shifted draw threshold and relative variance.",
+      "modelAssumptionIds": [
+        "CHIRAL_SAMPLE"
+      ],
+      "limitations": "The conformal field law and its interpretation are analytical inputs.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.rst_terminal_balance": {
       "statement": "∀ {a q m : ℝ}, 0 < a → q < 1 → m < a * (m / a + 1 - q) ∧ a * (m / a + 1 - q) - a * (1 - q) = m",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -6518,6 +6816,27 @@
         "RST_BRANCH"
       ],
       "limitations": "No global causal extension or four-dimensional lift.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.rst_variance_ratio": {
+      "statement": "∀ {N width : ℝ}, 0 < N → 0 < width → N / 24 / width ^ 4 / (N / 48) ^ 2 = 96 / (N * width ^ 4)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_chiral_sample",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "Completion of the square, shifted draw threshold and relative variance.",
+      "modelAssumptionIds": [
+        "CHIRAL_SAMPLE"
+      ],
+      "limitations": "The conformal field law and its interpretation are analytical inputs.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [
@@ -6570,6 +6889,27 @@
         "RELATIVISTIC_CONSERVATION"
       ],
       "limitations": "Kinematics and finite tensors. The lemmas derive neither a microscopic transition amplitude nor full BMS charge matching.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.same_noise_moments": {
+      "statement": "1 / 2 * -1 + 1 / 2 * 1 = 0 ∧\n  1 / 2 * (-1) ^ 2 + 1 / 2 * 1 ^ 2 = 1 ∧\n    4 / 5 * (-1 / 2) + 1 / 5 * 2 = 0 ∧\n      4 / 5 * (-1 / 2) ^ 2 + 1 / 5 * 2 ^ 2 = 1 ∧ 1 < 2 ∧ 1 / 5 = 1 / (1 + 2 ^ 2)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_finite_noise",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "One-sided moment bound and counterexamples for tails and correlations.",
+      "modelAssumptionIds": [
+        "FINITE_NOISE"
+      ],
+      "limitations": "No operator joint law or gravitational probability supplied.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [
@@ -7108,6 +7448,27 @@
         "SubcriticalDM.singleSupport",
         "SubcriticalDM.singleSupport._proof_1"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.small_response_excludes_flip": {
+      "statement": "∀ {m δ : ℝ}, |δ| < m → 0 < m + δ",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_noise_response",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "A drop requires a source. The margin controls whether a perturbation reverses the sign.",
+      "modelAssumptionIds": [
+        "NOISE_RESPONSE"
+      ],
+      "limitations": "No stochastic equations or continuation are assumed as axioms.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -7931,6 +8292,27 @@
         "SubcriticalDM.dispersion_propagating_iff",
         "SubcriticalDM.reach_preserves_sector"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.weighted_drop_needs_a_drop": {
+      "statement": "∀ {ι : Type u_1} (s : Finset ι) (w d : ι → ℝ),\n  (∀ i ∈ s, 0 ≤ w i) → ∑ i ∈ s, w i * d i < 0 → ∃ i ∈ s, d i < 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase23_noise_response",
+      "phaseSources": [
+        23
+      ],
+      "physicalInterpretation": "A drop requires a source. The margin controls whether a perturbation reverses the sign.",
+      "modelAssumptionIds": [
+        "NOISE_RESPONSE"
+      ],
+      "limitations": "No stochastic equations or continuation are assumed as axioms.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",

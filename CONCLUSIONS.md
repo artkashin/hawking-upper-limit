@@ -283,3 +283,9 @@ The common missing result is a dynamically accessible localized sector of one ne
 ## Phase 22 · The sign of the returning source
 
 [The four-dimensional test](research/62-hawking-counterstreams.md) confirms electromagnetic backscatter. Counting all reflected horizon-normalized thermal modes as a positive inward source fails to converge. Near a regular future horizon, stationary outward luminosity implies negative ingoing null stress. Both photon stress fits give radial defocusing across the exterior. Positive infall can trap a late ray in separate shell and Vaidya solutions while earlier energy still escapes. A self-sustaining cycle, a protected mass interval and a sharp endpoint remain unestablished.
+
+## Phase 23 · What the mean stress leaves open
+
+[Correlated stress fluctuations](research/64-stochastic-trapping.md) reverse the outgoing dilaton derivative in some histories of an explicit stochastic closure. Two stationary processes with identical full covariance give zero versus positive crossing probability. A noise kernel alone cannot establish or exclude rare recapture without a law for histories. The tested perturbation comes from the incoming vacuum. Self-generated feedback from emitted radiation remains unproved.
+
+[Four-dimensional controls](research/65-noise-and-escape.md) quantify the effects of measurement width and angular averaging. Linear scattering of a thermal photon mode leaves an open escape channel conditional on any finite returned count. The calculations do not establish another black hole, repeated release, exact isolation or a critical mass.

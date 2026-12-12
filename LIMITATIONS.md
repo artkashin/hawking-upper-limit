@@ -98,3 +98,7 @@ The small-amplitude current is a forced perturbative coefficient. Its numerical 
 ## Phase 22
 
 [Report 62](research/62-hawking-counterstreams.md) has no fluctuation calculation or joint evolution of the quantum field and 4D metric in the strong regime. The fits share data. Their polynomial inequalities do not bound fitting errors. Positive Vaidya inflow is prescribed separately and changes the horizon of an existing hole.
+
+## Phase 23
+
+The [stochastic constraint](research/64-stochastic-trapping.md) omits intrinsic metric fluctuations, earlier history and fluctuating outgoing stress. The exact one-window distribution does not justify the Gaussian path measure. [Flat-space variance and far-field counting](research/65-noise-and-escape.md) cannot replace a causal near-horizon noise and metric calculation. No simulated count is a four-dimensional black-hole formation probability.

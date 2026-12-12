@@ -154,3 +154,14 @@ the [inventory](theorem-inventory.json), [graph](dependency-graph.md) and
 | Dust sign comparison, nonpositive focusing budget, shell exchange, jump criterion and energy-window bounds with an explicit capture witness and a partial-return inequality | Raychaudhuri, shell matching, positive inputs and physical orientation are conditional. No dynamical construction of the initial state. |
 
 The full wave evolution, the three other stress fits, affine quadrature, the Vaidya inequalities and numerical bracketing are outside Lean. The [inventory](theorem-inventory.json) and [audit](proof-axioms.txt) include generated declarations separately from authored counts.
+
+## Phase 23 · Stress fluctuations
+
+| Kernel-verified in [StressNoise](SubcriticalDM/StressNoise.lean) | Analytical or numerical inputs outside Lean |
+|---|---|
+| Finite weighted one-sided variance bound, explicit equal-moment distributions with different tails, pair variance algebra and opposite-sum examples | Measure-theoretic extension, the full equal-covariance processes and their probabilities. |
+| Threshold and margin comparisons, required fluctuation above mean, finite weighted sign witness and regular-branch sign implications | The physical source, continuity, regularity before first crossing and both gravitational field equations. |
+| Gaussian exponent shift, chiral tail equivalence and relative variance algebra | CFT vacuum law, smearing, temporal covariance, response, Rice formula and simulations. |
+| Angular polynomial, homogeneity identity, storage condition and single-mode variance and quiet probability inequalities | Minkowski kernel, spherical integral, state at infinity, photon partition and conditional escape law. |
+
+No quantum history, microscopic horizon or stochastic gravity law was introduced as a Lean axiom. See the [theorem inventory](theorem-inventory.json), [assumptions](assumption-inventory.json), [dependencies](dependency-graph.md) and [audit](proof-axioms.txt).

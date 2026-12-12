@@ -83,3 +83,7 @@ The Schrödinger–Poisson calculation assumes a massive nonrelativistic complex
 ## Phase 22
 
 [Report 62](research/62-hawking-counterstreams.md) separates classical Maxwell scattering, stationary mean stress with a regular future horizon and positive luminosity, and independent positive accretion data. Extending the near-horizon sign outwards uses published polynomial pressure fits. Infall normalization, window, null dust approximation and stationary future are control inputs.
+
+## Phase 23
+
+[Report 64](research/64-stochastic-trapping.md) uses the chiral vacuum, incoming-only smoothed stochastic forcing, matching to fixed initial geometry and a prescribed history law. [Report 65](research/65-noise-and-escape.md) separates flat conformal-scalar stress sampling from stationary thermal photon scattering with vacuum input, a passive barrier and independent long-time bins. None of the three sources is identified with either of the others.

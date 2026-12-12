@@ -147,3 +147,7 @@ numerical inputs outside the kernel.
 ## Phase 22
 
 [Counterstream](SubcriticalDM/Counterstream.lean) adds fourteen theorems. The cumulative inventory contains 316 authored theorems and 418 audited declarations. See the [scope](proof-status.md) and [physical derivation](../research/62-hawking-counterstreams.md).
+
+## Phase 23
+
+[StressNoise](SubcriticalDM/StressNoise.lean) adds eighteen theorems, including a finite weighted Cantelli bound. The cumulative inventory contains 334 authored theorems and 436 audited declarations. See [proof status](proof-status.md) and [report 64](../research/64-stochastic-trapping.md).

@@ -381,6 +381,26 @@
     "REGULAR_LUMINOSITY": {
       "kind": "conditional model",
       "statement": "Outgoing double-null component tends to zero, its difference from the ingoing component tends to a strictly positive value."
+    },
+    "FINITE_NOISE": {
+      "kind": "conditional model",
+      "statement": "Finite positive normalized weights and specified first two moments, or explicit discrete controls."
+    },
+    "NOISE_RESPONSE": {
+      "kind": "conditional model",
+      "statement": "Supplied response budget or regular initial branch with specified expansion signs."
+    },
+    "CHIRAL_SAMPLE": {
+      "kind": "conditional model",
+      "statement": "Gaussian window, specified positive width, central charge and normalization for the model."
+    },
+    "NOISE_SMEARING": {
+      "kind": "conditional model",
+      "statement": "Specified angular polynomial and homogeneous expression for a smeared spectral integral."
+    },
+    "FLUX_STORAGE": {
+      "kind": "conditional model",
+      "statement": "Conservation with an intermediate storage term or a positive mode occupation."
     }
   }
 }

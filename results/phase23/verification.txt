@@ -1,0 +1,18 @@
+Phase 23 verification from the repository root
+Python 3.12.16 with requirements.txt
+OPENBLAS_NUM_THREADS=1 python -W error -m experiments.stress_noise
+Generated checks.json, fluctuations.png and resolution.png.
+Seed 2301, 65536 histories per setting, shared draws across parameter comparisons.
+The fixed input for far-field counting is results/phase4/greybody.csv.
+OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
+164 tests passed, including 14 tests in test_stress_noise.py.
+
+Lean 4.19.0 with the Mathlib revision in formal/lake-manifest.json
+cd formal
+python3 scripts/verify.py --update
+python3 scripts/verify.py
+334 authored theorems and 436 theorem declarations verified.
+18 new authored theorems in SubcriticalDM/StressNoise.lean.
+Foundational axioms used: Classical.choice, Quot.sound, propext
+Pre-existing nonfatal style warning in CollectiveGravity.lean.
+See formal/proof-status.md for physical and analytical limitations.

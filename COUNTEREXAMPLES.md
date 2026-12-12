@@ -131,3 +131,7 @@ A [bound linear pulsation](research/59-gravitational-oscillations.md) has nonzer
 ## Phase 22
 
 The [crossing shells](research/62-hawking-counterstreams.md) with initial mass 10 and exterior mass 9 allow capture of a later ray at radius 17 while one energy unit has already escaped. The revised photon fit has negative outward-cone projection up to the photon sphere yet positive tangential projection at radius 30M. Neither capture nor a restricted angular sign licenses a global conclusion.
+
+## Phase 23
+
+[Two stationary sources](research/64-stochastic-trapping.md) with the same full covariance and a common lower bound give strict exclusion versus positive probability of an outgoing sign change. The construction tests inference from second moments. Neither source replicates the exact chiral marginal. [A reflected thermal population](research/65-noise-and-escape.md) can coexist with escaping photons in the same mode.
