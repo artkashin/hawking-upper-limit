@@ -144,3 +144,13 @@ No physical axioms are added. The new groups and their limitations are in
 No new physical axiom or placeholder was introduced. The audit regenerates
 the [inventory](theorem-inventory.json), [graph](dependency-graph.md) and
 [axiom report](proof-axioms.txt).
+
+## Phase 22 · Counterstreams
+
+| Verified in [Counterstream](SubcriticalDM/Counterstream.lean) | Inputs and limitations |
+|---|---|
+| Angular projection identity and bound, horizon identity, radial, tangential and cone inequalities for the revised Maxwell polynomial | Decimal model parameters, physical frame, scaling and validity of the fit are supplied. No error estimate for an exact Unruh state. |
+| Eventual ingoing negativity from two limits and a balance identity | Regularity in ingoing coordinates, Killing luminosity and the coordinate transformation are analytical inputs. |
+| Dust sign comparison, nonpositive focusing budget, shell exchange, jump criterion and energy-window bounds with an explicit capture witness and a partial-return inequality | Raychaudhuri, shell matching, positive inputs and physical orientation are conditional. No dynamical construction of the initial state. |
+
+The full wave evolution, the three other stress fits, affine quadrature, the Vaidya inequalities and numerical bracketing are outside Lean. The [inventory](theorem-inventory.json) and [audit](proof-axioms.txt) include generated declarations separately from authored counts.

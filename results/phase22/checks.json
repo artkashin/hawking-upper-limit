@@ -1,0 +1,511 @@
+{
+  "packets": [
+    {
+      "ell": 1,
+      "center": 0.2,
+      "h": 0.1,
+      "boundary": 330,
+      "max_energy_error": 3.608224830031759e-14,
+      "net_inner": 0.014808894252790767,
+      "net_outer": 0.014808894252801566,
+      "returned": 0.9851920479161724,
+      "transmission_prediction": 0.014811764235309288,
+      "monochromatic": [
+        0.0019752828117619555,
+        0.9980247172908934
+      ],
+      "peak_return_time": 96.25
+    },
+    {
+      "ell": 1,
+      "center": 0.6,
+      "h": 0.1,
+      "boundary": 330,
+      "max_energy_error": 5.551115123125783e-15,
+      "net_inner": 0.8117537752065069,
+      "net_outer": 0.8117537752065017,
+      "returned": 0.18824477152886396,
+      "transmission_prediction": 0.8119550748516079,
+      "monochromatic": [
+        0.8258413593029422,
+        0.17415868783143568
+      ],
+      "peak_return_time": 99.45
+    },
+    {
+      "ell": 2,
+      "center": 0.4,
+      "h": 0.1,
+      "boundary": 330,
+      "max_energy_error": 8.770761894538737e-15,
+      "net_inner": 0.00026507262519731724,
+      "net_outer": 0.0002650726252001306,
+      "returned": 0.9997383673355859,
+      "transmission_prediction": 0.0002650863129337811,
+      "monochromatic": [
+        5.245924622271571e-05,
+        0.9999475407548418
+      ],
+      "peak_return_time": 94.25
+    },
+    {
+      "ell": 1,
+      "center": 0.4,
+      "h": 0.2,
+      "boundary": 330,
+      "max_energy_error": 1.5543122344752192e-15,
+      "net_inner": 0.2416777427432075,
+      "net_outer": 0.24167774274318557,
+      "returned": 0.7583197871260867,
+      "transmission_prediction": 0.2421631432483385,
+      "monochromatic": [
+        0.12994370843391112,
+        0.8700562973482631
+      ],
+      "peak_return_time": 98.80000000000001
+    },
+    {
+      "ell": 1,
+      "center": 0.4,
+      "h": 0.1,
+      "boundary": 410,
+      "max_energy_error": 9.769962616701378e-15,
+      "net_inner": 0.2420410838696062,
+      "net_outer": 0.2420410838695871,
+      "returned": 0.7579582743156772,
+      "transmission_prediction": 0.2421631432483385,
+      "monochromatic": [
+        0.12994370843391112,
+        0.8700562973482631
+      ],
+      "peak_return_time": 98.75
+    },
+    {
+      "ell": 1,
+      "center": 0.4,
+      "h": 0.1,
+      "boundary": 330,
+      "max_energy_error": 9.769962616701378e-15,
+      "net_inner": 0.2420410838696062,
+      "net_outer": 0.2420410838695871,
+      "returned": 0.7579582743156772,
+      "transmission_prediction": 0.2421631432483385,
+      "monochromatic": [
+        0.12994370843391112,
+        0.8700562973482631
+      ],
+      "peak_return_time": 98.75
+    },
+    {
+      "ell": 1,
+      "center": 0.4,
+      "h": 0.05,
+      "boundary": 330,
+      "max_energy_error": 4.496403249731884e-14,
+      "net_inner": 0.24213197918980378,
+      "net_outer": 0.24213197918978027,
+      "returned": 0.7578678588569934,
+      "transmission_prediction": 0.2421631432483385,
+      "monochromatic": [
+        0.12994370843391112,
+        0.8700562973482631
+      ],
+      "peak_return_time": 98.72500000000001
+    }
+  ],
+  "multipoles": {
+    "1": {
+      "reference": 0.0024867959858108648,
+      "escaping": 3.2962041833214824e-05,
+      "subtracted": 0.00245383394397765
+    },
+    "2": {
+      "reference": 0.006631455962162306,
+      "escaping": 3.362930656407357e-05,
+      "subtracted": 0.006597826655598232
+    },
+    "3": {
+      "reference": 0.012433979929054324,
+      "escaping": 3.363937327836395e-05,
+      "subtracted": 0.012400340555775961
+    },
+    "5": {
+      "reference": 0.029012619834460088,
+      "escaping": 3.3639504960264853e-05,
+      "subtracted": 0.02897898032949982
+    },
+    "9": {
+      "reference": 0.08206426753175854,
+      "escaping": 3.363950497712087e-05,
+      "subtracted": 0.08203062802678142
+    }
+  },
+  "fits": {
+    "Maxwell-2018": {
+      "certificate": {
+        "luminosity_factor": "14609/6000",
+        "minus_Q_over_z": [
+          "818/5",
+          "3681/25",
+          "94891/750",
+          "74131/1000",
+          "14609/1250",
+          "14609/1500"
+        ],
+        "minus_tangent_inner": [
+          "45130901/162000",
+          "47302541/162000",
+          "1894981/6480",
+          "44325103/162000",
+          "454247/2000",
+          "2550667/18000",
+          "14609/6000"
+        ]
+      },
+      "samples": {
+        "2.1": {
+          "radial": -10.95236185393064,
+          "tangential": -106.17104590422726,
+          "extra_inward_over_luminosity": 1.1245494408170327,
+          "optical_at_mass_100": -7.324803770483298e-07
+        },
+        "2.5": {
+          "radial": -24.50645674666665,
+          "tangential": -270.72878224,
+          "extra_inward_over_luminosity": 2.516235547949903,
+          "optical_at_mass_100": -3.8802599077906753e-07
+        },
+        "3.0": {
+          "radial": -38.06301234567903,
+          "tangential": -278.58580864197535,
+          "extra_inward_over_luminosity": 3.9081743116242578,
+          "optical_at_mass_100": -2.741876415433063e-07
+        },
+        "4.0": {
+          "radial": -46.47654166666666,
+          "tangential": -203.7221875,
+          "extra_inward_over_luminosity": 4.772045485659545,
+          "optical_at_mass_100": -1.7375456511090016e-07
+        },
+        "8.0": {
+          "radial": -34.278466145833335,
+          "tangential": -58.41639192708334,
+          "extra_inward_over_luminosity": 3.5195906098124596,
+          "optical_at_mass_100": -6.922762956921372e-08
+        },
+        "20.0": {
+          "radial": -15.473546893333332,
+          "tangential": -4.441248513333342,
+          "extra_inward_over_luminosity": 1.5887685905948454,
+          "optical_at_mass_100": -2.4429848110615964e-08
+        }
+      },
+      "luminosity_coefficient": 3.36385208858433e-05
+    },
+    "Maxwell-2017": {
+      "certificate": {
+        "luminosity_factor": "7303/3000",
+        "minus_Q_over_z": [
+          "5731/25",
+          "51579/250",
+          "33923/375",
+          "20079/250",
+          "7303/625",
+          "7303/750"
+        ],
+        "minus_tangent_inner": [
+          "67356041/243000",
+          "23543137/81000",
+          "70909519/243000",
+          "22188929/81000",
+          "6150053/27000",
+          "141421/1000",
+          "7303/3000"
+        ]
+      },
+      "samples": {
+        "2.1": {
+          "radial": -11.033562504243406,
+          "tangential": -106.17582511839387,
+          "extra_inward_over_luminosity": 1.1331195232346332,
+          "optical_at_mass_100": -7.656844242479312e-07
+        },
+        "2.5": {
+          "radial": -24.36075178666671,
+          "tangential": -270.38972895999996,
+          "extra_inward_over_luminosity": 2.5017888319868504,
+          "optical_at_mass_100": -4.1847817046897303e-07
+        },
+        "3.0": {
+          "radial": -37.26340740740743,
+          "tangential": -277.185353909465,
+          "extra_inward_over_luminosity": 3.826859585862724,
+          "optical_at_mass_100": -3.064239885642525e-07
+        },
+        "4.0": {
+          "radial": -47.44929166666667,
+          "tangential": -205.00281250000003,
+          "extra_inward_over_luminosity": 4.87292465425166,
+          "optical_at_mass_100": -2.0674995731998422e-07
+        },
+        "8.0": {
+          "radial": -41.77278059895834,
+          "tangential": -66.09281868489582,
+          "extra_inward_over_luminosity": 4.2899610364533265,
+          "optical_at_mass_100": -9.160105839848046e-08
+        },
+        "20.0": {
+          "radial": -21.029643773333333,
+          "tangential": -6.680916553333326,
+          "extra_inward_over_luminosity": 2.1596922949472743,
+          "optical_at_mass_100": -3.385359565555986e-08
+        }
+      },
+      "luminosity_coefficient": 3.363161311921631e-05
+    },
+    "scalar-2018": {
+      "certificate": {
+        "luminosity_factor": "2154001/400000",
+        "minus_Q_over_z": [
+          "631/1250",
+          "5679/12500",
+          "212413/50000",
+          "2968317/200000",
+          "6462003/250000",
+          "2154001/100000"
+        ],
+        "minus_tangent_inner": [
+          "23573269/10800000",
+          "385146461/97200000",
+          "110373433/19440000",
+          "76389107/10800000",
+          "84226991/10800000",
+          "26687129/3600000",
+          "2154001/400000"
+        ]
+      },
+      "samples": {
+        "2.1": {
+          "radial": -21.176382076741003,
+          "tangential": -6.650994511827084,
+          "extra_inward_over_luminosity": 0.9831184886516302,
+          "optical_at_mass_100": -5.711615157383396e-07
+        },
+        "2.5": {
+          "radial": -16.7245703168,
+          "tangential": -5.9362924504,
+          "extra_inward_over_luminosity": 0.7764420869256792,
+          "optical_at_mass_100": -8.062727086167727e-08
+        },
+        "3.0": {
+          "radial": -11.301581563786007,
+          "tangential": -2.1827100925925893,
+          "extra_inward_over_luminosity": 0.5246785662488553,
+          "optical_at_mass_100": -2.7017598404858437e-08
+        },
+        "4.0": {
+          "radial": -5.382108125,
+          "tangential": 2.8489109375000004,
+          "extra_inward_over_luminosity": 0.249865627963961,
+          "optical_at_mass_100": -7.258474101111944e-09
+        },
+        "8.0": {
+          "radial": -0.7809323828125,
+          "tangential": 6.212161308593751,
+          "extra_inward_over_luminosity": 0.03625496844302765,
+          "optical_at_mass_100": -6.823463505566701e-10
+        },
+        "20.0": {
+          "radial": -0.08888810260000002,
+          "tangential": 5.7444324047,
+          "extra_inward_over_luminosity": 0.004126650943987491,
+          "optical_at_mass_100": -9.72559780076525e-11
+        }
+      },
+      "luminosity_coefficient": 7.43966811143415e-05
+    },
+    "scalar-Visser": {
+      "certificate": {
+        "luminosity_factor": "1069777/200000",
+        "minus_Q_over_z": [
+          "0",
+          "0",
+          "98369/25000",
+          "1463253/100000",
+          "3209331/125000",
+          "1069777/50000"
+        ],
+        "minus_tangent_inner": [
+          "429199/200000",
+          "63596719/16200000",
+          "91398239/16200000",
+          "38005351/5400000",
+          "1676903/216000",
+          "13277873/1800000",
+          "1069777/200000"
+        ]
+      },
+      "samples": {
+        "2.1": {
+          "radial": -21.032031480122555,
+          "tangential": -6.614894113200191,
+          "extra_inward_over_luminosity": 0.9830100796765381,
+          "optical_at_mass_100": -5.662627371723722e-07
+        },
+        "2.5": {
+          "radial": -16.5803425792,
+          "tangential": -5.9005356976000005,
+          "extra_inward_over_luminosity": 0.7749438705075918,
+          "optical_at_mass_100": -7.92371570976577e-08
+        },
+        "3.0": {
+          "radial": -11.15671308641975,
+          "tangential": -2.1459949999999988,
+          "extra_inward_over_luminosity": 0.5214504091235721,
+          "optical_at_mass_100": -2.6165275553588545e-08
+        },
+        "4.0": {
+          "radial": -5.241276249999999,
+          "tangential": 2.879796875,
+          "extra_inward_over_luminosity": 0.24497050553526578,
+          "optical_at_mass_100": -6.742658194487344e-09
+        },
+        "8.0": {
+          "radial": -0.680133828125,
+          "tangential": 6.199234492187499,
+          "extra_inward_over_luminosity": 0.0317885796817935,
+          "optical_at_mass_100": -4.732553469439148e-10
+        },
+        "20.0": {
+          "radial": -0.04171350440000001,
+          "tangential": 5.702520551799999,
+          "extra_inward_over_luminosity": 0.0019496355034740894,
+          "optical_at_mass_100": -2.220809585810861e-11
+        }
+      },
+      "luminosity_coefficient": 7.389769859202192e-05
+    }
+  },
+  "positive_controls": [
+    {
+      "start": 72,
+      "fraction": 0.01,
+      "delay": 0,
+      "stride": 1,
+      "threshold": 9.379838556616312e-06,
+      "linear": 9.376911619394228e-06,
+      "upper": 9.623301859126586e-06,
+      "window_weight": 0.9997444363679526,
+      "forward": {
+        "0.9": {
+          "hit": 10.979032827038875,
+          "end_gap": 0.00020742376817828396
+        },
+        "1.1": {
+          "hit": null,
+          "end_gap": 31.6097631112799
+        }
+      }
+    },
+    {
+      "start": 72,
+      "fraction": 0.01,
+      "delay": 0,
+      "stride": 2,
+      "threshold": 9.379838553762325e-06,
+      "linear": 9.37691161272766e-06,
+      "upper": 9.62330185251812e-06,
+      "window_weight": 0.9997444363679526
+    },
+    {
+      "start": 72,
+      "fraction": 0.01,
+      "delay": 0,
+      "stride": 4,
+      "threshold": 9.37983844914001e-06,
+      "linear": 9.376911504808314e-06,
+      "upper": 9.623301745512558e-06,
+      "window_weight": 0.9997444363679526
+    },
+    {
+      "start": 72,
+      "fraction": 0.01,
+      "delay": 4,
+      "stride": 1,
+      "threshold": 1.269433324512366e-06,
+      "linear": 1.2690269898954028e-06,
+      "upper": 1.328418868814161e-06,
+      "window_weight": 0.9997444363679526
+    },
+    {
+      "start": 72,
+      "fraction": 0.0001,
+      "delay": 0,
+      "stride": 1,
+      "threshold": 9.376940840871029e-08,
+      "linear": 9.376911619394228e-08,
+      "upper": 9.379348492082275e-08,
+      "window_weight": 0.9997444363679526
+    },
+    {
+      "start": 72,
+      "fraction": 0.1,
+      "delay": 0,
+      "stride": 1,
+      "threshold": 9.406623484730319e-05,
+      "linear": 9.376911619394227e-05,
+      "upper": 0.00012100725856420863,
+      "window_weight": 0.9997444363679526
+    },
+    {
+      "start": 68,
+      "fraction": 0.01,
+      "delay": 0,
+      "stride": 1,
+      "threshold": 1.9756459707009675e-06,
+      "linear": 1.9752255484677147e-06,
+      "upper": 2.041625900524225e-06,
+      "window_weight": 0.9999692021822338
+    },
+    {
+      "start": 76,
+      "fraction": 0.01,
+      "delay": 0,
+      "stride": 1,
+      "threshold": 3.6475480231127555e-05,
+      "linear": 3.645724280968086e-05,
+      "upper": 3.722455213207462e-05,
+      "window_weight": 0.9983930272706807
+    }
+  ],
+  "shells": {
+    "17.0": {
+      "exchange": 2.0,
+      "after": 10.0,
+      "exterior": 9.0,
+      "outgoing_jump": -1.0,
+      "trapped": true
+    },
+    "18.0": {
+      "exchange": 1.0,
+      "after": 9.0,
+      "exterior": 9.0,
+      "outgoing_jump": 0.0,
+      "trapped": false
+    },
+    "19.0": {
+      "exchange": 0.6666666666666666,
+      "after": 8.666666666666666,
+      "exterior": 9.0,
+      "outgoing_jump": 0.33333333333333337,
+      "trapped": false
+    },
+    "21.0": {
+      "exchange": 0.4,
+      "after": 8.4,
+      "exterior": 9.0,
+      "outgoing_jump": 0.6,
+      "trapped": false
+    }
+  }
+}

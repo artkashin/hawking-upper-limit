@@ -127,3 +127,7 @@ states which inputs are stipulated and which outcomes follow.
 ## Phases 20–21
 
 A [bound linear pulsation](research/59-gravitational-oscillations.md) has nonzero nonlinear outgoing flux in the tested matter model. In [RST collapse](research/60-self-gravitating-hawking-rays.md) a large local outward flux and positive asymptotic luminosity coexist with an outward-expanding ray that cannot be retrapped after the pulses. Neither a linear spectral gap nor strong local emission establishes permanent confinement.
+
+## Phase 22
+
+The [crossing shells](research/62-hawking-counterstreams.md) with initial mass 10 and exterior mass 9 allow capture of a later ray at radius 17 while one energy unit has already escaped. The revised photon fit has negative outward-cone projection up to the photon sphere yet positive tangential projection at radius 30M. Neither capture nor a restricted angular sign licenses a global conclusion.

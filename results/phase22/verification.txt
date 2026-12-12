@@ -1,0 +1,16 @@
+Phase 22 verification from the repository root
+Python 3.12.16 with requirements.txt
+OPENBLAS_NUM_THREADS=1 python -W error -m experiments.counterstream
+Generated checks.json and counterstream.png from results/phase4/greybody.csv.
+OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
+150 tests passed, including 11 new tests in test_counterstream.py.
+
+Lean 4.19.0 with the Mathlib revision in formal/lake-manifest.json
+cd formal
+python3 scripts/verify.py --update
+python3 scripts/verify.py
+316 authored theorems and 418 theorem declarations verified.
+14 new authored theorems in SubcriticalDM/Counterstream.lean.
+Foundational axioms used: Classical.choice, Quot.sound, propext
+Pre-existing nonfatal style warning in CollectiveGravity.lean.
+Scope and analytical inputs are documented in formal/proof-status.md.

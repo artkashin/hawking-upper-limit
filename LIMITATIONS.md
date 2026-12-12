@@ -94,3 +94,7 @@ The external-field threshold is a stationary channel result. No independent neut
 ## Phases 20–21
 
 The small-amplitude current is a forced perturbative coefficient. Its numerical precision and sensitivity to a nearby radial mode are reported. The short nonlinear run checks motion and conservation without resolving a decay lifetime. The exact dilaton inequalities exclude repeated trapping only after infall and before the critical line in that model. A 4D quantum stress tensor with self-consistent metric, angular modes and a regular microscopic continuation is absent.
+
+## Phase 22
+
+[Report 62](research/62-hawking-counterstreams.md) has no fluctuation calculation or joint evolution of the quantum field and 4D metric in the strong regime. The fits share data. Their polynomial inequalities do not bound fitting errors. Positive Vaidya inflow is prescribed separately and changes the horizon of an existing hole.

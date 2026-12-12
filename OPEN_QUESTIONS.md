@@ -67,3 +67,7 @@ Can a causal, renormalized production stress tensor in a specified isolated coll
 ## Phases 20–21
 
 Can an open relativistic branch suppress every nonlinear overlap, including nonspherical and quantum channels? Can a regular collapse state generate sufficient counterstreaming stress or shear for renewed future trapping before any irreversible escape in four dimensions? A proposed bounce must give a causal continuation, an observable cycle and an independently derived activation mass.
+
+## Phase 22
+
+Can a nonstationary collapse state with no incoming bath develop enough positive integrated null stress to reverse an outgoing expansion while the other expansion is negative? Can fluctuations achieve this even when the mean defocuses? Track simultaneous inclusive escape and future release in the same solution. [Decision tests](research/62-hawking-counterstreams.md).

@@ -361,6 +361,26 @@
     "RST_FLUX": {
       "kind": "conditional model",
       "statement": "Specified asymptotic vacuum flux and terminal formulas with positive anomaly coefficient."
+    },
+    "NULL_FRAME": {
+      "kind": "conditional model",
+      "statement": "Spherical static frame with positive outward energy flux convention. The fit enforces conservation and the luminosity constraint."
+    },
+    "MAXWELL_FIT": {
+      "kind": "conditional model",
+      "statement": "Use the exact decimal coefficients of the revised Maxwell pressure fit with the luminosity recomputed from conservation."
+    },
+    "FOCUSING_SIGN": {
+      "kind": "conditional model",
+      "statement": "Parallel or opposed null dust, or a spherical affine derivative budget with nonpositive integrated source."
+    },
+    "CROSSING_SHELLS": {
+      "kind": "conditional model",
+      "statement": "Ideal transparent thin shells with the specified four-wedge relation, or separate positive transmission and energy ledgers."
+    },
+    "REGULAR_LUMINOSITY": {
+      "kind": "conditional model",
+      "statement": "Outgoing double-null component tends to zero, its difference from the ingoing component tends to a strictly positive value."
     }
   }
 }

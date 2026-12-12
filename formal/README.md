@@ -140,6 +140,10 @@ and 379 audited theorem declarations.
 
 [PeriodicLeakage](SubcriticalDM/PeriodicLeakage.lean) adds seven theorems.
 [EvaporatingRays](SubcriticalDM/EvaporatingRays.lean) adds nine.
-The full inventory now contains 302 authored theorems and 396 audited
+The Phase 21 inventory contained 302 authored theorems and 396 audited
 declarations. See [proof status](proof-status.md) for the analytical and
 numerical inputs outside the kernel.
+
+## Phase 22
+
+[Counterstream](SubcriticalDM/Counterstream.lean) adds fourteen theorems. The cumulative inventory contains 316 authored theorems and 418 audited declarations. See the [scope](proof-status.md) and [physical derivation](../research/62-hawking-counterstreams.md).

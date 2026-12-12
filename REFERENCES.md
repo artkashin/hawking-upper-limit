@@ -233,3 +233,7 @@ and radiation continua, including independently tested limitations.
 ## Phases 20–21
 
 [Primary sources and applicability](research/61-oscillation-and-evaporation-references.md) cover asymptotic stationarity, massive scalar modes, oscillatons, geons, mass loss, RST collapse and the quantum flux balance.
+
+## Phase 22
+
+[Primary sources and inputs](research/63-counterstream-references.md) cover electromagnetic transmission, renormalized Unruh stress, pressure fits, crossing shells, Vaidya horizons and alternative scattering mechanisms.

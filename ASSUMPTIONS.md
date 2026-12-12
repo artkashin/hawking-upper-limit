@@ -79,3 +79,7 @@ and the [physical assessment](research/52-collective-gravity-assessment.md).
 ## Phases 20–21
 
 The Schrödinger–Poisson calculation assumes a massive nonrelativistic complex field, conserved norm, a weak Newtonian potential and small radial perturbations. The discrete outgoing boundary approximates a Coulomb exterior. The RST calculation fixes conformal matter, a specific dilaton counterterm, an incoming vacuum apart from the forming pulses, and a regular branch before terminal matching. The 4D exterior luminosity is prescribed separately. No equivalence between these theories is assumed.
+
+## Phase 22
+
+[Report 62](research/62-hawking-counterstreams.md) separates classical Maxwell scattering, stationary mean stress with a regular future horizon and positive luminosity, and independent positive accretion data. Extending the near-horizon sign outwards uses published polynomial pressure fits. Infall normalization, window, null dust approximation and stationary future are control inputs.

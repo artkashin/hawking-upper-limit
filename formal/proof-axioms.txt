@@ -29,6 +29,8 @@ SubcriticalDM.action_floor_with_deadline: Classical.choice, Quot.sound, propext
 SubcriticalDM.admissibility_does_not_imply_accessibility: none
 SubcriticalDM.ae_positive_energy: Classical.choice, Quot.sound, propext
 SubcriticalDM.analytic_interval_zero_continues: Classical.choice, Quot.sound, propext
+SubcriticalDM.angular_projection_bound: Classical.choice, Quot.sound, propext
+SubcriticalDM.angular_projection_identity: Classical.choice, Quot.sound, propext
 SubcriticalDM.arbitrarily_small_positive_suppression: Classical.choice, Quot.sound, propext
 SubcriticalDM.arbitrarily_small_rotation_action: Classical.choice, Quot.sound, propext
 SubcriticalDM.arbitrary_positive_subcritical_daughter: Classical.choice, Quot.sound, propext
@@ -49,6 +51,7 @@ SubcriticalDM.boundary_instability_before_radiation_edge: Classical.choice, Quot
 SubcriticalDM.bounded_power_can_stay_positive: Classical.choice, Quot.sound, propext
 SubcriticalDM.bright_dark_model: Classical.choice, Quot.sound, propext
 SubcriticalDM.candidate_cost_glb: Classical.choice, Quot.sound, propext
+SubcriticalDM.captured_late_ray_with_earlier_loss: Classical.choice, Quot.sound, propext
 SubcriticalDM.cavity_channel_iff_ground_mode_fits: Classical.choice, Quot.sound, propext
 SubcriticalDM.cavity_length_crossing: Classical.choice, Quot.sound, propext
 SubcriticalDM.cavity_lowest_mode: Classical.choice, Quot.sound, propext
@@ -93,6 +96,7 @@ SubcriticalDM.cubic_relative_dilation: Classical.choice, Quot.sound, propext
 SubcriticalDM.current_balance_no_period: Classical.choice, Quot.sound, propext
 SubcriticalDM.curvature_boundary_iff: Classical.choice, Quot.sound, propext
 SubcriticalDM.cycle_excludes_each_loss: Classical.choice, Quot.sound, propext
+SubcriticalDM.defocusing_budget: Classical.choice, Quot.sound, propext
 SubcriticalDM.dilated_compactness: Classical.choice, Quot.sound, propext
 SubcriticalDM.dilated_mass_radius_product: Classical.choice, Quot.sound, propext
 SubcriticalDM.dilute_dilations_small_and_wide: Classical.choice, Quot.sound, propext
@@ -129,6 +133,9 @@ SubcriticalDM.finite_time_channel_closure: Classical.choice, Quot.sound, propext
 SubcriticalDM.finite_two_level_gap_positive: Classical.choice, Quot.sound, propext
 SubcriticalDM.first_entry_cdf_limit: Classical.choice, Quot.sound, propext
 SubcriticalDM.first_law_critical_points: Classical.choice, Quot.sound, propext
+SubcriticalDM.fitFlux._proof_6: none
+SubcriticalDM.fitFlux._proof_7: none
+SubcriticalDM.fitFlux.eq_1: Classical.choice, Quot.sound, propext
 SubcriticalDM.fixed_count_atomless_mass: Classical.choice, Quot.sound, propext
 SubcriticalDM.fixed_dark_state_persists_under_sector_preserving_changes: Classical.choice, Quot.sound, propext
 SubcriticalDM.fixed_dynamics_reactivation_returns_lower_mass: Classical.choice, Quot.sound, propext
@@ -199,6 +206,7 @@ SubcriticalDM.invariant_sector_excludes_radiation: Classical.choice, Quot.sound,
 SubcriticalDM.inverse_drop_orientation: Classical.choice, Quot.sound, propext
 SubcriticalDM.inverse_gap_consistent_gate: Classical.choice, Quot.sound, propext
 SubcriticalDM.inverse_gap_history_gate: Classical.choice, Quot.sound, propext
+SubcriticalDM.inward_dust_projection: Classical.choice, Quot.sound, propext
 SubcriticalDM.klein_open_iff: Classical.choice, Quot.sound, propext
 SubcriticalDM.klein_touching_only_zero: Classical.choice, Quot.sound, propext
 SubcriticalDM.klein_transverse_window: Classical.choice, Quot.sound, propext
@@ -211,6 +219,9 @@ SubcriticalDM.massive_balanced_pair_energy: Classical.choice, Quot.sound, propex
 SubcriticalDM.massive_closure_gapless_survives: Classical.choice, Quot.sound, propext
 SubcriticalDM.matched_log_independent_of_subtraction_scale: Classical.choice, Quot.sound, propext
 SubcriticalDM.maximal_stable_mass: Classical.choice, Quot.sound, propext
+SubcriticalDM.maxwell_outward_cone_2018: Classical.choice, Quot.sound, propext
+SubcriticalDM.maxwell_radial_2018: Classical.choice, Quot.sound, propext
+SubcriticalDM.maxwell_tangent_2018: Classical.choice, Quot.sound, propext
 SubcriticalDM.measureMoment.eq_1: Classical.choice, Quot.sound, propext
 SubcriticalDM.measure_effective_lower: Classical.choice, Quot.sound, propext
 SubcriticalDM.measure_effective_middle: Classical.choice, Quot.sound, propext
@@ -283,6 +294,12 @@ SubcriticalDM.power_gate_absorption_reactivation: Classical.choice, Quot.sound, 
 SubcriticalDM.power_gate_model: Classical.choice, Quot.sound, propext
 SubcriticalDM.probability_integral: Classical.choice, Quot.sound, propext
 SubcriticalDM.quadratic_gravity_covariance: Classical.choice, Quot.sound, propext
+SubcriticalDM.radialProjection._proof_1: none
+SubcriticalDM.radialProjection._proof_2: none
+SubcriticalDM.radialProjection._proof_3: none
+SubcriticalDM.radialProjection._proof_4: none
+SubcriticalDM.radialProjection._proof_5: none
+SubcriticalDM.radial_fit_horizon: Classical.choice, Quot.sound, propext
 SubcriticalDM.radius_diagnostic_strict_maximum: Classical.choice, Quot.sound, propext
 SubcriticalDM.rank_nonzero_fiber: Classical.choice, Quot.sound, propext
 SubcriticalDM.rank_nonzero_fiber._proof_1: propext
@@ -303,12 +320,15 @@ SubcriticalDM.recoil_zero_daughter: Classical.choice, Quot.sound, propext
 SubcriticalDM.reduced_invariance_excludes: none
 SubcriticalDM.reduced_reach_lifts: none
 SubcriticalDM.reduced_reach_projects: none
+SubcriticalDM.regular_positive_luminosity_defocus: Classical.choice, Quot.sound, propext
 SubcriticalDM.removable_node_equation: Classical.choice, Quot.sound, propext
 SubcriticalDM.resourceIndicator.eq_1: Classical.choice, Quot.sound, propext
 SubcriticalDM.resource_floor_excludes: Classical.choice, Quot.sound, propext
 SubcriticalDM.restEnergy.eq_1: Classical.choice, Quot.sound, propext
 SubcriticalDM.restEnergy_pos: Classical.choice, Quot.sound, propext
 SubcriticalDM.retainedFraction.eq_1: Classical.choice, Quot.sound, propext
+SubcriticalDM.return_window_below_initial_radius: Classical.choice, Quot.sound, propext
+SubcriticalDM.returned_fraction_leaves_loss: Classical.choice, Quot.sound, propext
 SubcriticalDM.reversiblePreparedStep.eq_1: none
 SubcriticalDM.roberts_trapped_region: Classical.choice, Quot.sound, propext
 SubcriticalDM.robin_bound_mode_iff: Classical.choice, Quot.sound, propext
@@ -341,6 +361,8 @@ SubcriticalDM.schwinger_force_times_c: Classical.choice, Quot.sound, propext
 SubcriticalDM.schwinger_planck_substitution: Classical.choice, Quot.sound, propext
 SubcriticalDM.self_gravity_dilation_virial: Classical.choice, Quot.sound, propext
 SubcriticalDM.shared_sector_channel_infimum: Classical.choice, Quot.sound, propext
+SubcriticalDM.shell_escape_jump_iff: Classical.choice, Quot.sound, propext
+SubcriticalDM.shell_exchange_formula: Classical.choice, Quot.sound, propext
 SubcriticalDM.shell_turning_radius: Classical.choice, Quot.sound, propext
 SubcriticalDM.shifted_cost_has_positive_infimum: Classical.choice, Quot.sound, propext
 SubcriticalDM.singleSupport._proof_1: none

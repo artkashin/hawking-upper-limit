@@ -1,6 +1,6 @@
 {
-  "authoredTheoremCount": 302,
-  "auditedTheoremDeclarations": 396,
+  "authoredTheoremCount": 316,
+  "auditedTheoremDeclarations": 418,
   "globalPhysicalAxioms": [],
   "theorems": {
     "SubcriticalDM.absorbed_energy_can_reactivate": {
@@ -131,6 +131,54 @@
       "limitations": "Finite real rows and one explicit continuum profile are examples. They do not model gravitons or prove the full BIC theorem for arbitrary operators.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.angular_projection_bound": {
+      "statement": "∀ {Q T f s : ℝ}, Q ≤ -2 → T ≤ -2 → 0 ≤ f → 0 ≤ s → s ≤ 1 → SubcriticalDM.angularProjection Q T f s ≤ -2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase22_null_frame",
+      "phaseSources": [
+        22
+      ],
+      "physicalInterpretation": "Angular interpolation, a uniform cone bound and an endpoint identity.",
+      "modelAssumptionIds": [
+        "NULL_FRAME"
+      ],
+      "limitations": "Frame reconstruction and regularity are analytical inputs.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.angularProjection",
+        "SubcriticalDM.radialProjection._proof_1"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.angular_projection_identity": {
+      "statement": "∀ (ρ P p f s : ℝ),\n  SubcriticalDM.angularProjection (ρ + P - 2 * f) (ρ + p) f s =\n    ρ + P * s ^ 2 + p * (1 - s ^ 2) - 2 * f * s",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase22_null_frame",
+      "phaseSources": [
+        22
+      ],
+      "physicalInterpretation": "Angular interpolation, a uniform cone bound and an endpoint identity.",
+      "modelAssumptionIds": [
+        "NULL_FRAME"
+      ],
+      "limitations": "Frame reconstruction and regularity are analytical inputs.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.angularProjection",
+        "SubcriticalDM.radialProjection._proof_1"
+      ],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -582,6 +630,27 @@
         "SubcriticalDM.NecessaryFloor",
         "SubcriticalDM.StrictAffordable"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.captured_late_ray_with_earlier_loss": {
+      "statement": "∃ M m i e R, 0 < e ∧ 0 < i ∧ 0 < m ∧ M = m + i + e ∧ 2 * m < R ∧ R < 2 * (m + i) ∧ R < 2 * M",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase22_crossing_shells",
+      "phaseSources": [
+        22
+      ],
+      "physicalInterpretation": "Exchange, escape jump sign, a sub-initial trapping window and an explicit late-capture witness with earlier loss.",
+      "modelAssumptionIds": [
+        "CROSSING_SHELLS"
+      ],
+      "limitations": "The witness checks kinematics. No Hawking production state or causal completion is implied.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -1452,6 +1521,27 @@
         "PERIODIC_BUDGET"
       ],
       "limitations": "No positivity theorem for local quantum stress.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.defocusing_budget": {
+      "statement": "∀ {initial integrated : ℝ}, 0 < initial → integrated ≤ 0 → 0 < initial - integrated",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase22_focusing_sign",
+      "phaseSources": [
+        22
+      ],
+      "physicalInterpretation": "Opposite dust contributes to focusing. A nonpositive net source preserves a positive outgoing derivative.",
+      "modelAssumptionIds": [
+        "FOCUSING_SIGN"
+      ],
+      "limitations": "No Einstein equation, shear bound or energy condition proved.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [
@@ -3679,6 +3769,27 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.inward_dust_projection": {
+      "statement": "∀ {ρ : ℝ}, 0 < ρ → 0 < ρ + ρ - 2 * -ρ ∧ ρ + ρ - 2 * ρ = 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase22_focusing_sign",
+      "phaseSources": [
+        22
+      ],
+      "physicalInterpretation": "Opposite dust contributes to focusing. A nonpositive net source preserves a positive outgoing derivative.",
+      "modelAssumptionIds": [
+        "FOCUSING_SIGN"
+      ],
+      "limitations": "No Einstein equation, shear bound or energy condition proved.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.klein_open_iff": {
       "statement": "∀ (a m : ℝ), SubcriticalDM.KleinOpen a m ↔ m < a",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -3963,6 +4074,102 @@
         "SubcriticalDM.ExactGate",
         "SubcriticalDM.Stable",
         "SubcriticalDM.stable_iff_subcritical"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.maxwell_outward_cone_2018": {
+      "statement": "∀ {z s : ℝ},\n  2 / 3 ≤ z →\n    z ≤ 1 →\n      0 ≤ s →\n        s ≤ 1 →\n          SubcriticalDM.angularProjection\n              (SubcriticalDM.radialProjection (-1248) 81.80 65.38 (-942.18) 0 z)\n              (SubcriticalDM.tangentProjection (-1248) 81.80 (-770.42) 65.38 (-942.18) 0 z)\n              (SubcriticalDM.fitFlux (-1248) 81.80 65.38 (-942.18) 0) s ≤\n            -2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase22_maxwell_fit",
+      "phaseSources": [
+        22
+      ],
+      "physicalInterpretation": "Radial and tangential polynomial bounds imply a strictly negative rescaled projection throughout the inner outward cone.",
+      "modelAssumptionIds": [
+        "MAXWELL_FIT"
+      ],
+      "limitations": "A theorem about a polynomial does not certify its physical error or extend to dynamical quantum gravity.",
+      "directTheoremDependencies": [
+        "SubcriticalDM.angular_projection_bound",
+        "SubcriticalDM.maxwell_radial_2018",
+        "SubcriticalDM.maxwell_tangent_2018"
+      ],
+      "directProjectReferences": [
+        "SubcriticalDM.angularProjection",
+        "SubcriticalDM.angular_projection_bound",
+        "SubcriticalDM.fitFlux",
+        "SubcriticalDM.fitFlux._proof_6",
+        "SubcriticalDM.fitFlux._proof_7",
+        "SubcriticalDM.maxwell_radial_2018",
+        "SubcriticalDM.maxwell_tangent_2018",
+        "SubcriticalDM.radialProjection",
+        "SubcriticalDM.radialProjection._proof_2",
+        "SubcriticalDM.tangentProjection"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.maxwell_radial_2018": {
+      "statement": "∀ {z : ℝ}, 0 ≤ z → z ≤ 1 → SubcriticalDM.radialProjection (-1248) 81.80 65.38 (-942.18) 0 z ≤ -9 * z",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase22_maxwell_fit",
+      "phaseSources": [
+        22
+      ],
+      "physicalInterpretation": "Radial and tangential polynomial bounds imply a strictly negative rescaled projection throughout the inner outward cone.",
+      "modelAssumptionIds": [
+        "MAXWELL_FIT"
+      ],
+      "limitations": "A theorem about a polynomial does not certify its physical error or extend to dynamical quantum gravity.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.radialProjection",
+        "SubcriticalDM.radialProjection._proof_1",
+        "SubcriticalDM.radialProjection._proof_2",
+        "SubcriticalDM.radialProjection._proof_3",
+        "SubcriticalDM.radialProjection._proof_4",
+        "SubcriticalDM.radialProjection._proof_5"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.maxwell_tangent_2018": {
+      "statement": "∀ {z : ℝ},\n  2 / 3 ≤ z → z ≤ 1 → SubcriticalDM.tangentProjection (-1248) 81.80 (-770.42) 65.38 (-942.18) 0 z ≤ -2",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase22_maxwell_fit",
+      "phaseSources": [
+        22
+      ],
+      "physicalInterpretation": "Radial and tangential polynomial bounds imply a strictly negative rescaled projection throughout the inner outward cone.",
+      "modelAssumptionIds": [
+        "MAXWELL_FIT"
+      ],
+      "limitations": "A theorem about a polynomial does not certify its physical error or extend to dynamical quantum gravity.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.fitFlux",
+        "SubcriticalDM.fitFlux._proof_6",
+        "SubcriticalDM.fitFlux._proof_7",
+        "SubcriticalDM.radialProjection",
+        "SubcriticalDM.radialProjection._proof_1",
+        "SubcriticalDM.radialProjection._proof_2",
+        "SubcriticalDM.radialProjection._proof_3",
+        "SubcriticalDM.radialProjection._proof_4",
+        "SubcriticalDM.radialProjection._proof_5",
+        "SubcriticalDM.tangentProjection"
       ],
       "foundationalAxioms": [
         "Classical.choice",
@@ -5487,6 +5694,37 @@
       ],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.radial_fit_horizon": {
+      "statement": "∀ (ξ a b c d : ℝ), SubcriticalDM.radialProjection ξ a b c d 1 = -4 * SubcriticalDM.fitFlux ξ a b c d",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase22_null_frame",
+      "phaseSources": [
+        22
+      ],
+      "physicalInterpretation": "Angular interpolation, a uniform cone bound and an endpoint identity.",
+      "modelAssumptionIds": [
+        "NULL_FRAME"
+      ],
+      "limitations": "Frame reconstruction and regularity are analytical inputs.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [
+        "SubcriticalDM.fitFlux",
+        "SubcriticalDM.fitFlux._proof_6",
+        "SubcriticalDM.fitFlux._proof_7",
+        "SubcriticalDM.radialProjection",
+        "SubcriticalDM.radialProjection._proof_1",
+        "SubcriticalDM.radialProjection._proof_2",
+        "SubcriticalDM.radialProjection._proof_3",
+        "SubcriticalDM.radialProjection._proof_4",
+        "SubcriticalDM.radialProjection._proof_5"
+      ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.radius_diagnostic_strict_maximum": {
       "statement": "∀ {K B s R : ℝ},\n  0 < K →\n    0 < s →\n      0 < R →\n        R ≠ s → K * s ^ 2 = 3 * B → SubcriticalDM.radiusEnergy K B R < SubcriticalDM.radiusEnergy K B s",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -5904,6 +6142,27 @@
       "foundationalAxioms": [],
       "verificationStatus": "kernel-verified"
     },
+    "SubcriticalDM.regular_positive_luminosity_defocus": {
+      "statement": "∀ {α : Type u_1} {l : Filter α} {outgoing ingoing flux : α → ℝ} {limit : ℝ},\n  0 < limit →\n    Filter.Tendsto outgoing l (nhds 0) →\n      Filter.Tendsto flux l (nhds limit) →\n        (∀ (x : α), ingoing x = outgoing x - flux x) → ∀ᶠ (x : α) in l, ingoing x < 0",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase22_regular_luminosity",
+      "phaseSources": [
+        22
+      ],
+      "physicalInterpretation": "Eventually the ingoing component is negative.",
+      "modelAssumptionIds": [
+        "REGULAR_LUMINOSITY"
+      ],
+      "limitations": "The state and stationary conservation assumptions giving the two limits lie outside Lean.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
     "SubcriticalDM.removable_node_equation": {
       "statement": "∀ (g wanted energy : ℝ),\n  (wanted - energy) * (-g * Real.exp (-energy / 2)) = g * (energy - wanted) * Real.exp (-energy / 2)",
       "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
@@ -5975,6 +6234,48 @@
       "directProjectReferences": [
         "SubcriticalDM.restEnergy"
       ],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.return_window_below_initial_radius": {
+      "statement": "∀ {M m i e R : ℝ}, M = m + i + e → 0 < e → R < 2 * (m + i) → R < 2 * M",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase22_crossing_shells",
+      "phaseSources": [
+        22
+      ],
+      "physicalInterpretation": "Exchange, escape jump sign, a sub-initial trapping window and an explicit late-capture witness with earlier loss.",
+      "modelAssumptionIds": [
+        "CROSSING_SHELLS"
+      ],
+      "limitations": "The witness checks kinematics. No Hawking production state or causal completion is implied.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.returned_fraction_leaves_loss": {
+      "statement": "∀ {p t : ℝ}, 0 < p → 0 < t → (1 - t) * p < p",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase22_crossing_shells",
+      "phaseSources": [
+        22
+      ],
+      "physicalInterpretation": "Exchange, escape jump sign, a sub-initial trapping window and an explicit late-capture witness with earlier loss.",
+      "modelAssumptionIds": [
+        "CROSSING_SHELLS"
+      ],
+      "limitations": "The witness checks kinematics. No Hawking production state or causal completion is implied.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
       "foundationalAxioms": [
         "Classical.choice",
         "Quot.sound",
@@ -6664,6 +6965,48 @@
         "COMMON_DAUGHTER_CHANNEL_SUPPORT"
       ],
       "limitations": "Kinematics and finite tensors. The lemmas derive neither a microscopic transition amplitude nor full BMS charge matching.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.shell_escape_jump_iff": {
+      "statement": "∀ {gap i o : ℝ}, 0 < gap → 0 < o → (0 < o - 2 * o * i / gap ↔ 2 * i < gap)",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase22_crossing_shells",
+      "phaseSources": [
+        22
+      ],
+      "physicalInterpretation": "Exchange, escape jump sign, a sub-initial trapping window and an explicit late-capture witness with earlier loss.",
+      "modelAssumptionIds": [
+        "CROSSING_SHELLS"
+      ],
+      "limitations": "The witness checks kinematics. No Hawking production state or causal completion is implied.",
+      "directTheoremDependencies": [],
+      "directProjectReferences": [],
+      "foundationalAxioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "verificationStatus": "kernel-verified"
+    },
+    "SubcriticalDM.shell_exchange_formula": {
+      "statement": "∀ {gap i o transfer : ℝ},\n  0 < gap →\n    (gap + 2 * o) * (gap - 2 * i) = gap * (gap + 2 * o - 2 * i - 2 * transfer) →\n      transfer = 2 * o * i / gap",
+      "mathematicalAssumptions": "Explicit binders in the checked Lean statement.",
+      "group": "phase22_crossing_shells",
+      "phaseSources": [
+        22
+      ],
+      "physicalInterpretation": "Exchange, escape jump sign, a sub-initial trapping window and an explicit late-capture witness with earlier loss.",
+      "modelAssumptionIds": [
+        "CROSSING_SHELLS"
+      ],
+      "limitations": "The witness checks kinematics. No Hawking production state or causal completion is implied.",
       "directTheoremDependencies": [],
       "directProjectReferences": [],
       "foundationalAxioms": [

@@ -241,3 +241,16 @@ Reproduce from the root with the pinned environment and checked-in Phase 4 table
     OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
     cd formal
     python3 scripts/verify.py
+
+## Phase 22 · Can Hawking radiation supply its own counterstream?
+
+[Analysis](research/62-hawking-counterstreams.md) · [Sources](research/63-counterstream-references.md) · [Figure](results/phase22/counterstream.png) · [Data](results/phase22/checks.json) · [Verification](results/phase22/verification.txt)
+
+A Schwarzschild barrier returns part of a Maxwell pulse. Near the regular future horizon the stationary positive-luminosity state gives a negative source for radial focusing. Two photon stress fits extend that sign through the exterior. Prescribed positive infall can capture a late ray, with a strong dependence on arrival time. No microscopic endpoint follows.
+
+From the project root with the Phase 4 table present
+
+    OPENBLAS_NUM_THREADS=1 python -W error -m experiments.counterstream
+    OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
+    cd formal
+    python3 scripts/verify.py

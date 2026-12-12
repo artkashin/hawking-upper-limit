@@ -18,3 +18,7 @@
 ## Phases 20–21
 
 Under monotone energy loss an exactly periodic energy is constant. A continuous positive frequency spacing eventually crosses any finite spectral edge. A transition also requires nonzero coupling. In a regular spherical congruence, exactly parallel null dust has zero contraction with the outgoing null tangent twice. See [the oscillation test](research/59-gravitational-oscillations.md) and [the focusing test](research/60-self-gravitating-hawking-rays.md) for precise assumptions.
+
+## Phase 22
+
+The real Schwarzschild Maxwell potential supports reflection and transmission. For stationary conserved spherical stress the difference of the two null components equals the outward Killing luminosity per area. Future regularity makes the outgoing component vanish at the horizon in the specified double-null chart. [Derivation and scope](research/62-hawking-counterstreams.md).

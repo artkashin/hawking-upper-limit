@@ -1403,5 +1403,79 @@
     ],
     "interpretation": "Strict outgoing flux before endpoint and the conditional terminal energy identity.",
     "limitations": "No derivation of the state or terminal matching in Lean."
+  },
+  "phase22_null_frame": {
+    "theorems": [
+      "angular_projection_identity",
+      "angular_projection_bound",
+      "radial_fit_horizon"
+    ],
+    "phases": [
+      22
+    ],
+    "assumptions": [
+      "NULL_FRAME"
+    ],
+    "interpretation": "Angular interpolation, a uniform cone bound and an endpoint identity.",
+    "limitations": "Frame reconstruction and regularity are analytical inputs."
+  },
+  "phase22_maxwell_fit": {
+    "theorems": [
+      "maxwell_radial_2018",
+      "maxwell_tangent_2018",
+      "maxwell_outward_cone_2018"
+    ],
+    "phases": [
+      22
+    ],
+    "assumptions": [
+      "MAXWELL_FIT"
+    ],
+    "interpretation": "Radial and tangential polynomial bounds imply a strictly negative rescaled projection throughout the inner outward cone.",
+    "limitations": "A theorem about a polynomial does not certify its physical error or extend to dynamical quantum gravity."
+  },
+  "phase22_focusing_sign": {
+    "theorems": [
+      "inward_dust_projection",
+      "defocusing_budget"
+    ],
+    "phases": [
+      22
+    ],
+    "assumptions": [
+      "FOCUSING_SIGN"
+    ],
+    "interpretation": "Opposite dust contributes to focusing. A nonpositive net source preserves a positive outgoing derivative.",
+    "limitations": "No Einstein equation, shear bound or energy condition proved."
+  },
+  "phase22_crossing_shells": {
+    "theorems": [
+      "shell_exchange_formula",
+      "shell_escape_jump_iff",
+      "return_window_below_initial_radius",
+      "captured_late_ray_with_earlier_loss",
+      "returned_fraction_leaves_loss"
+    ],
+    "phases": [
+      22
+    ],
+    "assumptions": [
+      "CROSSING_SHELLS"
+    ],
+    "interpretation": "Exchange, escape jump sign, a sub-initial trapping window and an explicit late-capture witness with earlier loss.",
+    "limitations": "The witness checks kinematics. No Hawking production state or causal completion is implied."
+  },
+  "phase22_regular_luminosity": {
+    "theorems": [
+      "regular_positive_luminosity_defocus"
+    ],
+    "phases": [
+      22
+    ],
+    "assumptions": [
+      "REGULAR_LUMINOSITY"
+    ],
+    "interpretation": "Eventually the ingoing component is negative.",
+    "limitations": "The state and stationary conservation assumptions giving the two limits lie outside Lean."
   }
 }

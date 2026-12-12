@@ -496,3 +496,32 @@ The inventory retains the standard Lean foundational dependencies for each theor
 
 - `rst_flux_positive` ← no named project theorem · Model labels `RST_FLUX`
 - `rst_terminal_balance` ← no named project theorem · Model labels `RST_FLUX`
+
+## Phase22_Null_Frame
+
+- `angular_projection_bound` ← no named project theorem · Model labels `NULL_FRAME`
+- `angular_projection_identity` ← no named project theorem · Model labels `NULL_FRAME`
+- `radial_fit_horizon` ← no named project theorem · Model labels `NULL_FRAME`
+
+## Phase22_Maxwell_Fit
+
+- `maxwell_outward_cone_2018` ← `angular_projection_bound`, `maxwell_radial_2018`, `maxwell_tangent_2018` · Model labels `MAXWELL_FIT`
+- `maxwell_radial_2018` ← no named project theorem · Model labels `MAXWELL_FIT`
+- `maxwell_tangent_2018` ← no named project theorem · Model labels `MAXWELL_FIT`
+
+## Phase22_Focusing_Sign
+
+- `defocusing_budget` ← no named project theorem · Model labels `FOCUSING_SIGN`
+- `inward_dust_projection` ← no named project theorem · Model labels `FOCUSING_SIGN`
+
+## Phase22_Crossing_Shells
+
+- `captured_late_ray_with_earlier_loss` ← no named project theorem · Model labels `CROSSING_SHELLS`
+- `return_window_below_initial_radius` ← no named project theorem · Model labels `CROSSING_SHELLS`
+- `returned_fraction_leaves_loss` ← no named project theorem · Model labels `CROSSING_SHELLS`
+- `shell_escape_jump_iff` ← no named project theorem · Model labels `CROSSING_SHELLS`
+- `shell_exchange_formula` ← no named project theorem · Model labels `CROSSING_SHELLS`
+
+## Phase22_Regular_Luminosity
+
+- `regular_positive_luminosity_defocus` ← no named project theorem · Model labels `REGULAR_LUMINOSITY`
