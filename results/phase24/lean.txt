@@ -1,0 +1,4 @@
+'Phase24.doubleCross' does not depend on any axioms
+'Phase24.monotone' depends on axioms: [propext, Quot.sound]
+'Phase24.above' depends on axioms: [propext, Quot.sound]
+'Phase24.continuation' depends on axioms: [propext]

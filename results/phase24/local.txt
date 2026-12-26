@@ -1,0 +1,10 @@
+test_exact_double_crossing (__main__.LocalControlTests.test_exact_double_crossing) ... ok
+test_horizon_turnaround (__main__.LocalControlTests.test_horizon_turnaround) ... ok
+test_monotone_control (__main__.LocalControlTests.test_monotone_control) ... ok
+test_no_bounce_for_rays_above_maximum (__main__.LocalControlTests.test_no_bounce_for_rays_above_maximum) ... ok
+test_source_arithmetic (__main__.LocalControlTests.test_source_arithmetic) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
