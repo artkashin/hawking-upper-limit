@@ -95,3 +95,7 @@ The Schrödinger–Poisson calculation assumes a massive nonrelativistic complex
 ## Phase 25
 
 [Report 69](research/69-graviton-threshold.md) separates exact recoil from an imposed quantum Kerr condition, a smooth contact interaction and an artificial energy floor. [Report 70](research/70-bound-pair.md) uses weak Newtonian binding, two linear quadrupole insertions, prescribed reversible mixing and a separate secular approximation for repeated return.
+
+## Phase 26
+
+[Report 71](research/71-cyclic-interference.md) assigns exchange parity to three configurations and a common lead. Markov noise and delay are separate controls. [Report 72](research/72-graviton-interference.md) uses truncated tidal matrix elements, common daughters and specified translation or energy shifts.

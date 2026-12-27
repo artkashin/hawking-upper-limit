@@ -299,3 +299,7 @@ The common missing result is a dynamically accessible localized sector of one ne
 ## Phase 25 · Can low mass close the graviton sector?
 
 [Selection rules and recoil](research/69-graviton-threshold.md) leave a spin-zero pair channel and allow arbitrary even multiplicity kinematically. A proposed one-graviton Kerr threshold is conditional. [Virtual quadrupoles](research/70-bound-pair.md) give a positive pair width in a horizonless model with a closed internal cycle when radiation is disabled. The M²⁵ scaling in that family illustrates suppression at every positive mass. No coupling of a neutral microscopic horizon to the exterior was derived. Its exact stability remains open.
+
+## Phase 26 · Is exact cancellation stable?
+
+[Two embedded eigenstates](research/71-cyclic-interference.md) support an exact cycle in an open model. Splitting the paths creates widths quadratic in the mismatch. A symmetry excluding decay into even daughters can permit [two-graviton decay to the other odd level](research/72-graviton-interference.md). Protecting that cycle requires more than the common-lead symmetry. No neutral gravitational mechanism or upper stable mass was derived.

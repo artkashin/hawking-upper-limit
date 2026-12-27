@@ -83,3 +83,7 @@ Does a finite-bandwidth recoiling boundary with positive energy retain the accel
 ## Phase 25
 
 Can an isolated neutral gravitational theory yield a vanishing two-graviton transition response between every accessible pair of localized spin-zero states below a dynamically selected mass? Include direct curvature terms and intermediate states in the same exterior matching, then test higher multiplicities and mixed exits. [Response calculation](research/70-bound-pair.md).
+
+## Phase 26
+
+Can an actual symmetry of a gravitational theory force equality of the complete transition responses of two internally distinguishable configurations? In particular, calculate the amplitude from the upper to the lower member of the proposed doublet with two outgoing gravitons. [Required checks](research/72-graviton-interference.md).

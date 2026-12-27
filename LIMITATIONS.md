@@ -110,3 +110,7 @@ The [stochastic constraint](research/64-stochastic-trapping.md) omits intrinsic 
 ## Phase 25
 
 [Exact phase space](research/69-graviton-threshold.md) assumes available daughters. Higher multiplicities have no calculated microscopic rates. The [bound-pair test](research/70-bound-pair.md) has no horizon, includes only the selected tidal coupling and neglects recoil in its nonrelativistic width. There is no simulation of black-hole fission. Charged near-extremal scaling uses excess energy at fixed charge.
+
+## Phase 26
+
+[Exact interference](research/71-cyclic-interference.md) assumes the stated channel set and a prepared coherent state. [The pair probe](research/72-graviton-interference.md) excludes nonlinear matching and real horizon dynamics. No universal equality of gravitational responses or bound on every radiation channel follows.

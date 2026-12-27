@@ -1,0 +1,33 @@
+Python 3.12.16
+numpy 2.3.5 scipy 1.17.0 matplotlib 3.10.8 sympy 1.14.0
+Base b21c8e741dbfde1c2583862df7f797b12e126890. Verified 90 base files against Git blob hashes before editing (root markdown, Python sources and tests, Phase 4 greybody table and reports 67 through 70).
+OPENBLAS_NUM_THREADS=1 python -W error -m experiments.cyclic_interference
+Two successful runs gave identical SHA-256 digests for generated artifacts.
+0633466cf16938be11511ca2937da2cbc151b88d068ecb3d27993c967042bc3f  results/phase26/checks.json
+49d0ac1b4898f13394eb580d9e2002d33e0e0992f4a9ad6ff351bded4bb90ca8  results/phase26/contrast.csv
+107e862fce7c1d9b891dccc7bd3dd13f8520dc7bcd3a7e2ced979babbca78b79  results/phase26/delay.csv
+6c72779cfce294218d4a3202c822a900c3e2e5f53181ca93e6e9879947e9619f  results/phase26/doublet.csv
+2ef04797202e259f5548547de689712bb36ceec5164a52007772323336306e94  results/phase26/interference.png
+5a0eb442bcb3ae7e238d128091374d9750879c1b595aa0b4d9b556fbed375248  results/phase26/lead.csv
+3018c19dc342123fcc60030fce2d575354e8bc476ffb45f85f77504d55e40eb6  results/phase26/records.csv
+dd44a945de1709815a47240aa7e01e250eed2f77e03a9b4d621309771062bb4a  results/phase26/resonance.csv
+add901ee3000559b1c200c57c295c355e12dccd9805e7cdeb6be40701527ac90  results/phase26/spatial.csv
+f405c49c81af85693bd691454de870a116971fb4090627e016c259113573e663  results/phase26/survival.csv
+b8ded304833a1802e0a61661ad7f51b35e2faa8679c70788effb4be698db21ce  results/phase26/virtual.csv
+OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
+test_delay_integral (test_cyclic_interference.CyclicTests.test_delay_integral) ... ok
+test_exact_observability (test_cyclic_interference.CyclicTests.test_exact_observability) ... ok
+test_exponential_and_probability (test_cyclic_interference.CyclicTests.test_exponential_and_probability) ... ok
+test_frequency_overlap (test_cyclic_interference.CyclicTests.test_frequency_overlap) ... ok
+test_lab_basis_two_identical_ports (test_cyclic_interference.CyclicTests.test_lab_basis_two_identical_ports) ... ok
+test_pair_transition_from_cycle (test_cyclic_interference.CyclicTests.test_pair_transition_from_cycle) ... ok
+test_phase_and_which_path (test_cyclic_interference.CyclicTests.test_phase_and_which_path) ... ok
+test_polarization_trace (test_cyclic_interference.CyclicTests.test_polarization_trace) ... ok
+test_poles (test_cyclic_interference.CyclicTests.test_poles) ... ok
+test_spatial_resolution (test_cyclic_interference.CyclicTests.test_spatial_resolution) ... ok
+test_unitary_lead (test_cyclic_interference.CyclicTests.test_unitary_lead) ... ok
+----------------------------------------------------------------------
+Ran 193 tests in 8.148s
+
+OK
+No Lean changes or Lean checks in this phase.

@@ -1,0 +1,24 @@
+{
+  "invariant_dimensions": {
+    "identical": 2,
+    "shift_both_paths": 2,
+    "split_paths": 0,
+    "new_exit": 0
+  },
+  "outside_band_norm_bound": 0.6730265332058117,
+  "closed_conversion_error": 5.329070518200751e-15,
+  "pole_slopes": [
+    1.999999998541677,
+    2.0000000081766327
+  ],
+  "width_coefficients": [
+    1.1339715246670135,
+    2.48079589434982
+  ],
+  "max_probability_error": 2.4491519923230953e-13,
+  "reference_C": 4.4353263893399995e-06,
+  "spatial_coefficient": 0.09089129893224523,
+  "spatial_max_change": 1.4654943925052066e-14,
+  "pair_only_doublet_width": 4.47646543750546e-09,
+  "projector_matrix_squared": 0.25
+}

@@ -287,3 +287,12 @@ Two spin-zero states cannot exchange energy through a single outgoing graviton i
 
     OPENBLAS_NUM_THREADS=1 python -W error -m experiments.graviton_threshold
     OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
+
+## Phase 26 · Interference during fragmentation and return
+
+[Exact cycle and stability](research/71-cyclic-interference.md) · [Two-graviton response](research/72-graviton-interference.md) · [Figure](results/phase26/interference.png) · [Checks](results/phase26/checks.json) · [Verification](results/phase26/verification.txt)
+
+Two embedded levels in a symmetric continuum model support exact conversion and return. A symmetry-preserving pair transition between the levels can still radiate. The two-path and virtual-level tests distinguish cancellation at one frequency from protection across an open spectrum.
+
+    OPENBLAS_NUM_THREADS=1 python -W error -m experiments.cyclic_interference
+    OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
