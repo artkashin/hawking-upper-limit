@@ -1,0 +1,31 @@
+Python 3.12.16
+numpy 2.3.5 scipy 1.17.0 matplotlib 3.10.8 sympy 1.14.0
+Base 7a9d47e366dea1d7d7c24e76a7fb14ed7013f372. Verified 95 base files against Git blob hashes before editing (root markdown, Python sources and tests, Phase 4 greybody table and reports 67 through 72).
+OPENBLAS_NUM_THREADS=1 python -W error -m experiments.quantum_birkhoff
+Two successful runs gave identical SHA-256 digests for generated artifacts.
+6583a78a382f0607915d664fbcc03f0e394d09790e1395a63a9bdcf9ad556ec2  results/phase27/birkhoff.png
+fc199970a66f7fea8449c48285c52937eba1f22da74a0187b8e030e20c0d865a  results/phase27/checks.json
+8c03f1400d162cca417574f5332dba37c2f2aa9fdea310429ec6114c3e30d23c  results/phase27/clock.csv
+df781fce09feceeb937c4e88f5f9e91610a82aae5a68f556e26a74d810e152be  results/phase27/hierarchy.csv
+af3c1513bf10ae98a6aa5b93b44277f7142b015be7394577c54b14fcbe4791d4  results/phase27/lensing.csv
+d283860ebd37138ba3bae56cfc53f71324e25e87e1ee46856786e2571aab7b64  results/phase27/quadrature.csv
+cd1145a858c5fe122811d15294fa2aa6974767cca7e38243b68013bf94a5d7f5  results/phase27/readout.csv
+c45a828cc984026ac5261a565328b2ac8410a128762cace9a7b4bcfed095df26  results/phase27/response.csv
+f2cb4b4de7d7e14ddc661d3d60908214b966f9b05f92da058b7a6987028ec46e  results/phase27/widths.csv
+OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
+test_bose_sum (test_quantum_birkhoff.BirkhoffTests.test_bose_sum) ... ok
+test_deflection (test_quantum_birkhoff.BirkhoffTests.test_deflection) ... ok
+test_dirichlet (test_quantum_birkhoff.BirkhoffTests.test_dirichlet) ... ok
+test_fourth_moment (test_quantum_birkhoff.BirkhoffTests.test_fourth_moment) ... ok
+test_frequency_degeneracy_and_breaking (test_quantum_birkhoff.BirkhoffTests.test_frequency_degeneracy_and_breaking) ... ok
+test_ordered_bound_state_propagators (test_quantum_birkhoff.BirkhoffTests.test_ordered_bound_state_propagators) ... ok
+test_packet_readout (test_quantum_birkhoff.BirkhoffTests.test_packet_readout) ... ok
+test_positive_width (test_quantum_birkhoff.BirkhoffTests.test_positive_width) ... ok
+test_relational_clock (test_quantum_birkhoff.BirkhoffTests.test_relational_clock) ... ok
+test_response_order (test_quantum_birkhoff.BirkhoffTests.test_response_order) ... ok
+test_so3_covariance (test_quantum_birkhoff.BirkhoffTests.test_so3_covariance) ... ok
+----------------------------------------------------------------------
+Ran 204 tests in 8.979s
+
+OK
+No Lean changes or Lean checks in this phase.

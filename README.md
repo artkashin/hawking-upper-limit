@@ -296,3 +296,12 @@ Two embedded levels in a symmetric continuum model support exact conversion and 
 
     OPENBLAS_NUM_THREADS=1 python -W error -m experiments.cyclic_interference
     OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
+
+## Phase 27 · Quantum Birkhoff tests and four-graviton emission
+
+[Exterior observables and clocks](research/73-quantum-birkhoff.md) · [Four-graviton calculation](research/74-four-graviton.md) · [Figure](results/phase27/birkhoff.png) · [Checks](results/phase27/checks.json) · [Verification](results/phase27/verification.txt)
+
+Equal spherical mass data and identical two-insertion response can coexist with a strictly positive four-graviton transition in a rotationally invariant model. A separate control protects the specified tidal probes to all orders by factorization. Neither calculation supplies a microscopic black-hole interior.
+
+    OPENBLAS_NUM_THREADS=1 python -W error -m experiments.quantum_birkhoff
+    OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v

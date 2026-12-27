@@ -87,3 +87,7 @@ Can an isolated neutral gravitational theory yield a vanishing two-graviton tran
 ## Phase 26
 
 Can an actual symmetry of a gravitational theory force equality of the complete transition responses of two internally distinguishable configurations? In particular, calculate the amplitude from the upper to the lower member of the proposed doublet with two outgoing gravitons. [Required checks](research/72-graviton-interference.md).
+
+## Phase 27
+
+Can a gravitational theory with a specified internal clock enforce equality of every exterior response without postulating identical couplings? Test the connected four-tidal amplitude with a consistent account of the total energy, the horizon and the asymptotic radiation state. [First explicit obstruction](research/74-four-graviton.md).

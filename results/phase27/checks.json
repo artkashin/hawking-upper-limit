@@ -1,0 +1,22 @@
+{
+  "ray_max_abs": 4.440892098500626e-15,
+  "far_field_slope": -5.000661607377326,
+  "factorized": [
+    null,
+    6
+  ],
+  "doublet_gap": 0.7,
+  "tensor_max_relative": 8.881784197001252e-16,
+  "four_width": 2.5771625034022754e-21,
+  "width_bounds": [
+    8.61726189037178e-22,
+    1.2203212492812503e-20
+  ],
+  "parameters": {
+    "upper_offset": 1.5,
+    "middle_offset": 1.9
+  },
+  "unit_bridge": 5.336944371351997e-07,
+  "bridge_crossover_per_coupling": 6.949036037792539e-08,
+  "small_gap_slope": 22.99903138194529
+}

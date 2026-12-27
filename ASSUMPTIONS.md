@@ -99,3 +99,7 @@ The Schrödinger–Poisson calculation assumes a massive nonrelativistic complex
 ## Phase 26
 
 [Report 71](research/71-cyclic-interference.md) assigns exchange parity to three configurations and a common lead. Markov noise and delay are separate controls. [Report 72](research/72-graviton-interference.md) uses truncated tidal matrix elements, common daughters and specified translation or energy shifts.
+
+## Phase 27
+
+[Report 73](research/73-quantum-birkhoff.md) distinguishes a common mass distribution, an invariant subspace with sharp ADM energy, externally accessible phase references and a conditional internal clock. [Report 74](research/74-four-graviton.md) specifies adjacent linear tidal couplings and a free exterior. Stellar lensing is a separate weak-field calculation.

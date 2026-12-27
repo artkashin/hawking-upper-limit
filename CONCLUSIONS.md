@@ -303,3 +303,7 @@ The common missing result is a dynamically accessible localized sector of one ne
 ## Phase 26 · Is exact cancellation stable?
 
 [Two embedded eigenstates](research/71-cyclic-interference.md) support an exact cycle in an open model. Splitting the paths creates widths quadratic in the mismatch. A symmetry excluding decay into even daughters can permit [two-graviton decay to the other odd level](research/72-graviton-interference.md). Protecting that cycle requires more than the common-lead symmetry. No neutral gravitational mechanism or upper stable mass was derived.
+
+## Phase 27 · What symmetry actually hides
+
+[Spherical reduction](research/73-quantum-birkhoff.md) omits tensor radiation modes available in a four-dimensional singlet sector. In a finite rotationally invariant model, identical lower-order responses coexist with [four-graviton escape](research/74-four-graviton.md). An exactly factorized source is invisible to the prescribed tidal probes. Including the asymptotic time generator among the exterior observables forbids autonomous motion of a fully indistinguishable invariant subspace in that time. The two particular phases of a cycle and relational clock dynamics are weaker cases. No exact protection or critical mass for an actual neutral hole follows.

@@ -114,3 +114,7 @@ The [stochastic constraint](research/64-stochastic-trapping.md) omits intrinsic 
 ## Phase 26
 
 [Exact interference](research/71-cyclic-interference.md) assumes the stated channel set and a prepared coherent state. [The pair probe](research/72-graviton-interference.md) excludes nonlinear matching and real horizon dynamics. No universal equality of gravitational responses or bound on every radiation channel follows.
+
+## Phase 27
+
+[The four-particle rate](research/74-four-graviton.md) is a leading-order model coefficient without horizon matching, gravitational self-interactions, higher contact terms or recoil. Equality at two insertions need not survive virtual corrections. [Stellar deflection and phase readout](research/73-quantum-birkhoff.md) give no signal from behind a horizon. The all-orders test covers only the chosen finite source operators.
