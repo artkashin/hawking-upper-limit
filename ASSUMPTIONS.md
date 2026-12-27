@@ -91,3 +91,7 @@ The Schrödinger–Poisson calculation assumes a massive nonrelativistic complex
 ## Phase 24
 
 [Report 67](research/67-mirror-shutdown.md) specifies one-sided and symmetric perfect mirrors and a separate linear, transparent, negligible-recoil response. Mechanical mass is fixed. [Report 68](research/68-external-escape.md) distinguishes prescribed Markov exits from axial quadrupole transmission on a stationary Schwarzschild exterior.
+
+## Phase 25
+
+[Report 69](research/69-graviton-threshold.md) separates exact recoil from an imposed quantum Kerr condition, a smooth contact interaction and an artificial energy floor. [Report 70](research/70-bound-pair.md) uses weak Newtonian binding, two linear quadrupole insertions, prescribed reversible mixing and a separate secular approximation for repeated return.

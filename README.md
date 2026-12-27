@@ -278,3 +278,12 @@ The one-sided mirror approaches a quiet accelerated runaway. A passive transpare
 
     OPENBLAS_NUM_THREADS=1 python -W error -m experiments.mirror_shutdown
     OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
+
+## Phase 25 · Graviton thresholds and internal return
+
+[Recoil and selection rules](research/69-graviton-threshold.md) · [Two-graviton dynamics](research/70-bound-pair.md) · [Figure](results/phase25/pairs.png) · [Checks](results/phase25/checks.json) · [Verification](results/phase25/verification.txt)
+
+Two spin-zero states cannot exchange energy through a single outgoing graviton in an isolated two-body decay. A bound-pair model admits a two-graviton transition through virtual quadrupoles. Coherent internal return does not suffice to close it. No critical mass for a neutral black hole is established.
+
+    OPENBLAS_NUM_THREADS=1 python -W error -m experiments.graviton_threshold
+    OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v

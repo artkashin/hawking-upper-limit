@@ -1,0 +1,33 @@
+Python 3.12.16
+numpy 2.3.5 scipy 1.17.0 matplotlib 3.10.8 sympy 1.14.0
+Base a8ad82045b32174d82c5d4182e2a16afa65ad750. Checked 83 base files (root markdown, Python sources, tests, Phase 4 greybody table) against git blob hashes before editing.
+OPENBLAS_NUM_THREADS=1 python -W error -m experiments.graviton_threshold
+Two consecutive runs with identical SHA-256 digests for generated artifacts.
+1830dc2c0351566f9f30b6a62b287a0c0242c7d8e355d0459b1aba1e4919c3d0  results/phase25/angular.csv
+7ed17d7c2667b2d70e7080854a537a4fb415e2698980981e9642ccff925e1b58  results/phase25/bound.csv
+b217c8e6cc2d5866345298533deace0f453124cdfc20fcc6d69c7d1098cab14f  results/phase25/charged.csv
+2f7009f02ac4bc75beb2478db7ca9a601144d65bbad13b380debaf31988c1188  results/phase25/checks.json
+0d3f708dd7bac69aaa998cec55953fb53f5a680e338ec74185f450359c975703  results/phase25/contact.csv
+8543df02c7a8819219845d5aa1c9ea35776bb324c65bc60b4f657137aaf6c6f2  results/phase25/convergence.csv
+afed56640c3912078a779e907f65a49e237935e54c4d0c40c00749ab78498ba3  results/phase25/cutoff.csv
+5be2858bc60a1f54f0afae0982428b54ac9a0d726c18c936656ff4a34863e2a6  results/phase25/mixing.csv
+5b5df3cbd75af9028d437835490c01ff2da1789d1f5ac7a0facbb72dc450ece5  results/phase25/multiplicity.csv
+d611599fb88b0f92ea136d07187f1ce3ba1881dc1035d16d0be9bc8ff627e429  results/phase25/pairs.png
+d3f6cedbc1a4f7df6adcaf5a01d24d4bae44f355c8f4ea532f32eb51dfbb02b2  results/phase25/return.csv
+57cc97825f1f727aebf441e7daf5cdb03862b292dcc4e949cdafe512fe307670  results/phase25/spectrum.csv
+OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
+test_charged_shape (test_graviton_threshold.GravitonTests.test_charged_shape) ... ok
+test_contact_and_recoil (test_graviton_threshold.GravitonTests.test_contact_and_recoil) ... ok
+test_exact_endpoint (test_graviton_threshold.GravitonTests.test_exact_endpoint) ... ok
+test_floor_against_dalitz (test_graviton_threshold.GravitonTests.test_floor_against_dalitz) ... ok
+test_independent_solvers (test_graviton_threshold.GravitonTests.test_independent_solvers) ... ok
+test_kerr_is_conditional (test_graviton_threshold.GravitonTests.test_kerr_is_conditional) ... ok
+test_levels_and_cycles (test_graviton_threshold.GravitonTests.test_levels_and_cycles) ... ok
+test_many (test_graviton_threshold.GravitonTests.test_many) ... ok
+test_rare_return_and_scaling (test_graviton_threshold.GravitonTests.test_rare_return_and_scaling) ... ok
+test_singlet (test_graviton_threshold.GravitonTests.test_singlet) ... ok
+----------------------------------------------------------------------
+Ran 182 tests in 8.184s
+
+OK
+No Lean changes or Lean checks in this phase.

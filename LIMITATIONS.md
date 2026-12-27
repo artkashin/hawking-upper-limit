@@ -106,3 +106,7 @@ The [stochastic constraint](research/64-stochastic-trapping.md) omits intrinsic 
 ## Phase 24
 
 [Mirror trajectories](research/67-mirror-shutdown.md) are semiclassical. No microscopic recoil completion or gravitational binding is derived. [Wave transmission](research/68-external-escape.md) does not determine the source amplitude or probability of black-hole fragmentation. Planck-scale extrapolations are diagnostic only.
+
+## Phase 25
+
+[Exact phase space](research/69-graviton-threshold.md) assumes available daughters. Higher multiplicities have no calculated microscopic rates. The [bound-pair test](research/70-bound-pair.md) has no horizon, includes only the selected tidal coupling and neglects recoil in its nonrelativistic width. There is no simulation of black-hole fission. Charged near-extremal scaling uses excess energy at fixed charge.

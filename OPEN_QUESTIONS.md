@@ -79,3 +79,7 @@ Does the joint state of escaping wave packets and finite-resolution near-zone st
 ## Phase 24
 
 Does a finite-bandwidth recoiling boundary with positive energy retain the accelerated quiet solution of [report 67](research/67-mirror-shutdown.md)? Can a localized internal transition avoid all exterior gravitational multipoles and massive fragment escape in a single dynamical solution as required by [report 68](research/68-external-escape.md)?
+
+## Phase 25
+
+Can an isolated neutral gravitational theory yield a vanishing two-graviton transition response between every accessible pair of localized spin-zero states below a dynamically selected mass? Include direct curvature terms and intermediate states in the same exterior matching, then test higher multiplicities and mixed exits. [Response calculation](research/70-bound-pair.md).

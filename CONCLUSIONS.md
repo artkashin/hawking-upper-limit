@@ -295,3 +295,7 @@ The common missing result is a dynamically accessible localized sector of one ne
 [Mirror dynamics](research/67-mirror-shutdown.md) selects the inverse-time ray-map tail in one ideal one-sided prescription. Its accelerated runaway has vanishing late flux and vanishing limiting dressed invariant mass. It fails the finite-mass localization test. A passive transparent reflector relaxes to inertial motion. Its formal instability boundary follows the transparency frequency and violates the negligible-recoil condition. No protected critical mass follows.
 
 [External escape](research/68-external-escape.md) separates reversible conversion from irreversible radiation and unbound fragments. Long-wave gravitational transmission is strongly suppressed in a classical Schwarzschild exterior. Production by a microscopic source is unresolved.
+
+## Phase 25 · Can low mass close the graviton sector?
+
+[Selection rules and recoil](research/69-graviton-threshold.md) leave a spin-zero pair channel and allow arbitrary even multiplicity kinematically. A proposed one-graviton Kerr threshold is conditional. [Virtual quadrupoles](research/70-bound-pair.md) give a positive pair width in a horizonless model with a closed internal cycle when radiation is disabled. The M²⁵ scaling in that family illustrates suppression at every positive mass. No coupling of a neutral microscopic horizon to the exterior was derived. Its exact stability remains open.
