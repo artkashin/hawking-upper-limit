@@ -75,3 +75,7 @@ Can a nonstationary collapse state with no incoming bath develop enough positive
 ## Phase 23
 
 Does the joint state of escaping wave packets and finite-resolution near-zone stress show an excess focusing signal correlated with reflection, beyond the incoming vacuum background? Can one reconstruct enough causal higher correlations and metric response to distinguish a connected horizon fluctuation from a new trapped component? [Discriminating test](research/64-stochastic-trapping.md).
+
+## Phase 24
+
+Does a finite-bandwidth recoiling boundary with positive energy retain the accelerated quiet solution of [report 67](research/67-mirror-shutdown.md)? Can a localized internal transition avoid all exterior gravitational multipoles and massive fragment escape in a single dynamical solution as required by [report 68](research/68-external-escape.md)?

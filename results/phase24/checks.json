@@ -1,0 +1,11 @@
+{
+  "vacuum_max_errors_w_qa_balance": [
+    4.440892098500626e-15,
+    7.720030800162705e-16,
+    8.881784197001252e-16
+  ],
+  "pulse_max_relative_balance_error": 2.0329094839193252e-11,
+  "pulse_loss_32_vs_64_relative": 6.439293542825908e-15,
+  "barrier_max_change": 4.7113274332488686e-05,
+  "low_x_log_slope": 6.004591576619154
+}

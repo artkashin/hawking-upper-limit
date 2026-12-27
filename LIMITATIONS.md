@@ -102,3 +102,7 @@ The small-amplitude current is a forced perturbative coefficient. Its numerical 
 ## Phase 23
 
 The [stochastic constraint](research/64-stochastic-trapping.md) omits intrinsic metric fluctuations, earlier history and fluctuating outgoing stress. The exact one-window distribution does not justify the Gaussian path measure. [Flat-space variance and far-field counting](research/65-noise-and-escape.md) cannot replace a causal near-horizon noise and metric calculation. No simulated count is a four-dimensional black-hole formation probability.
+
+## Phase 24
+
+[Mirror trajectories](research/67-mirror-shutdown.md) are semiclassical. No microscopic recoil completion or gravitational binding is derived. [Wave transmission](research/68-external-escape.md) does not determine the source amplitude or probability of black-hole fragmentation. Planck-scale extrapolations are diagnostic only.

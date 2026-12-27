@@ -87,3 +87,7 @@ The Schrödinger–Poisson calculation assumes a massive nonrelativistic complex
 ## Phase 23
 
 [Report 64](research/64-stochastic-trapping.md) uses the chiral vacuum, incoming-only smoothed stochastic forcing, matching to fixed initial geometry and a prescribed history law. [Report 65](research/65-noise-and-escape.md) separates flat conformal-scalar stress sampling from stationary thermal photon scattering with vacuum input, a passive barrier and independent long-time bins. None of the three sources is identified with either of the others.
+
+## Phase 24
+
+[Report 67](research/67-mirror-shutdown.md) specifies one-sided and symmetric perfect mirrors and a separate linear, transparent, negligible-recoil response. Mechanical mass is fixed. [Report 68](research/68-external-escape.md) distinguishes prescribed Markov exits from axial quadrupole transmission on a stationary Schwarzschild exterior.

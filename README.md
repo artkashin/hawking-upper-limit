@@ -269,3 +269,12 @@ From the repository root with the pinned packages and the Phase 4 table
     OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
     cd formal
     python3 scripts/verify.py
+
+## Phase 24 · Finite-mass mirrors and external escape
+
+[Vacuum reaction and stability](research/67-mirror-shutdown.md) · [Daughters and gravitational waves](research/68-external-escape.md) · [Figure](results/phase24/shutdown.png) · [Checks](results/phase24/checks.json) · [Verification](results/phase24/verification.txt)
+
+The one-sided mirror approaches a quiet accelerated runaway. A passive transparent mirror returns to inertial motion. Neither selects a protected low-mass interval. A separate 4D calculation tests transmission of long gravitational waves. Internal conversion alone does not establish escape.
+
+    OPENBLAS_NUM_THREADS=1 python -W error -m experiments.mirror_shutdown
+    OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v

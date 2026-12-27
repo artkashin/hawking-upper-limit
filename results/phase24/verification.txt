@@ -1,0 +1,30 @@
+Phase 24 verification against base 2e6c27d851188ecb620b13d3c1006a37468113d1
+Python 3.12.16
+numpy 2.3.5 scipy 1.17.0 matplotlib 3.10.8 sympy 1.14.0
+All Python modules and tests plus the Phase 4 greybody table were checked against base Git blob hashes before adding Phase 24.
+OPENBLAS_NUM_THREADS=1 python -W error -m experiments.mirror_shutdown
+Two runs with identical SHA-256 digests for all ten generated artifacts.
+33911f7e5f6a101ddda9cb1cb9d3e5e42a70464479d6ff4b8bead6a617e1971c  results/phase24/barrier.csv
+3d21bd9294d3dfc5bc59f03f15e2cf7096db154791ae393498c4731d86f6513b  results/phase24/checks.json
+f7f5b4880a70b75803651e7e1769da3418f4381dbab81841451bd9a409f2cedb  results/phase24/conversion.csv
+87ad34db6412215edb67782d5028b7edee7e65675456c1641bb4430f172760f2  results/phase24/fixed.csv
+70ee580b6b5832b5c77f56ebe295cc2251d24364c6518c24efb3dbc1408bc835  results/phase24/poles.csv
+1df638bfcb570dee5a58714142068d387f028b173ba0afe2f15729e6b7d4a018  results/phase24/pulse.csv
+cf33611ddc71956d9f62764ed0e162535dfa72f908d3a6278f74a59dc00428f9  results/phase24/shutdown.png
+f971cbd4980c3bcf0104c56cc95d99a980cd4f1a3d3dd15747ec2fc7303e7045  results/phase24/symmetric.csv
+a11f1b661b0b75c4a0bcefe680b62f94168380be7e12b51594608c93413a552a  results/phase24/vacuum.csv
+a910a3902b1eccaf81ce361d4c9bc25e2e46db38a31c0846107f9e82f0da74f0  results/phase24/waves.csv
+OPENBLAS_NUM_THREADS=1 python -m unittest discover -s tests -v
+test_branches (test_mirror_shutdown.MirrorTests.test_branches) ... ok
+test_conversion_and_exits (test_mirror_shutdown.MirrorTests.test_conversion_and_exits) ... ok
+test_exact_balance_and_ode (test_mirror_shutdown.MirrorTests.test_exact_balance_and_ode) ... ok
+test_kernel_vs_complex_log (test_mirror_shutdown.MirrorTests.test_kernel_vs_complex_log) ... ok
+test_passive_pulse (test_mirror_shutdown.MirrorTests.test_passive_pulse) ... ok
+test_poles (test_mirror_shutdown.MirrorTests.test_poles) ... ok
+test_spin_two (test_mirror_shutdown.MirrorTests.test_spin_two) ... ok
+test_wave_scaling (test_mirror_shutdown.MirrorTests.test_wave_scaling) ... ok
+----------------------------------------------------------------------
+Ran 172 tests in 6.792s
+
+OK
+No Lean statements added or checked. No four-dimensional quantum-gravity evolution.

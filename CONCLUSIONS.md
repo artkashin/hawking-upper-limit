@@ -289,3 +289,9 @@ The common missing result is a dynamically accessible localized sector of one ne
 [Correlated stress fluctuations](research/64-stochastic-trapping.md) reverse the outgoing dilaton derivative in some histories of an explicit stochastic closure. Two stationary processes with identical full covariance give zero versus positive crossing probability. A noise kernel alone cannot establish or exclude rare recapture without a law for histories. The tested perturbation comes from the incoming vacuum. Self-generated feedback from emitted radiation remains unproved.
 
 [Four-dimensional controls](research/65-noise-and-escape.md) quantify the effects of measurement width and angular averaging. Linear scattering of a thermal photon mode leaves an open escape channel conditional on any finite returned count. The calculations do not establish another black hole, repeated release, exact isolation or a critical mass.
+
+## Phase 24 · Which kind of shutdown?
+
+[Mirror dynamics](research/67-mirror-shutdown.md) selects the inverse-time ray-map tail in one ideal one-sided prescription. Its accelerated runaway has vanishing late flux and vanishing limiting dressed invariant mass. It fails the finite-mass localization test. A passive transparent reflector relaxes to inertial motion. Its formal instability boundary follows the transparency frequency and violates the negligible-recoil condition. No protected critical mass follows.
+
+[External escape](research/68-external-escape.md) separates reversible conversion from irreversible radiation and unbound fragments. Long-wave gravitational transmission is strongly suppressed in a classical Schwarzschild exterior. Production by a microscopic source is unresolved.
